@@ -1,8 +1,56 @@
 {
-  "updatedAt": "2026-11-28T20:15:51.285463+00:00",
+  "updatedAt": "2026-11-28T21:13:28.022927+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-28T20:47:34+00:00"
+    },
+    {
+      "title": "Afghan school rocked by deadly blast",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+      "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-28T20:41:24+00:00"
+    },
+    {
+      "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+      "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Gadi Eisenkot, an Israeli premiership hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-28T20:39:00+00:00"
+    },
+    {
+      "title": "হাজার মাইল পাড়ি দিয়ে বাংলাদেশে এসে ঘর বাঁধলেন মালয়েশিয়ান তরুণী",
+      "link": "https://www.jagonews24.com/country/news/1184781",
+      "summary": "টিকটকে পরিচয়, এরপর প্রেম। সেই ভালোবাসার টানে হাজার মাইল পাড়ি দিয়ে মালয়েশিয়া থেকে যশোরের বেনাপোলে এসে সোহাগ হোসেন নামে এক যুবককে বিয়ে করেছেন নূর হায়াতি (২৭) নামে এক তরুণী...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-28T20:30:42+00:00"
+    },
+    {
+      "title": "রাজধানীতে রাতে দুই বাসে আগুন ও ককটেল বিস্ফোরণ, আ.লীগ নেতা গ্রেপ্তার",
+      "link": "https://www.prothomalo.com/bangladesh/crime/wiu6nldst4",
+      "summary": "পুলিশ ও ফায়ার সার্ভিস সূত্রে জানা গেছে, শনিবার রাত ১১টার দিকে ভাষানটেক থানার টিনশেড এলাকায় রাস্তার ওপর দাঁড়িয়ে থাকা একটি বাসে আগুন দেয় দুর্বৃত্তরা।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-28T20:18:25+00:00"
+    },
+    {
+      "title": "ট্রিলিয়ন ডলারের অর্থনীতিতে হিসাবরক্ষকদের ভূমিকা গুরুত্বপূর্ণ",
+      "link": "https://www.jagonews24.com/economy/news/1184780",
+      "summary": "দেশের অর্থনীতিকে ট্রিলিয়ন ডলারে উন্নীত করতে হিসাবরক্ষক ও নিরীক্ষকদের গুরুত্বপূর্ণ ভূমিকা রয়েছে বলে মন্তব্য করেছেন অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-28T20:12:41+00:00"
+    },
     {
       "title": "France and seven other countries call for Palestinian elections in early 2027",
       "link": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
@@ -126,7 +174,7 @@
     {
       "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
       "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-      "summary": "Prime Ministerial hopeful Eisenkot proposes talks with Netanyahu to test whether Likud is 'ready for genuine unity'.",
+      "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-28T18:48:52+00:00"
@@ -380,14 +428,6 @@
       "published": "2026-11-28T17:00:00+00:00"
     },
     {
-      "title": "নাশকতা ঠেকাতে ড্রোন উড়িয়ে মোটরসাইকেলে মহড়া পুলিশের",
-      "link": "https://www.prothomalo.com/bangladesh/district/d0nhuqv3vh",
-      "summary": "যেকোনো সন্দেহজনক তৎপরতা চোখে পড়লে পুলিশকে তথ্য দিয়ে সহযোগিতা করার আহ্বান জানানো হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T16:56:44+00:00"
-    },
-    {
       "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
       "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
       "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
@@ -412,14 +452,6 @@
       "published": "2026-11-28T16:49:56+00:00"
     },
     {
-      "title": "অধ্যাপক রাজ্জাক ছিলেন বিশেষ কালের প্রতিনিধি",
-      "link": "https://www.prothomalo.com/bangladesh/xulp5ltnuz",
-      "summary": "পরনে লুঙ্গি ও কোঁচকানো পাঞ্জাবি, চেয়ারে পা তুলে বসে অতিথিদের স্বাগত জানাতেন অধ্যাপক আব্দুর রাজ্জাক। অতিথিদের আপ্যায়ন করতেন বাকরখানি ও রং–চা দিয়ে। কথায় থাকত সূক্ষ্ম রসবোধ, কখনো হুঁকায় টান দিতে দিতে মেতে উঠতেন দাবা খেলায়। এমন অনাড়ম্বর জীবনযাপনের আড়ালে তাঁর ছিল অসাধারণ প্রজ্ঞা ও গভীর চিন্তাশক্তি। অধ্যাপক আব্দুর রাজ্জাকের ব্যক্তিত্ব ও চিন্তার জগৎ নিয়ে এ কথাগুলো ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T16:48:47+00:00"
-    },
-    {
       "title": "ছাত্রদলের মিছিলে ককটেল হামলা, নারীসহ আটক ৪",
       "link": "https://www.jagonews24.com/country/news/1184767",
       "summary": "পাবনা শহরে আওয়ামী লীগের কার্যক্রমের প্রতিবাদে ছাত্রদলের বিক্ষোভ মিছিলে ককটেল হামলার অভিযোগ উঠেছে। এ ঘটনায় মুক্তিযোদ্ধা মার্কেট থেকে এক নারীসহ চারজনকে আটক করেছে ডিবি পুলিশ...",
@@ -436,14 +468,6 @@
       "published": "2026-11-28T16:43:01+00:00"
     },
     {
-      "title": "হাতিরঝিলে মুখোশ পরে অফিসে ঢুকে গুলি চালাল দুর্বৃত্তরা",
-      "link": "https://www.prothomalo.com/bangladesh/capital/xsrs8eo11f",
-      "summary": "রাজধানীর হাতিরঝিল এলাকার একটি অফিসে ঢুকে গুলি চালিয়েছে মুখোশধারী দুর্বৃত্তরা। আজ শনিবার সন্ধ্যা সাড়ে সাতটার দিকে ডিআইটি রোডে টিভি সেন্টারের ফুটওভারব্রিজের পাশের একটি অফিসে এ ঘটনা ঘটে। পুলিশের তেজগাঁও বিভাগের উপকমিশনার (ডিসি) মো. ইবনে মিজান খুদে বার্তায় জানান, পশ্চিম রামপুরার ৪৫৫ নম্বর ভবনের দ্বিতীয় তলায় ডিএল নেটওয়ার্ক সার্ভিসেসের কার্যালয়ে চার থেকে পাঁচজন দু",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T16:37:38+00:00"
-    },
-    {
       "title": "Albania: Clashes erupt at anti-government protest in Tirana",
       "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation. Clashes broke out as police used tear gas and water cannons against demonstrators.",
@@ -452,25 +476,9 @@
       "published": "2026-11-28T16:34:00+00:00"
     },
     {
-      "title": "সাংবাদিক ফারজানা ও শাকিলকে আটক রাখা আন্তর্জাতিক আইনের লঙ্ঘন: সিজেএ",
-      "link": "https://www.prothomalo.com/bangladesh/i46f5dumyq",
-      "summary": "সাংবাদিক ফারজানা রুপা ও শাকিল আহমেদকে আটক রাখা আন্তর্জাতিক আইনের লঙ্ঘন বলে মত দিয়েছে জাতিসংঘের ওয়ার্কিং গ্রুপ অন আরবিট্রারি ডিটেনশন। গতকাল শুক্রবার নিজেদের ওয়েবসাইটে ওয়ার্কিং গ্রুপ অন আরবিট্রারি ডিটেনশনের বরাত দিয়ে এ কথা জানিয়েছে কমনওয়েলথ জার্নালিস্টস অ্যাসোসিয়েশন (সিজেএ)। ফারজানা রুপা ও শাকিল আহমেদ স্বামী-স্ত্রী। ২০২৪ সালের আগস্টে গ্রেপ্তারের পর দুই বছরের ব",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T16:26:34+00:00"
-    },
-    {
-      "title": "তাঁরা আপনাদের মাথায় স্থায়ীভাবে বন্দুক ঠেকিয়ে রেখেছেন: অর্থমন্ত্রীকে রেহমান সোবহান",
-      "link": "https://www.prothomalo.com/business/economics/opzhrqjemr",
-      "summary": "দেশের অর্থনৈতিক পরিস্থিতি নিয়ে সাপ্তাহিক কাউন্টারপয়েন্ট আয়োজিত আলোচনা সভায় অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী, বিশিষ্ট অর্থনীতিবিদ রেহমান সোবহানসহ আমন্ত্রিত অতিথিরা বিশিষ্ট অর্থনীতিবিদ রেহমান সোবহান বলেন, দেশের অর্থনীতির বড় তিনটি সমস্যা হচ্ছে উচ্চ মূল্যস্ফীতি, ঋণখেলাপিদের বিরুদ্ধে কার্যকর ব্যবস্থা নিতে না পারা এবং কর আদায়ে দুর্বলতা। এসব সমস্যা দীর্ঘদিনে",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T16:23:56+00:00"
-    },
-    {
       "title": "এই মাঠ থেকেই আগামী প্রজন্ম বিশ্বমঞ্চে উঠে আসবে: আনভীর",
       "link": "https://www.jagonews24.com/sports/football/1184766",
-      "summary": "বাংলাদেশের ক্রীড়াঙ্গনে নতুন ইতিহাস গড়ার দ্বারপ্রান্তে এবিজি মিডিয়া কাপ ফুটবল। অভাবনীয় পুরস্কারের ঘোষণা দেওয়া হয়েছে এই টুর্নামেন্ট ঘিরে। শুধুমাত্র সাংবাদিকদের জন্য আয়োজিত একটি টুর্নামেন্টে চ্যাম্পিয়ন দল পাবে ৫০ লাখ টাকা পুরস্কার...",
+      "summary": "এই মাঠ থেকেই আগামী প্রজন্ম বিশ্বমঞ্চে উঠে আসবে: আনভীর",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-28T16:20:17+00:00"
@@ -482,14 +490,6 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-11-28T16:18:58+00:00"
-    },
-    {
-      "title": "সূর্যবংশী আগুন, একেবারে আগুন: পাকিস্তানের সাবেক ওপেনার",
-      "link": "https://www.prothomalo.com/sports/cricket/sudbal2fpj",
-      "summary": "বৈভব সূর্যবংশীতে মুগ্ধ পাকিস্তানের সাবেক ওপেনার আহমেদ শেহজাদ। তাঁর প্রতিভা নিয়ে আগেও প্রশংসা করেছিলেন তিনি।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T16:18:05+00:00"
     },
     {
       "title": "বাংলা গানের শত বছরের ইতিহাস নিয়ে শহীদ মাহমুদ জঙ্গীর বই",
@@ -660,22 +660,6 @@
       "published": "2026-11-28T15:19:22+00:00"
     },
     {
-      "title": "পিরোজপুরে জামায়াত-যুবদল নেতার দোকানে আগুন দিলো আ’লীগ",
-      "link": "https://www.jagonews24.com/country/news/1184750",
-      "summary": "পিরোজপুরে জামায়াত-যুবদল নেতার দোকানে আগুন দিলো আ’লীগ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-28T15:17:42+00:00"
-    },
-    {
-      "title": "২২ বছরের ক্যারিয়ারে মুশফিকের যত কীর্তি",
-      "link": "https://www.jagonews24.com/sports/cricket/1184749",
-      "summary": "২২ বছরের ক্যারিয়ারে মুশফিকের যত কীর্তি",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-28T15:11:40+00:00"
-    },
-    {
       "title": "Violence erupts at anti-government protests in Albania",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
       "summary": "Violence erupts at anti-government protests in Albania",
@@ -802,12 +786,28 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-11-28T12:39:59+00:00"
+    },
+    {
+      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+      "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+      "summary": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-28T12:36:19+00:00"
+    },
+    {
+      "title": "Credit rating agency S&P may downgrade France's credit rating",
+      "link": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
+      "summary": "Credit rating agency S&P on Friday maintained France's A+ credit rating but lowered its outlook for the country to negative from stable, warning of a possible downgrade as the country struggles to bring down its budget deficit.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-28T12:35:48+00:00"
     }
   ],
   "sourceErrors": [
     "The Daily Star: no items parsed",
     "bdnews24.com: not well-formed (invalid token): line 8, column 46",
-    "Bangla News 24: HTTP Error 404: Not Found",
+    "Bangla News 24: HTTP Error 403: Forbidden",
     "Jugantor: HTTP Error 403: Forbidden",
     "Kaler Kantho: HTTP Error 403: Forbidden"
   ],
