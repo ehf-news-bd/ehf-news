@@ -1,8 +1,56 @@
 {
-  "updatedAt": "2026-11-28T23:09:05.969876+00:00",
+  "updatedAt": "2026-11-29T00:07:01.215493+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "ঢাকায় এক রাতে তিন বাসে আগুন",
+      "link": "https://www.jagonews24.com/national/news/1184787",
+      "summary": "রাজধানী ঢাকায় এক রাতে দুর্বৃত্তদের দেওয়া আগুনে তিনটি বাস পুড়েছে। শনিবার রাতে মিরপুরে দুটি ও দৈনিক বাংলা মোড়ে একটি বাসে আগুন দেওয়া হয়। এসব ঘটনায় কেউ হতাহত হয়নি...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-28T23:49:27+00:00"
+    },
+    {
+      "title": "Neo-Nazi organisation marches through Sweden’s capital",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+      "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-28T23:37:11+00:00"
+    },
+    {
+      "title": "মাছ ধরার জালে পেঁচিয়ে নৌকা ডুবে যুবকের মৃত্যু, স্ত্রী-সন্তান উদ্ধার",
+      "link": "https://www.jagonews24.com/country/news/1184786",
+      "summary": "সাতক্ষীরার কালিগঞ্জে কাকশিয়ালী নদীতে মাছ ধরার জালে আটকে কাঠবোঝাই নৌকা ডুবে আব্দুল আজিজ নামে এক যুবকের মৃত্যু হয়েছে। এ ঘটনায় তার স্ত্রী ও তিন বছরের ছেলেকে জীবিত উদ্ধার করা হয়েছে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-28T23:25:34+00:00"
+    },
+    {
+      "title": "নজরদারি ড্রোন ভূপাতিত করল ইরান, শর্ত না মানলে হরমুজ প্রণালি বন্ধ রাখার হুঁশিয়ারি",
+      "link": "https://www.prothomalo.com/world/middle-east/y4n7su411x",
+      "summary": "শনিবার ইরানের আধা সরকারি বার্তা সংস্থা তাসনিম জানিয়েছে, দেশটির সেনাপ্রধান মেজর জেনারেল আমির হাতামি ড্রোন ভূপাতিত করার বিষয়টি নিশ্চিত করেছেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-28T23:15:00+00:00"
+    },
+    {
+      "title": "জমির মালিকানা নিয়ে স্থানীয়দের সঙ্গে কাগতিয়া শরীফ সমর্থকদের সংঘর্ষ",
+      "link": "https://www.jagonews24.com/national/news/1184785",
+      "summary": "চট্টগ্রামের বায়েজিদে ১৫ কানি জমির মালিকানা নিয়ে বিরোধের জেরে কাগতিয়া দরবার শরীফের অনুসারী ও স্থানীয় বাসিন্দাদের মধ্যে সংঘর্ষ হয়েছে। এতে অন্তত তিনজন আহত হয়ে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে ভর্তি হয়েছেন...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-28T23:06:59+00:00"
+    },
+    {
+      "title": "ডিসেম্বরের শুরু থেকে শীত বাড়তে পারে",
+      "link": "https://www.prothomalo.com/bangladesh/environment/pmhwozc748",
+      "summary": "সোমবার পর্যন্ত তাপমাত্রার তেমন হেরফের হবে না। কিন্তু মঙ্গলবার থেকে তা কমতে শুরু করতে পারে। ডিসেম্বরের ৩ তারিখের পর শৈত্যপ্রবাহ বয়ে যাওয়ার সম্ভাবনাও আছে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-28T23:00:00+00:00"
+    },
     {
       "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
       "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
@@ -28,7 +76,7 @@
       "published": "2026-11-28T22:44:00+00:00"
     },
     {
-      "title": "রিয়ালের ঘরে আলাভেস-ভূমিকম্পে লাল কার্ড বেলিংহামের",
+      "title": "রিয়ালের ঘরে আলাভেসের ‘দুই’ মাত্রার ভূমিকম্পে লাল কার্ড বেলিংহামের",
       "link": "https://www.prothomalo.com/sports/football/fs5rsmtjmu",
       "summary": "রিয়াল মাদ্রিদ ১-২ আলাভেস সান্তিয়াগো বার্নাব্যুতে প্রথমার্ধ শেষ হয়েছে। ড্রেসিংরুমে ফেরার পথে আলাভেসের এক খেলোয়াড়ের সঙ্গে টানেলে জার্সি বদল করেন কিলিয়ান এমবাপ্পে। সাধারণত এটুকু সৌজন্যতা বিনিময় হয় খেলা শেষে। রিয়াল মাদ্রিদ তারকা যেন আগেভাগেই সেটা সেরে ফেললেন! আলাভেস তখন ১-০ গোলে এগিয়ে। এমন ম্যাচ শেষ হওয়ার আগেই এমবাপ্পের জার্সি পেয়ে যাওয়াটা রীতিমতো হাতে চাঁদ পাওয়",
       "source": "Prothom Alo",
@@ -148,14 +196,6 @@
       "published": "2026-11-28T20:01:28+00:00"
     },
     {
-      "title": "বিজ্ঞানচর্চায় প্রশ্ন করার অভ্যাস গড়ে তুলতে হবে: ইউজিসি চেয়ারম্যান",
-      "link": "https://www.prothomalo.com/bangladesh/capital/po4zbotb8p",
-      "summary": "জগন্নাথ বিশ্ববিদ্যালয়ে আয়োজিত এ প্রতিযোগিতায় চার হাজারের বেশি কলেজশিক্ষার্থী অংশ নেন। চূড়ান্ত পর্বের মূল্যায়ন শেষে নির্বাচিতদের হাতে পুরস্কার তুলে দেওয়া হয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T19:58:18+00:00"
-    },
-    {
       "title": "কনসার্ট শেষে ‘শেখ হাসিনা আসবে, বাংলাদেশ হাসবে’ স্লোগানে ঝটিকা মিছিল",
       "link": "https://www.jagonews24.com/national/news/1184778",
       "summary": "চট্টগ্রাম নগরের খুলশীতে কনসার্ট শেষে ‘শেখ হাসিনা আসবে, বাংলাদেশ হাসবে’ স্লোগানে ঝটিকা মিছিল করেছেন নিষিদ্ধ ঘোষিত ছাত্রলীগের কয়েকজন নেতাকর্মী। মিছিলের ১৪ সেকেন্ডের একটি ভিডিও সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে...",
@@ -164,52 +204,12 @@
       "published": "2026-11-28T19:49:55+00:00"
     },
     {
-      "title": "রাজধানীর পল্লবীতে ‘দুই ভাড়াটের বিরোধে’ প্রাণ গেল যুবকের",
-      "link": "https://www.prothomalo.com/bangladesh/crime/0e8jknxy6m",
-      "summary": "আনোয়ারকে উদ্ধার করে ঢাকা মেডিকেল কলেজ হাসপাতালে নিয়ে আসা প্রতিবেশী সাকিব জানান, বাসার ভেতরে বাথরুম ব্যবহার করা নিয়ে দুই ভাড়াটে নারীর মধ্যে ঝগড়া বাধে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T19:42:03+00:00"
-    },
-    {
-      "title": "চারজন ঘিরে ধরে, তিনজনের পকেটেই ছিল চাপাতি",
-      "link": "https://www.prothomalo.com/bangladesh/crime/s50decwu0g",
-      "summary": "বিশ্ববিদ্যালয়ে যাওয়ার পথে রিকশা আটকে চার ছিনতাইকারী হামলা চালায়। আঘাতের পর ভুক্তভোগী মামলা করলেও এখনো কাউকে গ্রেপ্তার করতে পারেনি পুলিশ।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T19:36:30+00:00"
-    },
-    {
       "title": "এমপির বাড়িতে পেট্রলবোমা নিক্ষেপের পর সাবেক এমপির বাড়িতে আগুন",
       "link": "https://www.jagonews24.com/country/news/1184777",
       "summary": "সিলেট-৩ আসনের সংসদ সদস্য এম এ মালিকের বাসায় পেট্রলবোমা হামলার পর এবার সাবেক সংসদ সদস্য হাবিবুর রহমান হাবিবের গ্রামের বাড়িতে হামলা ও অগ্নিসংযোগের ঘটনা ঘটেছে। এ সময় হামলাকারীদের ফেলে যাওয়া ১০ থেকে ১২টি মোটরসাইকেল পুড়িয়ে দেন স্থানীয়রা...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-28T19:28:22+00:00"
-    },
-    {
-      "title": "ইসির সংলাপ রোববার থেকে, জোটগতভাবে যাওয়া নিয়ে ১১-দলে বিভক্তি",
-      "link": "https://www.prothomalo.com/politics/osk7qdoo7q",
-      "summary": "জামায়াতসহ ১১–দলীয় ঐক্যের অধিকাংশ দল জোটগতভাবে ইসির সংলাপে যেতে চায়। তবে এনসিপি ও এবি পার্টি আলাদাভাবে অংশ নেওয়ার পক্ষে। বিএনপি সংলাপে অংশ নেবে সোমবার।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T19:22:55+00:00"
-    },
-    {
-      "title": "গুণীজন সংবর্ধনা ও সাংস্কৃতিক অনুষ্ঠান",
-      "link": "https://www.prothomalo.com/bangladesh/capital/5weziwqlqm",
-      "summary": "প্রতিষ্ঠার ৫০ বছর পূর্ণ করেছে সাংস্কৃতিক সংগঠন ঋষিজ শিল্পীগোষ্ঠী। বছরপূর্তি উপলক্ষে ‘গাই মাটির গান, শ্রমের গান, মুক্তির গান’ শিরোনামে গুণীজন সংবর্ধনা ও সাংস্কৃতিক অনুষ্ঠানের আয়োজন করা হয়। গতকাল শনিবার বিকেল চারটায় ছায়ানট মিলনায়তনে আয়োজনটি অনুষ্ঠিত হয়। দেশজ সংস্কৃতির লালন ও বিকাশে ঋষিজ শিল্পীগোষ্ঠী মানুষের কাছে একটি জীবনবাদী সাংস্কৃতিক সংগঠন হিসেবে পরিচ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T19:22:40+00:00"
-    },
-    {
-      "title": "ভোর চারটায় ফ্লাইট, তার আগে রাতের ঢাকায় রিকশায় ওটিলিয়া",
-      "link": "https://www.prothomalo.com/entertainment/song/ykymo4x24l",
-      "summary": "শনিবার রাতে গুলশানের বিভিন্ন সড়কে রিকশায় ঘুরে বেড়ান ওটিলিয়া শনিবার রাতের ঢাকা। দিনের ব্যস্ততা অনেকটাই কমে এসেছে। সড়কে যানবাহন ও মানুষের চলাচলও কম। গুলশানের উত্তরাংশের সড়ক ধরে এগিয়ে চলছে একটি রিকশা। তাতে বসে আছেন রোমানিয়ার পপ গায়িকা ওটিলিয়া। কয়েক ঘণ্টা পরই ভোর চারটার ফ্লাইটে ঢাকা ছাড়বেন তিনি। তার আগে রাতের শহরটাকে একটু কাছ থেকে দেখার ইচ্ছা হলো তাঁর। গাড়ির বদল",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T19:20:51+00:00"
     },
     {
       "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
@@ -234,14 +234,6 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-11-28T19:11:44+00:00"
-    },
-    {
-      "title": "আয়াতুল কুরসি: শুধু মুখস্থ নয়, অর্থ জানলে যেভাবে বদলে যাবে ভয়ের রাত",
-      "link": "https://www.prothomalo.com/religion/islam/nshyl43gpi",
-      "summary": "ভয়ের মুহূর্তে স্মরণ রাখুন। অন্ধকার, দুশ্চিন্তা কিংবা ব্যর্থতার আতঙ্ক—যেকোনো মুহূর্তে নিজেকে স্মরণ করিয়ে দিন ‘আল-হাইয়ুল কাইয়ুম’-এর কথা, যিনি কখনো ঘুমান না।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-28T19:00:00+00:00"
     },
     {
       "title": "যুবদল নেতাকে কুপিয়ে জখম, সাবেক এমপিসহ চার বাড়িতে আগুন",
@@ -310,7 +302,7 @@
     {
       "title": "শুধু মুশফিক নয়, অবসরে যাচ্ছে জার্সিও",
       "link": "https://www.jagonews24.com/sports/news/1184772",
-      "summary": "আন্তর্জাতিক ক্রিকেট থেকে অবসরের ঘোষণা দিয়েছেন মুশফিকুর রহিম। তার বিদায়কে স্মরণীয় করে রাখতে ১৫ নম্বর জার্সি অবসরে পাঠানোর প্রস্তাব দিয়েছে বিসিবি। পাশাপাশি মিরপুর শেরে বাংলা স্টেডিয়ামের একটি গ্যালারির নামও মুশফিকের নামে করার পরিকল্পনা রয়েছে",
+      "summary": "শুধু মুশফিক নয়, অবসরে যাচ্ছে জার্সিও",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-28T18:03:20+00:00"
@@ -326,7 +318,7 @@
     {
       "title": "বালতি রাখা নিয়ে দুই ভাড়াটিয়ার কথা কাটাকাটি, ছুরিকাঘাতে একজন নিহত",
       "link": "https://www.jagonews24.com/national/news/1184771",
-      "summary": "রাজধানীর পল্লবীতে বালতি রাখা নিয়ে দুই বাসার ভাড়াটিয়ার মধ্যে কথা কাটাকাটির জেরে ছুরিকাঘাতে আনোয়ার হোসেন (৩০) নামে এক পোশাকের দোকানের কর্মচারী নিহত হয়েছেন...",
+      "summary": "বালতি রাখা নিয়ে দুই ভাড়াটিয়ার কথা কাটাকাটি, ছুরিকাঘাতে একজন নিহত",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-28T17:57:14+00:00"
@@ -556,36 +548,12 @@
       "published": "2026-11-28T15:35:43+00:00"
     },
     {
-      "title": "চবি জাতীয় ছাত্রশক্তির নেতৃত্বে ইসমাইল-ওমর",
-      "link": "https://www.jagonews24.com/campus/news/1184757",
-      "summary": "চবি জাতীয় ছাত্রশক্তির নেতৃত্বে ইসমাইল-ওমর",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-28T15:33:30+00:00"
-    },
-    {
-      "title": "এসএমই মেলায় সাতদিনে ১৪ কোটি ১৯ লাখ টাকা বিক্রি",
-      "link": "https://www.jagonews24.com/economy/news/1184756",
-      "summary": "এসএমই মেলায় সাতদিনে ১৪ কোটি ১৯ লাখ টাকা বিক্রি",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-28T15:33:19+00:00"
-    },
-    {
       "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
       "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "A motion had been filed by senior BSW leaders to reject any \"de facto\" support of a far-right government. Party founder Sahra Wagenknecht has said limited cooperation could provide a \"window of opportunity.\" More on DW.",
       "source": "DW",
       "category": "World",
       "published": "2026-11-28T15:30:00+00:00"
-    },
-    {
-      "title": "বাঙ্গরাকে নতুন উপজেলা ঘোষণায় প্রধানমন্ত্রীকে ধর্মমন্ত্রীর কৃতজ্ঞতা",
-      "link": "https://www.jagonews24.com/national/news/1184754",
-      "summary": "বাঙ্গরাকে নতুন উপজেলা ঘোষণায় প্রধানমন্ত্রীকে ধর্মমন্ত্রীর কৃতজ্ঞতা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-28T15:28:18+00:00"
     },
     {
       "title": "US environmental agency says no rise in contamination after Iowa detonation",
@@ -682,14 +650,6 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-28T13:24:24+00:00"
-    },
-    {
-      "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-      "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-      "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T13:12:56+00:00"
     },
     {
       "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
@@ -802,12 +762,52 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-11-28T10:59:52+00:00"
+    },
+    {
+      "title": "More children reunited with their families amid war in Ukraine",
+      "link": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine",
+      "summary": "Nine ​additional ​children have been reunited with ​their ‌families ⁠amid ‌the war ⁠in Ukraine, bringing the ​total to ‌43 amid an ‌effort ​led by US first lady Melania ​Trump, ​the ​White House ​said on Wednesday.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-28T10:53:48+00:00"
+    },
+    {
+      "title": "War in the Middle East: Surge of violence in occupied West Bank",
+      "link": "https://www.france24.com/en/middle-east-surge-of-violence-in-occupied-west-bank",
+      "summary": "The four Israeli soldiers stepped out of their car in the occupied West Bank, their faces masked, their uniforms unmarked and automatic weapons strapped across their shoulders. They had entered a Palestinian olive grove but, little did they expect, the person there planning to tell them to leave could have once been issuing them orders.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-28T10:51:21+00:00"
+    },
+    {
+      "title": "Taiwan awaits local election results as China watches",
+      "link": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches",
+      "summary": "Taipei Mayor ​Chiang Wan-an ​is leading in the vote count in ​an ‌election ⁠against his opponent Puma ‌Shen, Taiwan media outlets ⁠reported on Saturday.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-28T10:49:21+00:00"
+    },
+    {
+      "title": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
+      "link": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
+      "summary": "Iraqi Prime Minister Ali al-Zaidi is taking bold steps to curb rampant oil smuggling, moves that the US has praised but that risk putting him at odds with Iraq's Kurds and neighbouring Iran.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-28T10:45:18+00:00"
+    },
+    {
+      "title": "What are the main issues driving Spain's national election ?",
+      "link": "https://www.france24.com/en/what-are-the-main-issues-driving-spain-s-national-election",
+      "summary": "Spain will elect a new government on Sunday in a snap election that could unseat Prime Minister Pedro Sánchez. The progressive leader has governed Spain for 8 years, presiding over several crises, years of economic expansion and immigration-led population growth. No issue, however, has affected Spaniards during this time as much as unaffordable housing.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-28T10:41:30+00:00"
     }
   ],
   "sourceErrors": [
     "The Daily Star: no items parsed",
     "bdnews24.com: not well-formed (invalid token): line 8, column 46",
-    "Bangla News 24: HTTP Error 403: Forbidden",
+    "Bangla News 24: HTTP Error 404: Not Found",
     "Jugantor: HTTP Error 403: Forbidden",
     "Kaler Kantho: HTTP Error 403: Forbidden"
   ],
