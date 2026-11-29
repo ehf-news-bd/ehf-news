@@ -1,39 +1,479 @@
 {
-  "updatedAt": "2026-11-29T08:04:11.832227+00:00",
+  "updatedAt": "2026-11-29T09:16:25.370166+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
     {
-      "title": "Spanish voters head to the polls in snap election that could see surging far right help oust Prime Minister Pedro Sanchez. Follow live",
-      "link": "https://www.dw.com/en/spanish-voters-head-to-the-polls-in-snap-election-that-could-see-surging-far-right-help-oust-prime-minister-pedro-sanchez-follow-live/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
+      "title": "পাকিস্তানের কাছে আবারও হেরে গেল ভারত, কীসের এত ভয়?",
+      "link": "https://www.jagonews24.com/entertainment/news/1184947",
+      "summary": "দুই দেশের রাজনৈতিক বৈরিতা বহু পুরনো। একাধিকবার যুদ্ধও হয়েছে। ফলাফল কখনো এসেছে, কখনো থেকেছে অমীমাংসিত। চলতি বছরেও দেখা গেছে.....",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:13:15+00:00"
+    },
+    {
+      "title": "মাদারীপুরে বিএনপির সঙ্গে সংঘর্ষে আওয়ামী লীগ কর্মী নিহত",
+      "link": "https://www.jagonews24.com/country/news/1184946",
+      "summary": "মাদারীপুরে বিএনপির সঙ্গে সংঘর্ষে নিজাম উদ্দিন মৃধা (৫০) নামের কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক কর্মী নিহত হয়েছেন...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:13:14+00:00"
+    },
+    {
+      "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+      "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T09:05:49+00:00"
+    },
+    {
+      "title": "পাতা ঝাড়ু দেওয়া নিয়ে বিরোধে হত্যা মামলায় একজনের যাবজ্জীবন",
+      "link": "https://www.jagonews24.com/country/news/1184945",
+      "summary": "বগুড়ার আদমদীঘিতে পাতা ঝাড়ু দেওয়াকে কেন্দ্র করে ঝগড়ার জেরে নাজমুল নামের এক ব্যক্তিকে হত্যার ঘটনায় একজনের যাবজ্জীবন এবং তিনজনকে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:05:13+00:00"
+    },
+    {
+      "title": "পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের",
+      "link": "https://www.prothomalo.com/business/economics/vak49ihr6s",
+      "summary": "আজ রোববার ট্রেডিং করপোরেশন অব বাংলাদেশ (টিসিবি) ও ট্রেডিং করপোরেশন অব পাকিস্তানের (টিসিপি) মধ্যে পাঁচ বছর মেয়াদি একটি সমঝোতা স্মারক (এমওইউ) স্বাক্ষরিত হয়েছে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:02:35+00:00"
+    },
+    {
+      "title": "দেশে মারা যাওয়া মানুষের ২৬ শতাংশের মৃত্যুর কারণ পরিবেশদূষণ",
+      "link": "https://www.jagonews24.com/campus/news/1184943",
+      "summary": "পরিবেশদূষণের দিক থেকে রাজধানী ঢাকাকে বিশ্বের অন্যতম প্রধান দূষিত শহর হিসেবে উল্লেখ করেছেন ঢাকা বিশ্ববিদ্যালয়ের উপ-উপাচার্য (শিক্ষা) অধ্যাপক...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:01:50+00:00"
+    },
+    {
+      "title": "নৌবাহিনীতে যুক্ত হলেন ৪৬৭ নবীন নাবিক",
+      "link": "https://www.jagonews24.com/country/news/1184942",
+      "summary": "বাংলাদেশ নৌবাহিনীতে আনুষ্ঠানিকভাবে যুক্ত হলেন বি-২০২৬ ব্যাচের ৪৬৭ জন নবীন নাবিক। দীর্ঘ ২২ সপ্তাহের কঠোর প্রশিক্ষণ শেষে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:01:49+00:00"
+    },
+    {
+      "title": "নেত্রকোনায় নবম শ্রেণির গণিত পরীক্ষার প্রশ্নফাঁস",
+      "link": "https://www.jagonews24.com/country/news/1184941",
+      "summary": "নেত্রকোনার দুর্গাপুরে ঐতিহ্যবাহী মহারাজা কুমুদ চন্দ্র মেমোরিয়াল পাইলট সরকারি উচ্চ বিদ্যালয়ের (এমকেসিএম) নবম শ্রেণির বার্ষিক পরীক্ষার গণিত বিষয়ের প্রশ্নপত্র ফাঁসের অভিযোগ উঠেছে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:01:04+00:00"
+    },
+    {
+      "title": "অস্বাভাবিক লেনদেনে গোপালগঞ্জে লক্ষাধিক মোবাইল ব্যাংকিং অ্যাকাউন্ট বন্ধ",
+      "link": "https://www.jagonews24.com/economy/news/1184940",
+      "summary": "অস্বাভাবিক লেনদেন শনাক্ত হওয়ায় গোপালগঞ্জ জেলায় প্রায় লক্ষাধিক মোবাইল ব্যাংকিং (এমএফএস) অ্যাকাউন্ট বন্ধ বা স্থগিত করা হয়েছে। বাংলাদেশ...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:00:42+00:00"
+    },
+    {
+      "title": "আস্থা ও বিশ্বাস আমাদের সবচেয়ে বড় মূলধন",
+      "link": "https://www.prothomalo.com/business/analysis/6zks6qdasd",
+      "summary": "ব্যবসা করার জন্য টাকা লাগে ঠিকই, কিন্তু সেটাই একমাত্র উপকরণ নয়। সততা, অঙ্গীকার (কমিটমেন্ট) ও বিশ্বাসযোগ্যতা অর্থের চেয়ে বড় মূলধন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T09:00:00+00:00"
+    },
+    {
+      "title": "জনগণের সহযোগিতা ছাড়া আইনশৃঙ্খলা নিয়ন্ত্রণ কঠিন: এমপি মানিক",
+      "link": "https://www.jagonews24.com/country/news/1184939",
+      "summary": "দেশের আইন-শৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখা, মানুষের জানমালের নিরাপত্তা নিশ্চিত করা এবং গুজব ও নাশকতা প্রতিরোধে সরকারকে জনগণের সহযোগিতা...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:59:32+00:00"
+    },
+    {
+      "title": "সৌদি আরবে সেনা মোতায়েন করছে পাকিস্তান",
+      "link": "https://www.jagonews24.com/international/news/1184938",
+      "summary": "সৌদি আরবের প্রতিরক্ষা সক্ষমতা জোরদার করতে দেশটিতে সেনা মোতায়েন করতে যাচ্ছে পাকিস্তান। সৌদি আরবের প্রতিরক্ষা ব্যবস্থা শক্তিশালী করতে এ পদক্ষেপ নেওয়া হচ্ছে বলে জানিয়েছে পাকিস্তানের সামরিক বাহিনী...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:58:56+00:00"
+    },
+    {
+      "title": "বছরের শুরুতেই ফিলিস্তিনে নির্বাচন চায় ইউরোপের ৮ দেশ",
+      "link": "https://www.jagonews24.com/international/news/1184937",
+      "summary": "২০২৭ সালের প্রথম তিন মাসের মধ্যে ফিলিস্তিনে নির্বাচন আয়োজনের আহ্বান জানিয়েছে ইউরোপের আট দেশ। মাহমুদ আব্বাসের নির্ধারিত সেপ্টেম্বরের নির্বাচনের আগেই ভোট চায় দেশগুলো...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:58:55+00:00"
+    },
+    {
+      "title": "রোমানিয়ায় পাঠানোর প্রলোভনে ২ বাংলাদেশিকে মিশরে জিম্মি",
+      "link": "https://www.jagonews24.com/probash/news/1184936",
+      "summary": "ইউরোপের দেশ রোমানিয়ায় পাঠানোর প্রলোভন দেখিয়ে সাইফুল ও নাইম নামে দুই বাংলাদেশিকে মিশরে এনে চার মাস ধরে আটকে রেখে নির্যাতন, পাসপোর্ট জব্দ ও প্রাণনাশের হুমকি দেওয়ার অভিযোগ...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:57:23+00:00"
+    },
+    {
+      "title": "জামালপুরে রেললাইন কেটে নাশকতার চেষ্টা, অল্পের জন্য রক্ষা",
+      "link": "https://www.jagonews24.com/country/news/1184935",
+      "summary": "জামালপুরে রেললাইনের ফিশপ্লেট ও ক্লিপ খুলে নাশকতার চেষ্টা করেছে দুর্বৃত্তরা। এতে জামালপুর-তারাকান্দি-বঙ্গবন্ধু সেতু পূর্ব রেলপথে সাময়িকভাবে ট্রেন...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:57:19+00:00"
+    },
+    {
+      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have begun crunch talks after the former proposed a unity government.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-29T08:54:45+00:00"
+    },
+    {
+      "title": "ঢাকা বোট ক্লাবের নিয়োগ বিজ্ঞপ্তি, বেতন ৪৫ হাজার টাকা",
+      "link": "https://www.jagonews24.com/jago-jobs/news/1184934",
+      "summary": "ঢাকা বোট ক্লাবের নিয়োগ বিজ্ঞপ্তি, বেতন ৪৫ হাজার টাকা",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:53:45+00:00"
+    },
+    {
+      "title": "১৬ ডিসেম্বরের পর ছাত্রদল নেতাকে হত্যার হুমকি, পাঠানো হলো কাফনের কাপড়",
+      "link": "https://www.jagonews24.com/country/news/1184933",
+      "summary": "১৬ ডিসেম্বরের পর ছাত্রদল নেতাকে হত্যার হুমকি, পাঠানো হলো কাফনের কাপড়",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:51:40+00:00"
+    },
+    {
+      "title": "The unlikely hobby bringing young people back into nature",
+      "link": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
+      "summary": "Foraging is cool again. More and more young people are seeking out edible wild plants across Europe, and many are sharing their journey on social media. ENTR went to Italy to meet a young biologist who has made foraging the centre of her life.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-29T08:50:13+00:00"
+    },
+    {
+      "title": "গোপালগঞ্জে ৫৬ প্লাটুনসহ বিভিন্ন এলাকায় বিজিবি মোতায়েন, ড্রোন ও বডি ক্যামেরায় নজরদারি",
+      "link": "https://www.prothomalo.com/video/bangladesh/xtv7ieij17",
+      "summary": "দেশে আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে ঢাকাসহ বিভিন্ন জেলায় বিজিবি মোতায়েন করা হয়েছে। ২৯ নভেম্বর বিজিবির পাঠানো এক সংবাদ বিজ্ঞপ্তিতে এসব তথ্য জানানো হয়। বিস্তারিত ভিডিও প্রতিবেদনে… দেশে আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে ঢাকাসহ বিভিন্ন জেলায় বিজিবি মোতায়েন করা হয়েছে। ২৯ নভেম্বর বিজিবির পাঠানো এক সংবাদ বিজ্ঞপ্তিতে এসব তথ্য জানানো হয়। বিস্তারিত ভিডিও প্রতিবেদনে…",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:49:27+00:00"
+    },
+    {
+      "title": "সমর্থকরা আচরণবিধি ভাঙলেও শাস্তি পাবেন প্রার্থী: ইসি আনোয়ারুল",
+      "link": "https://www.jagonews24.com/national/news/1184932",
+      "summary": "সমর্থকরা আচরণবিধি ভাঙলেও শাস্তি পাবেন প্রার্থী: ইসি আনোয়ারুল",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:48:06+00:00"
+    },
+    {
+      "title": "ফরিদপুরের সড়কে ঢাল-সরকি নিয়ে বিএনপি নেতাকর্মীদের মহড়া",
+      "link": "https://www.jagonews24.com/country/news/1184931",
+      "summary": "ফরিদপুরের সড়কে ঢাল-সরকি নিয়ে বিএনপি নেতাকর্মীদের মহড়া",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:47:39+00:00"
+    },
+    {
+      "title": "ওয়ানডেতে বাংলাদেশের অসুখ সারাতে ইয়াসির আলীই কি সমাধান",
+      "link": "https://www.prothomalo.com/sports/cricket/44uetay3ik",
+      "summary": "ওয়ানডে ব্যাটিংয়ে বাংলাদেশকে এখন মিডল অর্ডার নিয়েই বেশি ভুগতে হচ্ছে। সর্বশেষ ৫ ইনিংসে বাংলাদেশ একবারও আড়াই শ পেরোতে পারেনি, চারবারই হয়েছে অলআউট।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:46:28+00:00"
+    },
+    {
+      "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+      "link": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+      "summary": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T08:45:43+00:00"
+    },
+    {
+      "title": "প্রধানমন্ত্রিত্ব ছাড়তে রাজি নেতানিয়াহু",
+      "link": "https://www.prothomalo.com/world/middle-east/eus9nwdqos",
+      "summary": "এ প্রস্তাবকে নেতানিয়াহুর পরাজয় মেনে নেওয়ার ইঙ্গিত হিসেবে দেখা হচ্ছে। এরই মধ্যে ইসরায়েলি নেতার প্রধানমন্ত্রিত্বের অবসান ঘটাতে বিকল্প জোট গঠনের বিষয়ে প্রায় একমত হয়েছেন আইজেনকট।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:45:12+00:00"
+    },
+    {
+      "title": "সীতাকুণ্ডে ভাড়া বাসায় তৈরি হচ্ছিল জাল নোট, সরঞ্জামসহ গ্রেফতার ১",
+      "link": "https://www.jagonews24.com/national/news/1184930",
+      "summary": "সীতাকুণ্ডে ভাড়া বাসায় তৈরি হচ্ছিল জাল নোট, সরঞ্জামসহ গ্রেফতার ১",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:41:37+00:00"
+    },
+    {
+      "title": "‘১৭ বছর রাজপথে থাকা নেতাকর্মীরাই ষড়যন্ত্র রুখে দেবে’",
+      "link": "https://www.jagonews24.com/politics/news/1184929",
+      "summary": "‘১৭ বছর রাজপথে থাকা নেতাকর্মীরাই ষড়যন্ত্র রুখে দেবে’",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:40:28+00:00"
+    },
+    {
+      "title": "বন্ধুসভার মাধ্যমে তিস্তার দুর্গম চরে ছড়াচ্ছে শিক্ষার আলো",
+      "link": "https://www.bondhushava.com/feature/5rbzwfpqnv",
+      "summary": "প্রথম দিকে আমাদেরকে অনেক কিছুর মুখোমুখি হতে হয়েছে। শুরুর ছয় থেকে সাত মাস কোনো শ্রেণিকক্ষ ছিল না, ছিল না মাথার ওপর ছাদ। ছিল শুধু একটি বরইগাছ। সেই গাছের ছায়াতেই বসত শ্রেণিকক্ষ। খোলা আকাশের নিচে শিশুদের নিয়ে চলত পড়ালেখা। কখনো রোদ, কখনো বাতাস উপেক্ষা করেই ক্লাস নিয়েছি। সেই বরইগাছ ছিল আমাদের প্রথম শ্রেণিকক্ষ, প্রথম শিক্ষাঙ্গন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:37:00+00:00"
+    },
+    {
+      "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+      "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "A motion had been filed by senior BSW leaders to reject any \"de facto\" support of a far-right government. Party founder Sahra Wagenknecht has said limited cooperation could provide a \"window of opportunity.\" More on DW.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-29T08:34:00+00:00"
+    },
+    {
+      "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+      "link": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+      "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T08:30:03+00:00"
+    },
+    {
+      "title": "দেশে কারফিউ জারি কিংবা সেনাবাহিনী মোতায়েনের পরিকল্পনা নেই",
+      "link": "https://www.jagonews24.com/national/news/1184927",
+      "summary": "দেশে কারফিউ জারি কিংবা সেনাবাহিনী মোতায়েনের পরিকল্পনা নেই",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:29:09+00:00"
+    },
+    {
+      "title": "হকার উচ্ছেদ: অর্থনৈতিক ও রাজনৈতিক ঝুঁকির কথা কি ভাবছে সরকার?",
+      "link": "https://www.prothomalo.com/opinion/column/8e1begzkag",
+      "summary": "সময়টা ২০০৭। সেনানিয়ন্ত্রিত তত্ত্বাবধায়ক সরকারের আমল। ঢাকার ফুটপাতগুলোর চিরচেনা চেহারা একেবারে পাল্টে গেল।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:26:36+00:00"
+    },
+    {
+      "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+      "link": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+      "summary": "McLaren's 2025 world champion, Lando Norris, is third fastest before Sunday's race at the Lusail International Circuit.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T08:24:37+00:00"
+    },
+    {
+      "title": "শিক্ষামন্ত্রীর বড় ভাই এটিএম রেজাউল হক রতন আর নেই",
+      "link": "https://www.jagonews24.com/country/news/1184924",
+      "summary": "শিক্ষামন্ত্রীর বড় ভাই এটিএম রেজাউল হক রতন আর নেই",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:21:46+00:00"
+    },
+    {
+      "title": "গোপালগঞ্জের এক কেন্দ্রের এইচএসসি সম্পূরক পরীক্ষা হবে ফরিদপুরে",
+      "link": "https://www.jagonews24.com/country/news/1184923",
+      "summary": "গোপালগঞ্জের এক কেন্দ্রের এইচএসসি সম্পূরক পরীক্ষা হবে ফরিদপুরে",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:21:45+00:00"
+    },
+    {
+      "title": "শরীয়তপুরে সেনা মোতায়েনের পরিকল্পনা নেই: স্বরাষ্ট্রমন্ত্রী",
+      "link": "https://www.jagonews24.com/national/news/1184922",
+      "summary": "শরীয়তপুরে সেনা মোতায়েনের পরিকল্পনা নেই: স্বরাষ্ট্রমন্ত্রী",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:18:33+00:00"
+    },
+    {
+      "title": "সেন্টমার্টিন-সোনাদিয়ায় কোনো স্থাপনা নির্মাণ করা যাবে না",
+      "link": "https://www.jagonews24.com/national/news/1184921",
+      "summary": "সেন্টমার্টিন-সোনাদিয়ায় কোনো স্থাপনা নির্মাণ করা যাবে না",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:17:31+00:00"
+    },
+    {
+      "title": "গোপালগঞ্জে হচ্ছে না এইচএসসি সাপ্লিমেন্টারি পরীক্ষা, কেন্দ্র অন্য জেলায়",
+      "link": "https://www.jagonews24.com/education/news/1184920",
+      "summary": "গোপালগঞ্জে হচ্ছে না এইচএসসি সাপ্লিমেন্টারি পরীক্ষা, কেন্দ্র অন্য জেলায়",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:17:08+00:00"
+    },
+    {
+      "title": "🔴 Polls open in election that could see Spain's far right enter government",
+      "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+      "summary": "",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-29T08:16:20+00:00"
+    },
+    {
+      "title": "সীমান্তে রাতভর অভিযান, মানব পাচারের অভিযোগে আটক ৫",
+      "link": "https://www.jagonews24.com/country/news/1184919",
+      "summary": "সীমান্তে রাতভর অভিযান, মানব পাচারের অভিযোগে আটক ৫",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:15:39+00:00"
+    },
+    {
+      "title": "ঢাকা-নোয়াখালী রুটে সুবর্ণচর এক্সপ্রেসসহ ৩ ট্রেন চালুর দাবি",
+      "link": "https://www.jagonews24.com/national/news/1184918",
+      "summary": "ঢাকা-নোয়াখালী রুটে সুবর্ণচর এক্সপ্রেসসহ ৩ ট্রেন চালুর দাবি",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:14:37+00:00"
+    },
+    {
+      "title": "স্থানীয় সরকার নির্বাচনে সহিংসতা বরদাশত করা হবে না: ইসি সানাউল্লাহ",
+      "link": "https://www.jagonews24.com/national/news/1184917",
+      "summary": "স্থানীয় সরকার নির্বাচনে সহিংসতা বরদাশত করা হবে না: ইসি সানাউল্লাহ",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:11:20+00:00"
+    },
+    {
+      "title": "দেশবাসীকে যে আহ্বান জানালেন নায়ক সোহেল রানা",
+      "link": "https://www.jagonews24.com/entertainment/news/1184916",
+      "summary": "দেশবাসীকে যে আহ্বান জানালেন নায়ক সোহেল রানা",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:10:48+00:00"
+    },
+    {
+      "title": "সিলেট-সুনামগঞ্জ মহাসড়ক অবরোধ করল শিক্ষার্থীরা",
+      "link": "https://www.jagonews24.com/country/news/1184915",
+      "summary": "সিলেট-সুনামগঞ্জ মহাসড়ক অবরোধ করল শিক্ষার্থীরা",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:10:30+00:00"
+    },
+    {
+      "title": "গোপালগঞ্জ থেকে সরিয়ে নেওয়া হলো এইচএসসির সাপ্লিমেন্টারি পরীক্ষা, দেখে নিন কেন্দ্র",
+      "link": "https://www.prothomalo.com/education/examination/8z1yqbfg3f",
+      "summary": "ঢাকা শিক্ষা বোর্ডের সিদ্ধান্ত অনুযায়ী, গোপালগঞ্জের এইচএসসি সম্পূরক পরীক্ষা হবে ফরিদপুর ও মাদারীপুরের নির্দিষ্ট কেন্দ্রে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:10:00+00:00"
+    },
+    {
+      "title": "ছাত্রদল নেতার কার্যালয়ের সামনে ঝুলছিল কাফনের কাপড়, চিরকুটে হত্যার হুমকি",
+      "link": "https://www.prothomalo.com/bangladesh/district/qs6hj1jhig",
+      "summary": "চিরকুটে ছাত্রদল নেতা আমিরুলকে ১৬ ডিসেম্বর পর্যন্ত সময় দেওয়া হয়েছে। এরপর তাঁকে মারধর ও ছয়টি গুলি করে হত্যার হুমকি দেওয়া হয়েছে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:08:07+00:00"
+    },
+    {
+      "title": "পাবনায় বল্লম নিয়ে থানায় আওয়ামী লীগের হামলা, রাবার বুলেট ছুড়ে ছত্রভঙ্গ পুলিশের",
+      "link": "https://www.prothomalo.com/bangladesh/district/5va17esxdr",
+      "summary": "থানায় হামলার খবর ছড়িয়ে পড়লে বেড়া পৌর বিএনপি ও অন্যান্য অঙ্গ সংগঠনের বিপুলসংখ্যক নেতা-কর্মী থানার ফটকে অবস্থান নেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:07:52+00:00"
+    },
+    {
+      "title": "স্যান্ডপেপার কেলেঙ্কারি নিয়ে সবাই বিরক্ত: কুক",
+      "link": "https://www.jagonews24.com/sports/cricket/1184914",
+      "summary": "স্যান্ডপেপার কেলেঙ্কারি নিয়ে সবাই বিরক্ত: কুক",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:06:51+00:00"
+    },
+    {
+      "title": "১৫ বছরের জন্য জাপানি কনসোর্টিয়ামের কাছে যাচ্ছে শাহজালালের তৃতীয় টার্মিনাল, কী সুবিধা থাকছে",
+      "link": "https://www.prothomalo.com/bangladesh/capital/rtj2dp9q3v",
+      "summary": "চুক্তি অনুযায়ী, চালুর পর তৃতীয় টার্মিনালের যাত্রী ও কার্গো খাতের মোট রাজস্বের ১৩ দশমিক ৫ শতাংশ পাবে বেবিচক। পরবর্তী সময়ে টার্মিনালটি পূর্ণ সক্ষমতায় পৌঁছালে বেবিচকের রাজস্বের অংশ বেড়ে ২৭ শতাংশ হবে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:06:36+00:00"
+    },
+    {
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-29T08:04:28+00:00"
+    },
+    {
+      "title": "প্রাথমিক-মাধ্যমিকের শিক্ষাক্রমে আবার বড় পরিবর্তন হচ্ছে, নতুন বই ২০২৮ সালে",
+      "link": "https://www.prothomalo.com/education/fc4uzg534r",
+      "summary": "২০২৮ সাল থেকে শিক্ষাক্রমে বড় পরিবর্তন আনতে কাজ শুরু করেছে সরকার। সাধারণ ও কারিগরি শিক্ষার সমন্বয়, বিভাগ বিভাজন ও মূল্যায়নব্যবস্থায় আসতে পারে পরিবর্তন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:02:41+00:00"
+    },
+    {
+      "title": "Spain votes in snap election dominated by housing and immigration issues",
+      "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+      "summary": "Polls open in high-stakes general election that could bring the far right into the national government.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T08:01:46+00:00"
+    },
+    {
+      "title": "ইসলামের প্রথম মসজিদ, মহানবী (সা.) যা নিজ হাতে গড়েছেন",
+      "link": "https://www.prothomalo.com/religion/islam/c4dp2sm7yv",
+      "summary": "মদিনায় স্থায়ী হওয়ার পরও তিনি মসজিদটির কথা ভুলে যাননি। প্রতি শনিবার কখনো হেঁটে, আবার কখনো বাহনে চড়ে মসজিদে কুবায় যেতেন, দুই রাকাত নামাজ আদায় করতেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "title": "ইরানের বিরুদ্ধে ইরাক কি ট্রাম্পের হাতিয়ার হয়ে উঠছে",
+      "link": "https://www.prothomalo.com/world/middle-east/m034pxzfi6",
+      "summary": "ইরানের রাষ্ট্রীয় সংবাদমাধ্যম খামেনির উপদেষ্টা মোহসেন রেজায়ির বরাতে বলেছে, ইরান ও ইরাকের অর্থনৈতিক সহযোগিতার সম্পর্কে বিদেশিদের নেতিবাচক প্রভাব বিস্তার করতে দেওয়া উচিত নয়।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "title": "Spain goes to the polls as right-wing bloc eyes victory",
+      "link": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Spaniards are heading to the polls after housing protests and rail disasters have put the EU's fourth-largest economy in focus. The results could bring an end to Pedro Sanchez's center-left leadership.",
       "source": "DW",
       "category": "World",
       "published": "2026-11-29T07:59:00+00:00"
     },
     {
-      "title": "উত্তরের হিমেল হাওয়ায় বাড়ছে শীত, দিনাজপুরে তাপমাত্রা নামল ১৪ ডিগ্রিতে",
-      "link": "https://www.jagonews24.com/country/news/1184911",
-      "summary": "দেশের উত্তরাঞ্চলীয় জেলা দিনাজপুরে জেঁকে বসতে শুরু করেছে শীত। উত্তরের হিমেল হাওয়ায় বাড়ছে ঠান্ডার অনুভূতি। ভোরে হালকা কুয়াশা আর রাতভর ঠান্ডা বাতাসে শীতের আমেজ বাড়ছে...",
-      "source": "Jago News 24",
+      "title": "ভালো চাকরি আর বিয়ের আশ্বাসে সাগরপথে নেওয়া হচ্ছিল মালয়েশিয়া, ৩১৭ জন উদ্ধার, আটক ৭",
+      "link": "https://www.prothomalo.com/bangladesh/district/ixc8pmwih7",
+      "summary": "সাগরে এই অভিযান চালায় কোস্টগার্ড। উদ্ধার হওয়া ব্যক্তিদের মধ্যে ২৭০ জন বাংলাদেশের নাগরিক। অন্যরা কক্সবাজারের রোহিঙ্গা আশ্রয়শিবিরের বাসিন্দা বলে জানিয়েছে কোস্টগার্ড।",
+      "source": "Prothom Alo",
       "category": "Bangladesh",
-      "published": "2026-11-29T07:54:00+00:00"
+      "published": "2026-11-29T07:58:55+00:00"
     },
     {
-      "title": "‘১৬ ডিসেম্বরে ফেরার ঘোষণা থেকে নিজেকে সরিয়ে নিলেন শেখ হাসিনা’",
-      "link": "https://www.jagonews24.com/politics/news/1184910",
-      "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা ১৬ ডিসেম্বর দেশে ফেরার ঘোষণা থেকে নিজেকে একপ্রকার সরিয়ে নিয়েছেন বলে মন্তব্য করেছেন প্রধানমন্ত্রীর...",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:54:00+00:00"
+      "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
+      "summary": "Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T07:58:03+00:00"
     },
     {
-      "title": "সমন্বিত উদ্যোগ ও সামাজিক সচেতনতায় বাল্যবিবাহ নির্মূল সম্ভব",
-      "link": "https://www.jagonews24.com/national/news/1184909",
-      "summary": "বাল্যবিবাহ নির্মূল করতে সব মন্ত্রণালয়ের সমন্বিত উদ্যোগ এবং সামাজিক সচেতনতা প্রয়োজন বলে মন্তব্য করেছেন নারী ও শিশু বিষয়ক এবং সমাজকল্যাণমন্ত্রী অধ্যাপক ডা. এ জেড এম জাহিদ হোসেন...",
-      "source": "Jago News 24",
+      "title": "একটি স্কেচবুক থেকে হাজারো গল্পের জগৎ",
+      "link": "https://www.haal.fashion/lifestyle/fy2j69mulb",
+      "summary": "বিদেশি সুপারহিরোর ভিড়ে নিজেদের গল্প বলার স্বপ্ন নিয়ে শুরু হয়েছিল যাত্রা। এক দশকে সেই স্বপ্ন ঘিরে তৈরি হয়েছে শিল্পীদের বিশাল পরিবার। ঢাকায় বসেছিল তাঁদের মিলনমেলা। নানা আয়োজনে উদ্যাপিত হয়েছে আঁকাআঁকির এক দশক।",
+      "source": "Prothom Alo",
       "category": "Bangladesh",
-      "published": "2026-11-29T07:53:49+00:00"
+      "published": "2026-11-29T07:57:52+00:00"
+    },
+    {
+      "title": "তিন হৃৎপিণ্ড, নীল রক্ত নিয়ে অক্টোপাস কী করে",
+      "link": "https://www.kishoralo.com/feature/48np834ltc",
+      "summary": "মানুষের শরীরে একটি হৃৎপিণ্ড। সেটি সারা শরীরে রক্ত পাম্প করে। অক্টোপাসের আছে তিনটি হৃৎপিণ্ড। শুনতে অদ্ভুত হলেও প্রতিটির কাজ বেশ গুরুত্বপূর্ণ",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T07:56:22+00:00"
     },
     {
       "title": "বন্ধুদের পরামর্শে রেস্তোরাঁ খুলেছিলেন জিম, তারপর যা হলো",
@@ -52,28 +492,12 @@
       "published": "2026-11-29T07:50:00+00:00"
     },
     {
-      "title": "পাংশায় দুই ইউনিয়ন পরিষদে আগুন দেওয়ার চেষ্টা",
-      "link": "https://www.jagonews24.com/country/news/1184908",
-      "summary": "রাজবাড়ীর পাংশা উপজেলার সরিষা ও মৌরাট ইউনিয়ন পরিষদের বারান্দায় আগুন দেওয়ার চেষ্টা করেছে অজ্ঞাত দুর্বৃত্তরা...",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:48:15+00:00"
-    },
-    {
       "title": "জাহাজে আসত সিমেন্ট, এখন আসে কাঁচামাল",
       "link": "https://www.prothomalo.com/business/5u3u8vr976",
       "summary": "চট্টগ্রাম বন্দরের পুরোনো আমদানির পরিসংখ্যানেই সিমেন্টশিল্পের উত্থানের চিত্র পাওয়া যায়।",
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-11-29T07:45:00+00:00"
-    },
-    {
-      "title": "পারল না আর্জেন্টিনা, শেষ হাসি যুক্তরাজ্যের",
-      "link": "https://www.jagonews24.com/international/news/1184907",
-      "summary": "ফকল্যান্ড দ্বীপপুঞ্জ উপকূলে যুক্তরাজ্যের তেল উত্তোলন বন্ধে আর্জেন্টিনার আবেদন খারিজ করেছেন আন্তর্জাতিক আদালত। এতে দ্বীপটির সার্বভৌমত্ব দাবিতে বড় ধাক্কা খেল দেশটি।",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:43:07+00:00"
     },
     {
       "title": "একঝলক (২৯ নভেম্বর ২০২৬)",
@@ -84,20 +508,12 @@
       "published": "2026-11-29T07:42:58+00:00"
     },
     {
-      "title": "‘স্বামী তো আগে যেতে হবে, তারপর না তার পায়ের নিচে আমার বেহেশত হতে হবে’",
-      "link": "https://www.jagonews24.com/politics/news/1184904",
-      "summary": "নারী-পুরুষের বৈষম্য তুলে ধরে মুসলিম লীগের সভাপতি জুবাইদা কাদের চৌধুরী বলেছেন, অনেক সময় বলা হয়েছে, স্বামীর পায়ের নিচে স্ত্রীর বেহেশত...",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:41:19+00:00"
-    },
-    {
-      "title": "থার্ড টার্মিনালে চেক-ইনে বিজনেস ক্লাসে ৫-১০, ইকোনমিতে ২০-৩০ মিনিট",
-      "link": "https://www.jagonews24.com/national/news/1184903",
-      "summary": "নতুন টার্মিনালে বিজনেস ক্লাসের যাত্রীদের চেক-ইন কাউন্টারে গড়ে ৫ থেকে ১০ মিনিট এবং ইকোনমি ক্লাসের যাত্রীদের ২০ থেকে ৩০ মিনিটের মধ্যে সেবা দেওয়ার মানদণ্ড নির্ধারণ করা হয়েছে...",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:39:57+00:00"
+      "title": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
+      "link": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+      "summary": "Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot me Sunday morning for talks on forming a potential coalition that could see the two men alternate stints as prime minister. Neither man's political bloc won a clear majority in the October parliamentary elections.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-29T07:41:15+00:00"
     },
     {
       "title": "উন্নয়ন কতটা মানবিক, তা কীভাবে পরিমাপ করা হবে",
@@ -114,14 +530,6 @@
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-11-29T07:36:26+00:00"
-    },
-    {
-      "title": "ইসির মেরুদণ্ড আরও শক্ত হওয়া দরকার: কাদের সিদ্দিকী",
-      "link": "https://www.jagonews24.com/politics/news/1184902",
-      "summary": "নির্বাচন সুষ্ঠু, অবাধ ও নিরপেক্ষ করতে নির্বাচন কমিশনের মেরুদণ্ড আরও শক্ত হওয়া প্রয়োজন বলে মন্তব্য করেছেন কৃষক শ্রমিক জনতা লীগের সভাপতি...",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:35:14+00:00"
     },
     {
       "title": "হাতির তাণ্ডব থেকে ফসল রক্ষায় আসামের গ্রামে অভিনব উদ্যোগ",
@@ -148,44 +556,12 @@
       "published": "2026-11-29T07:26:15+00:00"
     },
     {
-      "title": "নামের আগে ‘ইঞ্চি’ বা ‘ইকু’ লিখলে প্রোগ্রামে যাবেন না আইমান আল জাওহারী",
-      "link": "https://www.jagonews24.com/social-media/news/1184901",
-      "summary": "নামের আগে ‘ইঞ্চি’ বা ‘ইকু’ লিখলে প্রোগ্রামে যাবেন না বলে জানিয়েছেন ইসলামি বক্তা আইমান আল জাওহারী। ২৮ নভেম্বর রাত ১০টা ৪১ মিনিটে...",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:24:19+00:00"
-    },
-    {
       "title": "সন্ত্রাসবিরোধী আইনের মামলায় মনিরুলের স্ত্রী ও দুই শ্যালক গ্রেপ্তার",
       "link": "https://www.prothomalo.com/bangladesh/crime/gg0jrg8s1s",
       "summary": "আজ রোববার সকালে রাজধানীর মিরপুর ডিওএইচএস ও মিরপুরের রাকিন সিটি থেকে তিনজনকে গ্রেপ্তার করা হয়।",
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-11-29T07:23:35+00:00"
-    },
-    {
-      "title": "বাঁধনকে হামলায় ঘটনায় তিন বাংলাদেশির বিরুদ্ধে তদন্ত শুরু",
-      "link": "https://www.jagonews24.com/entertainment/news/1184900",
-      "summary": "অভিনেত্রী আজমেরী হক বাঁধনের ওপর হামলা ও হেনস্তার ঘটনায় তিন বাংলাদেশি নাগরিকের বিরুদ্ধে তদন্ত শুরু হয়েছে। এ ঘটনায় সন্দেহভাজনদের বাড়িতে.....",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:20:49+00:00"
-    },
-    {
-      "title": "‘ভাই’ ডেকেও স্ট্যালিনের মন পেলেন না রাহুল গান্ধী, সমর্থন মোদীর বিলেই",
-      "link": "https://www.jagonews24.com/international/news/1184899",
-      "summary": "ভারতের লোকসভার আসন ৮৫০ করার বিলের বিরোধিতায় স্ট্যালিনকে ‘ভাই’ ডেকেও পাশে পাননি রাহুল গান্ধী। তামিলনাড়ুর স্বার্থ রক্ষিত হওয়ায় মোদির বিলেই সমর্থন দিয়েছে ডিএমকে।",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:20:16+00:00"
-    },
-    {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-11-29T07:19:21+00:00"
     },
     {
       "title": "সোহরাওয়ার্দীতে নয়, নয়াপল্টনে হবে বিএনপির মঙ্গলবারের সমাবেশ",
@@ -196,28 +572,12 @@
       "published": "2026-11-29T07:18:57+00:00"
     },
     {
-      "title": "থার্ড টার্মিনালে যাত্রীসেবার মান নিশ্চিত না হলে ৩৫ হাজার ডলার জরিমানা",
-      "link": "https://www.jagonews24.com/national/news/1184898",
-      "summary": "থার্ড টার্মিনালে যাত্রীসেবার মান নিশ্চিত না হলে ৩৫ হাজার ডলার জরিমানা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:17:54+00:00"
-    },
-    {
       "title": "বিশ্ববিদ্যালয়ে ভর্তি পরামর্শ–৯: পড়ার বিষয় হিসেবে কেন বেছে নেবেন আন্তর্জাতিক সম্পর্ক",
       "link": "https://www.prothomalo.com/education/admission/t6r2wb98kr",
       "summary": "বিশ্বরাজনীতি মানেই নতুন নতুন ঘটনা আর নতুন নতুন আলোচনা। এসব নিয়েই বিশ্ববিদ্যালয়ে পড়ার বিষয় আন্তর্জাতিক সম্পর্ক বা ইন্টারন্যাশনাল রিলেশনস (আইআর)। এ বিষয়টি কেবল সীমানা ও ভূরাজনীতির গণ্ডিতে সীমাবদ্ধ নয়; এটি বিশ্বরাজনীতি, অর্থনীতি, কূটনীতি এবং বৈশ্বিক শক্তির ভারসাম্যের চালচিত্র অনুধাবনের এক সুনির্দিষ্ট ক্ষেত্র। আজকের দিনে যখন প্রতিটি রাষ্ট্র অর্থনৈতিক মন্দা, জলবা",
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-11-29T07:15:10+00:00"
-    },
-    {
-      "title": "তৃতীয় দিন শেষেও চাপে ভারত, ২৪৩ রানে এগিয়ে নিউজিল্যান্ড",
-      "link": "https://www.jagonews24.com/sports/cricket/1184897",
-      "summary": "তৃতীয় দিন শেষেও চাপে ভারত, ২৪৩ রানে এগিয়ে নিউজিল্যান্ড",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:14:52+00:00"
     },
     {
       "title": "নগ্নতা চরিত্রকে জীবন্ত করে তোলার উপকরণ, নিজেকে প্রদর্শনের মাধ্যম নয়: মনিকা বেলুচ্চি",
@@ -244,84 +604,12 @@
       "published": "2026-11-29T07:13:27+00:00"
     },
     {
-      "title": "জীবনানন্দের ‘আজকে রাতে’: সময়, মানুষ ও পৃথিবীর স্মৃতি",
-      "link": "https://nagorik.prothomalo.com/ayojon/v21ibab3pl",
-      "summary": "জীবনানন্দ দাশের কবিতা ‘আজকে রাতে’র বিশ্লেষণে দেখা যায়, তাঁর ব্যক্তিগত অনুভূতি ক্রমে বৃহত্তর ইতিহাস ও সময়ের পরিপ্রেক্ষিতে বিকশিত হয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:11:59+00:00"
-    },
-    {
       "title": "Is there still hope for democracy in the Middle East?",
       "link": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
       "summary": "Democratic indicators may be abysmally low in the MENA region, but Arab democracy is not dead.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T07:11:21+00:00"
-    },
-    {
-      "title": "শুটিং সেট থেকে রণবীরের গোপন ছবি ফাঁস",
-      "link": "https://www.jagonews24.com/entertainment/news/1184895",
-      "summary": "শুটিং সেট থেকে রণবীরের গোপন ছবি ফাঁস",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:07:48+00:00"
-    },
-    {
-      "title": "স্কুলগেটে বাঁধা ছিল ককটেল সদৃশ বস্তু",
-      "link": "https://www.jagonews24.com/country/news/1184894",
-      "summary": "স্কুলগেটে বাঁধা ছিল ককটেল সদৃশ বস্তু",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:07:05+00:00"
-    },
-    {
-      "title": "ঢাকা ও চট্টগ্রামে নিউরোসায়েন্স সেন্টার স্থাপন করা হবে",
-      "link": "https://www.jagonews24.com/health/news/1184893",
-      "summary": "ঢাকা ও চট্টগ্রামে নিউরোসায়েন্স সেন্টার স্থাপন করা হবে",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:05:04+00:00"
-    },
-    {
-      "title": "প্রতিষ্ঠার ৫২ বছর পেরিয়েছে, সরকারি বিদ্যালয়টিতে নেই সুপেয় পানি ও শৌচাগার",
-      "link": "https://www.prothomalo.com/bangladesh/district/ppcu4azmrc",
-      "summary": "প্রতিষ্ঠার ৫২ বছর পেরিয়ে গেলেও বিদ্যালয়টির অবকাঠামোগত উন্নয়ন হয়নি। সংকটে শিক্ষার্থীদের পড়াশোনাও ব্যাহত হচ্ছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:04:01+00:00"
-    },
-    {
-      "title": "জুরেলের লড়াই, বুমরার প্রত্যাবর্তনেও চালকের আসনে নিউজিল্যান্ড",
-      "link": "https://www.prothomalo.com/sports/cricket/96fpy8h2eu",
-      "summary": "ক্রাইস্টচার্চ টেস্টে চালকের আসনে নিউজিল্যান্ড। তৃতীয় দিন শেষে তাদের লিড ২৪৩ রান, হাতে রয়েছে আরও সাত উইকেট।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:00:20+00:00"
-    },
-    {
-      "title": "শুধু নির্দিষ্ট এলাকায় নয়, ঢাকাজুড়েই নাভানার আবাসনের উদ্যোগ",
-      "link": "https://www.prothomalo.com/business/xcngz07yow",
-      "summary": "নাভানা গ্রুপের চেয়ারম্যান শফিউল ইসলামের নেতৃত্বে ১৯৯৬ সালে নাভানা রিয়েল এস্টেট লিমিটেডের যাত্রা শুরু হয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T07:00:00+00:00"
-    },
-    {
-      "title": "বেসরকারি বিনিয়োগে নতুন সম্ভাবনা কি তৈরি হবে",
-      "link": "https://www.prothomalo.com/opinion/column/fcr016hm8v",
-      "summary": "ইনভেস্ট বাংলাদেশের তথ্য অনুযায়ী, পাঁচটি রাষ্ট্রায়ত্ত শিল্প করপোরেশনের আওতায় ইতিমধ্যে ৪৪টি বিনিয়োগের সুযোগ চিহ্নিত করা হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:58:07+00:00"
-    },
-    {
-      "title": "ভূমিকম্পে লস অ্যাঞ্জেলেসে উড়োজাহাজের অবতরণ বাতিল",
-      "link": "https://www.prothomalo.com/video/international/4qwfrdtdn4",
-      "summary": "যুক্তরাষ্ট্রের লস অ্যাঞ্জেলেসে ৫ মাত্রার ভূমিকম্পের সময় ডেলটার একটি উড়োজাহাজকে অবতরণ না করার নির্দেশ দেওয়া হয়। পরে ৩ দশমিক ৭ মাত্রার পরাঘাত অনুভূত হয়। দেখুন ভিডিওতে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:56:26+00:00"
     },
     {
       "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
@@ -332,188 +620,12 @@
       "published": "2026-11-29T06:55:54+00:00"
     },
     {
-      "title": "বরগুনা থেকে ঢাকাগামী বাস চলাচল বন্ধ",
-      "link": "https://www.jagonews24.com/country/news/1184892",
-      "summary": "বরগুনা থেকে ঢাকাগামী বাস চলাচল বন্ধ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:55:44+00:00"
-    },
-    {
-      "title": "ইউপি নির্বাচনে কেউ যাতে ‘ফাউল’ করার নিয়তে মাঠে না নামেন: সিইসি",
-      "link": "https://www.prothomalo.com/politics/c2e5t5acbz",
-      "summary": "ইউপি নির্বাচন সামনে রেখে রাজনৈতিক দলগুলোর সঙ্গে ইসির সংলাপের প্রথম দিনের সূচনা বক্তব্যে সিইসি এ কথা বলেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:50:45+00:00"
-    },
-    {
-      "title": "নড়াইল-ঢাকা বাস চলাচল বন্ধ",
-      "link": "https://www.jagonews24.com/country/news/1184890",
-      "summary": "নড়াইল-ঢাকা বাস চলাচল বন্ধ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:50:02+00:00"
-    },
-    {
-      "title": "জাপানের সঙ্গে চুক্তি কাল, পুরোদমে চালু ২০২৮ সালের ফেব্রুয়ারিতে",
-      "link": "https://www.jagonews24.com/national/news/1184889",
-      "summary": "জাপানের সঙ্গে চুক্তি কাল, পুরোদমে চালু ২০২৮ সালের ফেব্রুয়ারিতে",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:47:56+00:00"
-    },
-    {
-      "title": "নোয়াখালীতে চলন্ত বাসে আগুন, ছড়িয়ে পড়েছে ভিডিও",
-      "link": "https://www.prothomalo.com/bangladesh/district/l77ovez11x",
-      "summary": "আজ রোববার সকালে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর সহযোগী সংগঠনের একাধিক নেতা-কর্মী নিজেদের ফেসবুক আইডিতে আগুন দেওয়ার ভিডিও পোস্ট করেন। এরপর বিষয়টি জানাজানি হয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:47:00+00:00"
-    },
-    {
-      "title": "রেললাইনে নাশকতা, চালকের সতর্কতায় রক্ষা পেল দুই ট্রেন",
-      "link": "https://www.jagonews24.com/country/news/1184888",
-      "summary": "রেললাইনে নাশকতা, চালকের সতর্কতায় রক্ষা পেল দুই ট্রেন",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:45:39+00:00"
-    },
-    {
-      "title": "পেছন থেকে কাভার্ড ভ্যানের ধাক্কা, মহাসড়কে অটোরিকশাচালক ও এক নারী নিহত",
-      "link": "https://www.prothomalo.com/bangladesh/district/3ybrt0m4az",
-      "summary": "সকালে রাজারহাট এলাকায় পৌঁছালে অটোরিকশাটিকে একটি কাভার্ড ভ্যান পেছন থেকে ধাক্কা দেয়। এ ঘটনায় চালক ও যাত্রী ঘটনাস্থলেই মারা যান।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:44:37+00:00"
-    },
-    {
-      "title": "চট্টগ্রামের রাউজানে বিদেশি পিস্তলসহ যুবক গ্রেফতার",
-      "link": "https://www.jagonews24.com/national/news/1184887",
-      "summary": "চট্টগ্রামের রাউজানে বিদেশি পিস্তলসহ যুবক গ্রেফতার",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:44:31+00:00"
-    },
-    {
-      "title": "তরবারি দিয়ে বইয়ের পাতা উল্টে দিলেন ধূর্জটি মঙ্গল",
-      "link": "https://www.prothomalo.com/entertainment/drama/hn8vnib4tc",
-      "summary": "খাপ থেকে তরবারি বের করলেন অভিনেতা। তবে প্রতিপক্ষকে আঘাত করতে নয়, প্রম্পটারের সামনে রাখা বইয়ের পাতা ওল্টাতে। এমন নাটকীয় ভঙ্গিতে কাজটি করলেন, যেন সেটিও যাত্রাপালারই দৃশ্য। দর্শকদের মধ্যে হাসির রোল উঠল। সময় কমাতে একটি দৃশ্য বাদ দেওয়ার সিদ্ধান্ত হয়েছিল। সে অনুযায়ী গ্রাম্য বধূ আব্বাসীর বদলে মঞ্চে ঢুকে পড়েছেন মুর্শিদকুলি খাঁর সহকারী সিপাহসালার সুজাউদ্দিন। তাঁকে দে",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:43:33+00:00"
-    },
-    {
-      "title": "ইসলাম মওলা: বংশের শিকড় থেকে আল্লাহর প্রেম",
-      "link": "https://www.jagonews24.com/national/news/1184886",
-      "summary": "ইসলাম মওলা: বংশের শিকড় থেকে আল্লাহর প্রেম",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:42:52+00:00"
-    },
-    {
-      "title": "কালো টাকা ও পেশি শক্তির প্রভাবমুক্ত ইউপি নির্বাচনের প্রত্যাশা দলগুলোর",
-      "link": "https://www.jagonews24.com/national/news/1184885",
-      "summary": "কালো টাকা ও পেশি শক্তির প্রভাবমুক্ত ইউপি নির্বাচনের প্রত্যাশা দলগুলোর",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:42:49+00:00"
-    },
-    {
-      "title": "সিনেমায় নগ্ন হওয়া নিয়ে যে ব্যাখ্যা দিলেন মনিকা বেলুচ্চি",
-      "link": "https://www.jagonews24.com/entertainment/news/1184884",
-      "summary": "সিনেমায় নগ্ন হওয়া নিয়ে যে ব্যাখ্যা দিলেন মনিকা বেলুচ্চি",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:42:41+00:00"
-    },
-    {
-      "title": "গোপালগঞ্জের এইচএসসি সম্পূরক পরীক্ষা হবে ফরিদপুর ও মাদারীপুরে",
-      "link": "https://www.prothomalo.com/bangladesh/ea19e6ksr4",
-      "summary": "এ বছরের উচ্চমাধ্যমিক সার্টিফিকেট (এইচএসসি) ও সমমানের পরীক্ষায় এক বা দুই বিষয়ে অকৃতকার্য হওয়া পরীক্ষার্থীদের সম্পূরক (সাপ্লিমেন্টারি) পরীক্ষা শুরু হচ্ছে আগামী ১ ডিসেম্বর।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:41:18+00:00"
-    },
-    {
       "title": "Journalism is quietly stifled across Latin America",
       "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
       "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T06:41:06+00:00"
-    },
-    {
-      "title": "ওয়ালটনে সেলস ম্যানেজার নিয়োগ, আবেদন অনলাইনে",
-      "link": "https://www.jagonews24.com/jago-jobs/news/1184882",
-      "summary": "ওয়ালটনে সেলস ম্যানেজার নিয়োগ, আবেদন অনলাইনে",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:38:41+00:00"
-    },
-    {
-      "title": "আইনশৃঙ্খলা বাহিনী দায়িত্ব পালন না করলে সার্বভৌমত্ব হুমকির মুখে পড়বে",
-      "link": "https://www.jagonews24.com/politics/news/1184881",
-      "summary": "আইনশৃঙ্খলা বাহিনী দায়িত্ব পালন না করলে সার্বভৌমত্ব হুমকির মুখে পড়বে",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:36:42+00:00"
-    },
-    {
-      "title": "নওগাঁয় বাস চলাচল বন্ধ",
-      "link": "https://www.jagonews24.com/country/news/1184880",
-      "summary": "নওগাঁয় বাস চলাচল বন্ধ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:34:14+00:00"
-    },
-    {
-      "title": "গোপালগঞ্জে ভাঙচুর করে পালিয়ে যান ভারতে, ফেরার সময় সীমান্তে তরুণ আটক: বিজিবি",
-      "link": "https://www.prothomalo.com/bangladesh/district/vdwrnmk5bm",
-      "summary": "২৬ নভেম্বর অবৈধভাবে সীমান্ত পেরিয়ে ভারতে যান প্রান্ত। এরপর তিনি পশ্চিমবঙ্গের উত্তর চব্বিশ পরগনার একটি গ্রামে অবস্থান করছিলেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:31:37+00:00"
-    },
-    {
-      "title": "বড় ভূমিকম্প হচ্ছে, ফিরে যাও: মার্কিন বিমানবন্দরে রুদ্ধশ্বাস মুহূর্ত",
-      "link": "https://www.jagonews24.com/international/news/1184879",
-      "summary": "বড় ভূমিকম্প হচ্ছে, ফিরে যাও: মার্কিন বিমানবন্দরে রুদ্ধশ্বাস মুহূর্ত",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:26:33+00:00"
-    },
-    {
-      "title": "অর্থ আত্মসাৎ: দুদকের মামলায় রেল কর্মকর্তার কারাদণ্ড",
-      "link": "https://www.jagonews24.com/law-courts/news/1184878",
-      "summary": "অর্থ আত্মসাৎ: দুদকের মামলায় রেল কর্মকর্তার কারাদণ্ড",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:25:05+00:00"
-    },
-    {
-      "title": "নির্মাণসামগ্রীর চড়া দামে ব্যাহত নির্মাণ",
-      "link": "https://www.prothomalo.com/business/7zeqigqnut",
-      "summary": "ট্রেডিং করপোরেশন অব বাংলাদেশের (টিসিবি) তথ্য অনুযায়ী, গত বছর মৌসুমের এই সময়ে প্রতি টন ৬০ গ্রেডের রডের দাম ছিল ৮১ থেকে ৮৬ হাজার টাকা। আর ৪০ গ্রেডের রড ছিল ৭৫ থেকে ৭৯ হাজার টাকা।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:22:50+00:00"
-    },
-    {
-      "title": "শরীয়তপুর থেকে ঢাকার পথে স্বাভাবিকভাবেই চলছে যানবাহন",
-      "link": "https://www.jagonews24.com/country/news/1184877",
-      "summary": "শরীয়তপুর থেকে ঢাকার পথে স্বাভাবিকভাবেই চলছে যানবাহন",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:22:07+00:00"
-    },
-    {
-      "title": "মৌসুমের সর্বনিম্ন তাপমাত্রা আজ তেঁতুলিয়ায়, কত ডিগ্রি সেলসিয়াস",
-      "link": "https://www.prothomalo.com/bangladesh/district/pscabb3kju",
-      "summary": "এক সপ্তাহ ধরে আকাশে মেঘ আর কুয়াশার পরিমাণ কমেছে। এতে বাড়তে থাকে উত্তরের হিমেল বাতাসের দাপট।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:21:46+00:00"
     },
     {
       "title": "India, Denmark adopt five-year action plan to boost ties",
@@ -524,36 +636,12 @@
       "published": "2026-11-29T06:15:00+00:00"
     },
     {
-      "title": "Spain votes in election that could see far-right Vox enter government",
-      "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-      "summary": "Spaniards are voting Sunday in a closely watched election that looks likely to bring a coalition of conservatives and the country's rising far right to power. But Socialist Prime Minister Pedro Sanchez has said his party's internal polling still gives it a clear pathway to forming government.",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-11-29T06:14:36+00:00"
-    },
-    {
       "title": "Mike Love, Beach Boys co-founder, has died aged 85",
       "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "The Beach Boys were known for hits such as \"Surfin' USA\" and \"California Girls,\" among many others. Love had called off several shows this year.",
       "source": "DW",
       "category": "World",
       "published": "2026-11-29T06:06:00+00:00"
-    },
-    {
-      "title": "প্রতি বেলায় কি প্রোটিন খাওয়া জরুরি",
-      "link": "https://www.prothomalo.com/lifestyle/health/wbt9gurahj",
-      "summary": "পেশি গঠন, কোষের বৃদ্ধি ও ক্ষয়পূরণ থেকে শুরু করে রোগ প্রতিরোধক্ষমতা বজায় রাখা, শরীরের নানা কাজে প্রোটিনের গুরুত্বপূর্ণ ভূমিকা আছে। সুস্থ থাকতে প্রতিদিন পর্যাপ্ত প্রোটিন খাওয়া প্রয়োজন। কিন্তু প্রতি বেলায় কি প্রোটিন খেতেই হবে? স্বাস্থ্যবিষয়ক ওয়েবসাইট ‘ভেরিওয়েল হেলথ’–এর এক প্রতিবেদনে মার্কিন পুষ্টিবিদ ও একাডেমি অব নিউট্রিশন অ্যান্ড ডায়েটেটিকসের জাতীয় মুখপাত্র গ্",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:03:13+00:00"
-    },
-    {
-      "title": "আনন্দ-উচ্ছ্বাসে শিক্ষাবর্ষের বিদায়",
-      "link": "https://www.prothomalo.com/photo/bangladesh/6deesb9vjz",
-      "summary": "শিক্ষাবর্ষ একেবারে শেষ প্রান্তে। তার আগে ছোট্ট শিক্ষার্থীদের জন্য আনন্দের এক দিন—ক্লাস পার্টি।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T06:00:00+00:00"
     },
     {
       "title": "Swiss vote on easing arms export rules amid debate over neutrality",
@@ -714,100 +802,12 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-11-29T00:15:37+00:00"
-    },
-    {
-      "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "summary": "Iran's army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T00:00:47+00:00"
-    },
-    {
-      "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-      "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-      "summary": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T23:57:47+00:00"
-    },
-    {
-      "title": "Miraculous rescue of boy from borehole in Indonesia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-      "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T23:53:41+00:00"
-    },
-    {
-      "title": "Neo-Nazi organisation marches through Sweden’s capital",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
-      "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T23:37:11+00:00"
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-11-28T23:14:55+00:00"
-    },
-    {
-      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T22:52:21+00:00"
-    },
-    {
-      "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
-      "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "As Russian strikes continue, the Ukrainian authorities have announced restrictions on media outlets reporting on damage to critical infrastructure.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-11-28T22:44:00+00:00"
-    },
-    {
-      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-      "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T22:01:23+00:00"
-    },
-    {
-      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-      "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T22:00:22+00:00"
-    },
-    {
-      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-      "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-      "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-28T21:34:07+00:00"
-    },
-    {
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-11-28T20:57:51+00:00"
     }
   ],
   "sourceErrors": [
     "The Daily Star: no items parsed",
     "bdnews24.com: not well-formed (invalid token): line 8, column 46",
-    "Bangla News 24: HTTP Error 404: Not Found",
+    "Bangla News 24: HTTP Error 403: Forbidden",
     "Jugantor: HTTP Error 403: Forbidden",
     "Kaler Kantho: HTTP Error 403: Forbidden"
   ],
