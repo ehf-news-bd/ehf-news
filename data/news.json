@@ -1,8 +1,80 @@
 {
-  "updatedAt": "2026-11-29T20:37:30.326344+00:00",
+  "updatedAt": "2026-11-29T21:35:27.263100+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-29T21:25:49+00:00"
+    },
+    {
+      "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+      "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+      "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end the war in Gaza. The Israeli government said the pilot deployment has one mission: “disarming Hamas”.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-29T21:15:54+00:00"
+    },
+    {
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T21:14:23+00:00"
+    },
+    {
+      "title": "Egypt football fans pay tribute to victims of road tragedy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+      "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T21:13:20+00:00"
+    },
+    {
+      "title": "তাইওয়ানে স্থানীয় নির্বাচনে ক্ষমতাসীন দলের জয়জয়কার, চীনের হুমকি",
+      "link": "https://www.prothomalo.com/world/asia/4ri1q6ns6m",
+      "summary": "চীনের তাইওয়ান বিষয়ক দপ্তর বলেছে, সরকার তাইওয়ানের স্বাধীনতাকামীদের কঠোরভাবে দমন করবে, বাইরের যেকোনো হস্তক্ষেপ রুখে দেবে এবং দুই ভূখণ্ডকে এক করার কাজ এগিয়ে নেবে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-29T21:04:01+00:00"
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-29T21:00:57+00:00"
+    },
+    {
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T20:55:32+00:00"
+    },
+    {
+      "title": "সাতক্ষীরায় ধর্ম অবমাননার অভিযোগে পিটিয়ে হত্যা, জামায়াত নেতা গ্রেফতার",
+      "link": "https://www.jagonews24.com/country/news/1185170",
+      "summary": "সাতক্ষীরার দেবহাটায় ধর্ম অবমাননার অভিযোগে ওয়াহেদুজ্জামান সানা ওরফে শামীমকে পিটিয়ে হত্যার ঘটনায় কুলিয়া ইউনিয়ন জামায়াতের সেক্রেটারি সাদিকুল ইসলামকে গ্রেফতার করেছে পুলিশ...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T20:53:20+00:00"
+    },
+    {
+      "title": "Sweden’s outgoing PM moves closer to securing second term",
+      "link": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
+      "summary": "Sweden’s outgoing conservative prime minister on Sunday took a major step towards forming a new four-party minority government after winning the political support from a kingmaker party. Lawmakers will vote on the country’s prime minister on Monday, nearly three months after the general elections were held.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-29T20:50:13+00:00"
+    },
     {
       "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
       "link": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-xml-mrss",
@@ -140,17 +212,17 @@
       "published": "2026-11-29T19:34:46+00:00"
     },
     {
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T19:34:45+00:00"
     },
     {
-      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T19:34:45+00:00"
@@ -188,9 +260,9 @@
       "published": "2026-11-29T19:25:44+00:00"
     },
     {
-      "title": "Voter survey puts Spain’s conservatives, far right within reach of majority",
+      "title": "Vote counting underway after polls close across Spain",
       "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
-      "summary": "Socialist Prime Minister Pedro Sanchez's party projected to finish second.",
+      "summary": "A voter survey projected Socialist Prime Minister Pedro Sanchez's party would finish second.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T19:20:37+00:00"
@@ -284,7 +356,7 @@
       "published": "2026-11-29T18:42:20+00:00"
     },
     {
-      "title": "Spain election results live: Votes counted as polls indicate close result",
+      "title": "Spain election results live: Early count indicates tight race",
       "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
       "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
       "source": "Al Jazeera",
@@ -452,14 +524,6 @@
       "published": "2026-11-29T17:32:10+00:00"
     },
     {
-      "title": "শ্রমিকদের বিক্ষোভ কমছে, কারখানায় উৎপাদন শুরু",
-      "link": "https://www.prothomalo.com/business/industry/p9w6iaqsa3",
-      "summary": "আজ রোববার পরিস্থিতির আরও কিছুটা উন্নতি হয়েছে। তাতে বন্ধ থাকা কারখানার সংখ্যা কমে এসেছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:30:00+00:00"
-    },
-    {
       "title": "রাজধানীর নর্দায় বাসে আগুন",
       "link": "https://www.jagonews24.com/national/news/1185163",
       "summary": "রাত ১০টা ২৭ মিনিটে ফায়ার সার্ভিস আগুন লাগার খবর পায়। ফায়ার সার্ভিসের দুটি ইউনিট ঘটনাস্থলে পৌছে আগুন নেভানোর কাজ শুরু করে...",
@@ -474,22 +538,6 @@
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-11-29T17:28:34+00:00"
-    },
-    {
-      "title": "ব্যালারাটের বসন্ত উৎসব ও নকীব খানের সংগীতসন্ধ্যা",
-      "link": "https://nagorik.prothomalo.com/durporobash/vzzqconmr5",
-      "summary": "পিঠা উৎসব, মাল্টিকালচারাল সাংস্কৃতিক পরিবেশনা, প্রথম বাংলা ম্যাগাজিনের মোড়ক উন্মোচন এবং কিংবদন্তি শিল্পী নকীব খানের মনোমুগ্ধকর সংগীত পরিবেশনায় মুখর হলো অস্ট্রেলিয়ার ব্যালারাট শহর। ৭ নভেম্বর ২০২৬, অস্ট্রেলিয়ার ভিক্টোরিয়া অঙ্গরাজ্যের ঐতিহাসিক ব্যালারাট শহরে অত্যন্ত উৎসবমুখর পরিবেশে অনুষ্ঠিত হলো ব্যালারাট বাংলাদেশি অ্যাসোসিয়েশন ইনকরপোরেটেড (বিবিএআই) আয়োজ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:23:42+00:00"
-    },
-    {
-      "title": "রাফিনিয়ার হ্যাটট্রিক, এল ক্লাসিকোয় হেরে যাওয়া বার্সেলোনা এখন ৬ পয়েন্টে এগিয়ে",
-      "link": "https://www.prothomalo.com/sports/football/hh9666ifw8",
-      "summary": "দেপোর্তিভো ১ : ৫ বার্সেলোনা বার্সেলোনার অক্টোবর শেষ হয়েছিল এল ক্লাসিকোয় রিয়াল মাদ্রিদের কাছে ২–১ গোলে হেরে। সেই দলই এবার নভেম্বর শেষ করল লিগ পয়েন্ট তালিকায় রিয়ালকে ছয় পয়েন্ট পেছনে ফেলে। আজ লা লিগার ১৪তম রাউন্ডে দেপোর্তিভো লা করুনিয়াকে তাদেরই মাঠে ৫–১ গোলে বিধ্বস্ত করেছে বার্সেলোনা। হ্যাটট্রিক করেছেন রাফিনিয়া। অন্য দুটি গোল লামিনে ইয়ামাল ও দানি ওলমো। এ নিয়ে ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:22:32+00:00"
     },
     {
       "title": "গোপালগঞ্জে শাবিপ্রবির শিক্ষক-শিক্ষার্থীদের গাড়িতে হামলা, আহত ২",
@@ -508,52 +556,12 @@
       "published": "2026-11-29T17:20:51+00:00"
     },
     {
-      "title": "ঢাকেশ্বরী মন্দিরে বোমা হামলা করতে এসে নিষিদ্ধ ছাত্রলীগের নেতা আটক",
-      "link": "https://www.prothomalo.com/video/bangladesh/z3rkr2512c",
-      "summary": "রাজধানীতে পেট্রলবোমাসহ আটক হয়েছেন কার্যক্রম নিষিদ্ধ যুবলীগ ও ছাত্রলীগের দুই নেতা। ২৯ নভেম্বর ভোরে ও দুপুরে রাজধানীর পৃথক দুটি এলাকা থেকে তাঁদের আটক করা হয়। বিস্তারিত ভিডিও প্রতিবেদনে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:18:45+00:00"
-    },
-    {
-      "title": "জলে ভাটার টান, অপরূপ হেমন্তের ‘কাউয়াদীঘি হাওর’",
-      "link": "https://www.prothomalo.com/bangladesh/district/5dycdgdknq",
-      "summary": "শনিবার বিকেলের দিকে হাওরাঞ্চলে প্রবেশের পরই টের পাওয়া যায়, গ্রামগুলোর মাঠ পানির তল থেকে এরই মধ্যে অনেকটা ভেসে উঠেছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:16:42+00:00"
-    },
-    {
-      "title": "প্রধানমন্ত্রিত্ব ছাড়তে রাজি নেতানিয়াহু, আলোচনায় বিরোধী নেতা আইজেনকট",
-      "link": "https://www.prothomalo.com/video/international/pzbdbxk8kc",
-      "summary": "ইসরায়েলের প্রধানমন্ত্রীর পদ ছেড়ে দিতে রাজি হয়েছেন বেনিয়ামিন নেতানিয়াহু। বিনিময়ে পালা করে প্রধানমন্ত্রী হওয়ার প্রস্তাব দিয়েছেন তিনি। এ বিষয়ে ইয়াশার পার্টির প্রধান আইজেনকটের সঙ্গে আলোচনা শুরু হলেও সন্দেহ কাটেনি বিরোধীদের। বিস্তারিত ভিডিওতে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:15:00+00:00"
-    },
-    {
-      "title": "দেশের পুঁজিবাজারে প্রথম অরেঞ্জ বন্ডের যাত্রা শুরু, সুবিধা কারা পাবেন, কী কাজে লাগবে এই অর্থ",
-      "link": "https://www.prothomalo.com/business/market/dumm6uk40t",
-      "summary": "দেশের পুঁজিবাজারে প্রথমবারের মতো অরেঞ্জ বন্ডের যাত্রা শুরু হয়েছে। নারীর অর্থনৈতিক ক্ষমতায়ন ও লিঙ্গসমতা প্রতিষ্ঠার লক্ষ্যে এই বিশেষ ধরনের বন্ড ছেড়েছে বেসরকারি উন্নয়ন সংস্থা সাজেদা ফাউন্ডেশন। বন্ডটির মাধ্যমে ১৫৮ কোটি টাকা সংগ্রহ করেছে প্রতিষ্ঠানটি। এই অর্থ নারীদের কৃষি, ব্যবসা, কর্মসংস্থান ও আবাসন খাতে ঋণ দেওয়ার কাজে ব্যবহার করা হবে। ‘সাজেদা অরেঞ্জ জিরো-কুপন ব",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:14:53+00:00"
-    },
-    {
       "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
       "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T17:10:25+00:00"
-    },
-    {
-      "title": "পাকিস্তানে গিয়ে স্পিকার হাফিজ উদ্দিন আহমদের দেওয়া বক্তব্য প্রত্যাহার চায় সিপিবি",
-      "link": "https://www.prothomalo.com/politics/c6k2xjcql4",
-      "summary": "বিবৃতিতে সিপিবি বলেছে, বিদেশের মাটিতে দলীয় ও সাম্প্রদায়িক ভাষায় কথা বলা এবং আরেক দেশের বিরুদ্ধে পক্ষ নেওয়া তাঁর পদের মর্যাদার সঙ্গে সংগতিপূর্ণ নয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T17:09:19+00:00"
     },
     {
       "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
@@ -570,14 +578,6 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T16:51:23+00:00"
-    },
-    {
-      "title": "পদ্মা সেতু হয়ে বাস চলাচল প্রায় বন্ধ, ৬ স্থান ঝুঁকিপূর্ণ ও অন্যান্য খবর",
-      "link": "https://www.prothomalo.com/video/bangladesh/7mbfejazqr",
-      "summary": "পদ্মা সেতু হয়ে বাস চলাচল প্রায় বন্ধ, কার্যক্রম নিষিদ্ধ আ.লীগের সহিংসতায় ছয় স্থান ঝুঁকিপূর্ণ। ইউএস-বাংলার ফ্লাইটে যান্ত্রিক ত্রুটি, উড়োজাহাজ থেকে নামিয়ে আনা হলো যাত্রীদের। এ ছাড়া দিনের গুরুত্বপূর্ণ খবর শুনুন অডিও সংবাদে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T16:47:21+00:00"
     },
     {
       "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
@@ -654,7 +654,7 @@
     {
       "title": "বিস্ফোরক মামলায় গ্রেফতার পরিচালক আতিক জামান",
       "link": "https://www.jagonews24.com/entertainment/news/1185155",
-      "summary": "বিস্ফোরক আইনের একটি মামলায় গ্রেফতার হয়েছেন পরিচালক আতিক জামান। ২৮ নভেম্বর দিবাগত রাতে রাজধানীর মহাখালী এলাকা থেকে তাকে...",
+      "summary": "বিস্ফোরক মামলায় গ্রেফতার পরিচালক আতিক জামান",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-29T15:59:40+00:00"
@@ -732,14 +732,6 @@
       "published": "2026-11-29T15:48:01+00:00"
     },
     {
-      "title": "Why is India’s main opposition party protesting against Meta?",
-      "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
-      "summary": "Congress party accuses social media giant of censoring content, Meta says it is following India's IT laws.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T15:45:59+00:00"
-    },
-    {
       "title": "‘কয়েক দিনের মধ্যে সব ঠিক হয়ে যাবে’, আদালতে স্বজনদের সাঈদ খোকন",
       "link": "https://www.jagonews24.com/law-courts/news/1185147",
       "summary": "‘কয়েক দিনের মধ্যে সব ঠিক হয়ে যাবে’, আদালতে স্বজনদের সাঈদ খোকন",
@@ -796,12 +788,20 @@
       "published": "2026-11-29T15:34:45+00:00"
     },
     {
-      "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
-      "summary": "Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.",
-      "source": "Al Jazeera",
+      "title": "ভিডিও পর্নো সাইটে ছড়িয়ে দেওয়ায় পুলিশের দ্বারস্থ সাবেক প্রেমিকা",
+      "link": "https://www.jagonews24.com/international/news/1185141",
+      "summary": "ভিডিও পর্নো সাইটে ছড়িয়ে দেওয়ায় পুলিশের দ্বারস্থ সাবেক প্রেমিকা",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T15:29:54+00:00"
+    },
+    {
+      "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+      "link": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
+      "summary": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles and Kyiv presses on with its drone attack strategy.",
+      "source": "France 24",
       "category": "World",
-      "published": "2026-11-29T15:33:50+00:00"
+      "published": "2026-11-29T15:10:56+00:00"
     }
   ],
   "sourceErrors": [
