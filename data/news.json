@@ -1,12 +1,100 @@
 {
-  "updatedAt": "2026-11-29T23:32:15.030474+00:00",
+  "updatedAt": "2026-11-30T00:40:36.296119+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
     {
-      "title": "Spain's conservative People's Party and far-right Vox secure majority of seats in general elections. Watch live",
-      "link": "https://www.dw.com/en/spain-s-conservative-people-s-party-and-far-right-vox-secure-majority-of-seats-in-general-elections-watch-live/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Prime Minister Pedro Sanchez conceded defeat after the conservative People's Party and the far-right Vox party secured a majority of seats in the lower house of parliament.",
+      "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+      "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+      "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-30T00:29:00+00:00"
+    },
+    {
+      "title": "মাদারীপুরে ঢাকা-বরিশাল মহাসড়ক অবরোধ করে ফের আ.লীগের বিক্ষোভ",
+      "link": "https://www.jagonews24.com/country/news/1185174",
+      "summary": "রোববার (২৯ নভেম্বর) রাত পনে ৮টার দিকে মাদারীপুরের ভাঙা ব্রিজ এলাকায় জড়ো হয়ে বিক্ষোভ শুরু করেন আওয়ামী লীগের নেতাকর্মীরা...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-30T00:28:48+00:00"
+    },
+    {
+      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+      "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-30T00:14:34+00:00"
+    },
+    {
+      "title": "How Gambian women turn plastic waste into livelihoods",
+      "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
+      "summary": "From discarded bags to handmade goods, women are finding value in what others throw away.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-30T00:11:05+00:00"
+    },
+    {
+      "title": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
+      "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+      "summary": "After eight years at the helm of minority governments, Spain's great political survivor finally conceded defeat in a general election on Sunday after failing to hold off a challenge from the right and far right. Pedro Sanchez's defeat strips the European left of one of its last leaders; an outspoken critics of US President Donald Trump and a rare advocate of",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-30T00:02:36+00:00"
+    },
+    {
+      "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-30T00:02:34+00:00"
+    },
+    {
+      "title": "ক্যানসারে আক্রান্ত শিশু আবিরের জন্য এগিয়ে আসুন",
+      "link": "https://www.prothomalo.com/bangladesh/kvbg59mre6",
+      "summary": "আজিজুর রহমান জানান, তিনি ফার্নিচারের ব্যবসা করতেন। ছেলের চিকিৎসা করাতে গিয়ে তাঁর ব্যবসা বন্ধ হয়ে গেছে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "summary": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Pedro Sanchez concedes defeat in Spanish election",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+      "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T23:57:36+00:00"
+    },
+    {
+      "title": "৫ ডিসেম্বর বগুড়া-গাইবান্ধা সফরে যাচ্ছেন প্রধানমন্ত্রী",
+      "link": "https://www.jagonews24.com/national/news/1185173",
+      "summary": "এই সফরে তিনি একাধিক উন্নয়নমূলক কাজের ভিত্তিপ্রস্তর স্থাপন ও উদ্বোধন করবেন। সেই সঙ্গে দলীয় সাংগঠনিক সভা ও জনসভায় যোগ দেবেন...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-11-29T23:31:29+00:00"
+    },
+    {
+      "title": "Spain’s conservative People’s Party celebrates election victory",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+      "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29T23:19:13+00:00"
+    },
+    {
+      "title": "Spain's conservatives and far-right win general election",
+      "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership.",
       "source": "DW",
       "category": "World",
       "published": "2026-11-29T23:16:00+00:00"
@@ -188,30 +276,6 @@
       "published": "2026-11-29T20:16:24+00:00"
     },
     {
-      "title": "আইসিসিতে প্রথম এশীয় নেতা হিসেবে ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের বিচার শুরু",
-      "link": "https://www.prothomalo.com/world/pkhbucfrb6",
-      "summary": "প্রাক্-বিচারিক শুনানিতে আসামিপক্ষের আইনজীবী নিকোলাস কাউফম্যান দাবি করেছিলেন, দুতার্তের বক্তব্যগুলো ছিল কেবল কথার কথা ও অতিরঞ্জন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T20:15:46+00:00"
-    },
-    {
-      "title": "লস অ্যাঞ্জেলেসে বিজয় বহরের নতুন নেতৃত্বের শপথ, ১৩ ডিসেম্বর বর্ণাঢ্য আয়োজন",
-      "link": "https://www.prothomalo.com/bangladesh/51rrkvgvlk",
-      "summary": "আগামী ১৩ ডিসেম্বর লস অ্যাঞ্জেলেসের ৩০০ সাউথ আলেকজান্দ্রিয়া অ্যাভিনিউয়ে বেলা ১১টা থেকে রাত ৯টা পর্যন্ত চলবে এই দিনব্যাপী আয়োজন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T20:07:08+00:00"
-    },
-    {
-      "title": "স্থানীয় নির্বাচনে প্রবাসীদের ভোটাধিকার নিশ্চিতে ব্যবস্থা নিতে নির্দেশনা চেয়ে রিট",
-      "link": "https://www.prothomalo.com/bangladesh/pb2o98nq1l",
-      "summary": "রুল নিষ্পত্তি না হওয়া পর্যন্ত ২০২৭ সালের স্থানীয় সরকার নির্বাচনে প্রবাসীদের ভোটাধিকার প্রয়োগ নিশ্চিতে অন্তর্বর্তীকালীন ব্যবস্থা নিতে নির্দেশ চাওয়া হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T20:01:16+00:00"
-    },
-    {
       "title": "Spain holds breath as polls close in vote on Sanchez era",
       "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
       "summary": "Spain's conservative opposition People's ​Party (PP) and the far-right Vox ​appeared likely to secure a parliamentary majority in Sunday's snap election, according to ​a ‌voter survey released ⁠after polling stations closed on the Spanish mainland ‌at 8 p.m.",
@@ -228,36 +292,12 @@
       "published": "2026-11-29T20:00:00+00:00"
     },
     {
-      "title": "মুঠোফোন বন্ধ রেখে কুয়াকাটায়: বরিশালের বিচারককে কারণ দর্শানোর নির্দেশ",
-      "link": "https://www.prothomalo.com/bangladesh/nzh4edx8y0",
-      "summary": "বিচারক শেখ ফারহান নাদীম যথাযথ কর্তৃপক্ষের পূর্বানুমোদন ছাড়া কর্মস্থলে অনুপস্থিত ছিলেন এবং কর্তৃপক্ষকে অবহিত না করে কর্মদিবসে বিচারকাজে অনুপস্থিত ছিলেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T19:57:05+00:00"
-    },
-    {
       "title": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
       "link": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
       "summary": "Renaud Foucart, Senior Lecturer in Economics at Lancaster University Management School, is our guest.",
       "source": "France 24",
       "category": "World",
       "published": "2026-11-29T19:56:47+00:00"
-    },
-    {
-      "title": "কলকাতায় খুন হওয়া সাবেক এমপি আনোয়ারুলের মেয়ে ডরিন রিমান্ড শেষে কারাগারে",
-      "link": "https://www.prothomalo.com/bangladesh/crime/29ees0sj0t",
-      "summary": "ডরিনের বাবা আনোয়ারুল আজীম ঝিনাইদহের কালীগঞ্জ উপজেলা আওয়ামী লীগের (বর্তমানে কার্যক্রম নিষিদ্ধ) সভাপতি ছিলেন। ২০২৪ সালে ভারতের পশ্চিমবঙ্গের কলকাতায় তিনি খুন হন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T19:53:00+00:00"
-    },
-    {
-      "title": "ছেলেদের বিয়ের বয়স ১৮ করার সুপারিশ",
-      "link": "https://www.prothomalo.com/bangladesh/cheleder-biyyer-byys-18-kraar-supaarish",
-      "summary": "ছেলেদের বিয়ের বয়স ১৮ করার সুপারিশ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T19:50:11+00:00"
     },
     {
       "title": "৫০তম বিসিএসের ফল আগামী সপ্তাহে, ডিসেম্বরে ৫২তমের বিজ্ঞপ্তি",
@@ -268,25 +308,17 @@
       "published": "2026-11-29T19:41:18+00:00"
     },
     {
-      "title": "মিরপুরের পৃথক এলাকায় দুটি ককটেল বিস্ফোরণ",
-      "link": "https://www.prothomalo.com/bangladesh/crime/6j3wegymmf",
-      "summary": "পল্লবী থানার ওসি জালাল উদ্দিন প্রথম আলোকে বলেন, মিরপুর ১১ নম্বর সেকশনের নাভানা ভবন ও সাংবাদিকদের আবাসিক এলাকার সামনে দুটি ককটেলের বিস্ফোরণ ঘটেছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T19:34:46+00:00"
-    },
-    {
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T19:34:45+00:00"
     },
     {
-      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T19:34:45+00:00"
@@ -306,14 +338,6 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-29T19:30:23+00:00"
-    },
-    {
-      "title": "জিয়াউলের পক্ষে প্রথম দিনের যুক্তিতর্ক সম্পন্ন, হয়েছে সরাসরি সম্প্রচার",
-      "link": "https://www.prothomalo.com/bangladesh/crime/7t5ohg9ni4",
-      "summary": "নাজনীন নাহার বলেন, জিয়াউল আহসানকে অ্যাপ্রুভার হওয়ার প্রস্তাব ‘সেফ হোমে’ (ট্রাইব্যুনালের তদন্ত সংস্থায়) দেওয়া হয়েছে। রাজি না হওয়ায় জিয়াউলকে আসামি করা হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T19:30:07+00:00"
     },
     {
       "title": "Over 1,000 migrants rescued off Greek coast",
@@ -372,14 +396,6 @@
       "published": "2026-11-29T18:55:51+00:00"
     },
     {
-      "title": "কবি নজরুলের শেষ জীবন কাটানো কলকাতার ফ্ল্যাটটি কিনে নিতে চান নাতনি মিষ্টি কাজী",
-      "link": "https://www.prothomalo.com/world/india/wwjro1auol",
-      "summary": "কলকাতা পৌর করপোরেশনের প্রশাসক স্মিতা পান্ডের সঙ্গে আলোচনাকালে তাঁর সঙ্গে ছিলেন ঢাকার ‘অগ্নিবীণা’ সংগঠনের সভাপতি রবীন মুখোপাধ্যায়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-29T18:45:10+00:00"
-    },
-    {
       "title": "শিল্পকলা একাডেমির পরিচালক পদে চুক্তিতে নিয়োগ পেলেন ৭ জন",
       "link": "https://www.jagonews24.com/entertainment/news/1185167",
       "summary": "নিয়োগপ্রাপ্তরা হলেন শাহনাজ পারভীন লিপি, আব্দুল হালিম চঞ্চল, সারমিন সুলতানা ইসলাম, বৈশাখী সমদ্দার, শাহীন দিল-রিয়াজ, দীপক কুমার গোস্বামী ও ড্যানিয়েল আফজালুর রহমান...",
@@ -412,28 +428,12 @@
       "published": "2026-11-29T18:19:03+00:00"
     },
     {
-      "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
-      "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T18:08:22+00:00"
-    },
-    {
       "title": "সরানো হলো প্রতিরক্ষা সচিবকে, খাদ্য মন্ত্রণালয়ে নতুন সচিব",
       "link": "https://www.jagonews24.com/national/news/1185164",
       "summary": "প্রতিরক্ষা মন্ত্রণালয়ের সচিব মো. আশরাফ উদ্দিনকে সরিয়ে দেওয়া হয়েছে। অন্যদিকে, খাদ্য মন্ত্রণালয়ের ভারপ্রাপ্ত সচিব নিয়োগ পেয়েছেন খাদ্য অধিদপ্তরের মহাপরিচালক (অতিরিক্ত সচিব) মু. জসীম উদ্দিন খান...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-29T18:01:34+00:00"
-    },
-    {
-      "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
-      "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T17:49:25+00:00"
     },
     {
       "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
@@ -468,28 +468,12 @@
       "published": "2026-11-29T17:36:19+00:00"
     },
     {
-      "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
-      "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
-      "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T17:35:01+00:00"
-    },
-    {
       "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
       "link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
       "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia’s defenses against relentless attacks by Yemen’s Iran-backed Houthi rebels.",
       "source": "France 24",
       "category": "World",
       "published": "2026-11-29T17:34:13+00:00"
-    },
-    {
-      "title": "Myanmar air raids kill at least 70 civilians, including children",
-      "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-      "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T17:32:53+00:00"
     },
     {
       "title": "Spain votes en masse as right eyes end of the Sanchez era",
@@ -516,36 +500,12 @@
       "published": "2026-11-29T17:20:53+00:00"
     },
     {
-      "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
-      "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T17:20:51+00:00"
-    },
-    {
-      "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-      "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T17:10:25+00:00"
-    },
-    {
       "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
       "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "The operation comes as part of the mutual \"Mecca Defense Alliance\" agreement between Saudi Arabia, Pakistan and Turkey amid ongoing Houthi attacks. It is Pakistan's first such known deployment under the agreement.",
       "source": "DW",
       "category": "World",
       "published": "2026-11-29T17:06:00+00:00"
-    },
-    {
-      "title": "What voters in Madrid say they want from Spain’s election",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-      "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-29T16:51:23+00:00"
     },
     {
       "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
@@ -574,7 +534,7 @@
     {
       "title": "মেলা দেখতে যাওয়ার পথে প্রাণ গেল দুই বন্ধুসহ ৩ জনের",
       "link": "https://www.jagonews24.com/country/news/1185159",
-      "summary": "জামালপুরের দেওয়ানগঞ্জে মেলা দেখতে যাওয়ার আনন্দ নিয়ে বাড়ি থেকে বের হয়েছিলেন দুই বন্ধু ও তাদের এলাকার এক ছোট ভাই। কিন্তু সেই আনন্দযাত্রা শেষ হলো মর্মান্তিক দুর্ঘটনায়...",
+      "summary": "মেলা দেখতে যাওয়ার পথে প্রাণ গেল দুই বন্ধুসহ ৩ জনের",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-29T16:11:21+00:00"
@@ -708,22 +668,6 @@
       "published": "2026-11-29T15:37:44+00:00"
     },
     {
-      "title": "ইসির সংলাপে যাচ্ছে না বিএনপি, নতুন সময় চেয়েছে দলটি",
-      "link": "https://www.jagonews24.com/politics/news/1185144",
-      "summary": "ইসির সংলাপে যাচ্ছে না বিএনপি, নতুন সময় চেয়েছে দলটি",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T15:37:39+00:00"
-    },
-    {
-      "title": "অপরাধের রাজ্য থেকে উন্নয়নের পথে জঙ্গল সলিমপুর, ৬ সড়কে বদলাচ্ছে চিত্র",
-      "link": "https://www.jagonews24.com/national/news/1185143",
-      "summary": "অপরাধের রাজ্য থেকে উন্নয়নের পথে জঙ্গল সলিমপুর, ৬ সড়কে বদলাচ্ছে চিত্র",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-29T15:36:16+00:00"
-    },
-    {
       "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
       "link": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
       "summary": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles and Kyiv presses on with its drone attack strategy.",
@@ -788,20 +732,76 @@
       "published": "2026-11-29T14:07:08+00:00"
     },
     {
-      "title": "Spain's PM Pedro Sanchez urges voter surge as right eyes power",
-      "link": "https://www.france24.com/en/spain-s-sanchez-urges-voter-surge-as-right-eyes-power",
-      "summary": "Sarah Morris, our correspondent in Madrid, has more.",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-11-29T14:02:34+00:00"
-    },
-    {
       "title": "Why are there so many systems for tracking inequality and deprivation?",
       "link": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "President Donald Trump says US poverty is at a record low. Senator Bernie Sanders says it's a global disgrace. Statistics say they're both right. DW looks at how governments and global organizations track poverty.",
       "source": "DW",
       "category": "World",
       "published": "2026-11-29T13:51:00+00:00"
+    },
+    {
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-29T10:50:34+00:00"
+    },
+    {
+      "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
+      "link": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-29T09:32:00+00:00"
+    },
+    {
+      "title": "Why Spain's election is so important",
+      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-29T08:41:47+00:00"
+    },
+    {
+      "title": "Germany news: Christmas tree fires prompt safety warning",
+      "link": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-29T08:34:00+00:00"
+    },
+    {
+      "title": "India, Denmark adopt five-year action plan to boost ties",
+      "link": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "India and Denmark have hailed the Green Strategic Partnership between them and are looking to elevate it. DW has the latest.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-29T06:15:00+00:00"
+    },
+    {
+      "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+      "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The Beach Boys were known for hits such as \"Surfin' USA\" and \"California Girls,\" among many others. Love had called off several shows this year.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-29T06:06:00+00:00"
+    },
+    {
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-29T05:44:25+00:00"
+    },
+    {
+      "title": "How East Germany boosted Vietnam's coffee industry",
+      "link": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-29T05:16:00+00:00"
     }
   ],
   "sourceErrors": [
