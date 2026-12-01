@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-11-30T23:50:34.301522+00:00",
+  "updatedAt": "2026-12-01T01:01:35.674280+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "পার্বত্য চুক্তি পুনর্মূল্যায়নের দাবি স্টুডেন্টস ফর সভরেন্টির",
+      "link": "https://www.jagonews24.com/campus/news/1185561",
+      "summary": "১৯৯৭ সালের পার্বত্য চট্টগ্রাম চুক্তি পুনর্মূল্যায়নের দাবি জানিয়েছে স্টুডেন্টস ফর সভরেন্টি। সোমবার (৩০ নভেম্বর) ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) টিএসসি এলাকায় আয়োজিত ছাত্র সমাবেশ ও বিক্ষোভ মিছিল থেকে এ দাবি জানায় সংগঠনটি...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-01T00:50:54+00:00"
+    },
+    {
+      "title": "EU pushes back on proposed US curbs on chip sales to China",
+      "link": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+      "summary": "The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade ministers discussed the proposal with US Trade Representative Jamieson Greer, while EU trade chief Maros Sefcovic stressed shared concerns over the misuse of advanced technologies.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-01T00:18:47+00:00"
+    },
+    {
+      "title": "North Korea's Kim Jong Un heads to China for state visit",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-01T00:16:30+00:00"
+    },
+    {
+      "title": "মিরসরাইয়ে বিএনপি নেতার গাড়িতে ধারালো অস্ত্রের আঘাত, অল্পের জন্য রক্ষা",
+      "link": "https://www.jagonews24.com/country/news/1185560",
+      "summary": "চট্টগ্রামের মিরসরাইয়ে এক বিএনপি নেতার চলন্ত গাড়ি লক্ষ্য করে ধারালো অস্ত্র দিয়ে আঘাত করা হয়েছে। গাড়ির কিছুটা ক্ষতি হলেও অক্ষত ছিলেন সেই নেতা ও তার গাড়ি চালক...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-01T00:03:02+00:00"
+    },
+    {
+      "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+      "summary": "Yemen's Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+      "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+      "summary": "Hasan plans to file a habeas corpus petition, citing 'unlawful command influence' in the approval of his execution.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-30T23:59:43+00:00"
+    },
+    {
+      "title": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
+      "link": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+      "summary": "A federal judge on Monday temporarily halted Thursday's planned firing squad execution of Nidal Hasan, the former US Army psychiatrist convicted of killing 13 people at Fort Hood, Texas, in 2009. District Judge Anthony Mattivi paused the execution of Hasan, 56, to allow him to challenge his death sentence.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-11-30T23:54:46+00:00"
+    },
     {
       "title": "কুষ্টিয়ায় পুলিশের কাছ থেকে যুবলীগ নেতাকে ছিনতাইয়ের ঘটনায় গ্রেফতার ৩",
       "link": "https://www.jagonews24.com/country/news/1185559",
@@ -66,14 +122,6 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-11-30T22:21:39+00:00"
-    },
-    {
-      "title": "Kim Jong Un to visit China, says state media",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-11-30T22:11:04+00:00"
     },
     {
       "title": "US warns of ‘significant deterioration in China’s investment climate’",
@@ -204,36 +252,12 @@
       "published": "2026-11-30T20:51:35+00:00"
     },
     {
-      "title": "জারি, পালাগান ও পিঠার আমেজে ঢাকা বিশ্ববিদ্যালয়ে নবান্ন উৎসব",
-      "link": "https://www.prothomalo.com/bangladesh/capital/pdkjt06b69",
-      "summary": "জারিগান, পালাগান, নাচ ও দেশীয় পিঠার আয়োজনে মুখর হয়ে ওঠে প্রাঙ্গণ; উপাচার্য লোকজ ঐতিহ্য সারা বছর চর্চা ও সংরক্ষণের আহ্বান জানান।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T20:49:33+00:00"
-    },
-    {
       "title": "সিরাজগঞ্জে দুর্বৃত্তের ছুরিকাঘাতে তরুণ নিহত",
       "link": "https://www.jagonews24.com/country/news/1185553",
       "summary": "সিরাজগঞ্জ শহরে দুর্বৃত্তের ছুরিকাঘাতে দীপ্ত (২০) নামের এক তরুণ নিহত হয়েছেন। সোমবার (৩০ নভেম্বর) সন্ধ্যায় শহরের কাটাখালি এলাকায় তাকে ছুরিকাঘাত করে পানিতে ফেলে যায় দুর্বৃত্তরা। পরে স্থানীয়রা উদ্ধার করে সিরাজগঞ্জ সদর হাসপাতালে নিলে...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-30T20:47:28+00:00"
-    },
-    {
-      "title": "যৌথ বাহিনীর টহল দলের ওপর হামলা, চারটি গাড়ি ভাঙচুর",
-      "link": "https://www.prothomalo.com/bangladesh/1vjfzrm9l6",
-      "summary": "বিভিন্ন স্থানে বাস ও ট্রেনে আগুন, বিদ্যুৎ উপকেন্দ্র ও স্থাপনায় পেট্রলবোমা নিক্ষেপ, ককটেল বিস্ফোরণ এবং সড়ক অবরোধের ঘটনা ঘটেছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T20:46:28+00:00"
-    },
-    {
-      "title": "এইচএসসিতে সম্পূরক পরীক্ষায় বসছেন সাড়ে ৩ লাখের বেশি পরীক্ষার্থী",
-      "link": "https://www.prothomalo.com/bangladesh/0ux3z0bzi7",
-      "summary": "এ বছরের উচ্চমাধ্যমিক সার্টিফিকেট (এইচএসসি) ও সমমানের পরীক্ষায় এক বা দুই বিষয়ে অকৃতকার্য হওয়া পরীক্ষার্থীদের সম্পূরক (সাপ্লিমেন্টারি) পরীক্ষা শুরু হচ্ছে ১ ডিসেম্বর।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T20:40:26+00:00"
     },
     {
       "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
@@ -248,14 +272,6 @@
       "link": "https://www.jagonews24.com/national/news/1185552",
       "summary": "দেশজুড়ে আইনশৃঙ্খলা রক্ষা, সীমান্ত নিরাপত্তা নিশ্চিতকরণ, মাদক ও অস্ত্র উদ্ধার, চোরাচালান প্রতিরোধ এবং অপরাধ দমনে এক সপ্তাহে ব্যাপক অভিযান পরিচালনা করেছে স্বরাষ্ট্র মন্ত্রণালয়ের অধীন বিভিন্ন আইনশৃঙ্খলা রক্ষাকারী বাহিনী ও সংস্থা...",
       "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-30T20:35:46+00:00"
-    },
-    {
-      "title": "ডিএমপির তিন কর্মকর্তাকে বদলি, নতুন মুখপাত্র মফিজুল ইসলাম",
-      "link": "https://www.prothomalo.com/bangladesh/cxwhhmk78t",
-      "summary": "সোমবার ডিএমপি কমিশনার মোসলেহ উদ্দিন আহমেদের সই করা এক অফিস আদেশে এসব বদলি করা হয়। এক সংবাদ বিজ্ঞপ্তিতে তা জানিয়েছে ডিএমপি। ছবি: ডিএমপির লোগো দেবেন।",
-      "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-11-30T20:35:46+00:00"
     },
@@ -276,14 +292,6 @@
       "published": "2026-11-30T20:34:42+00:00"
     },
     {
-      "title": "লঞ্চে নাশকতার পরিকল্পনার অভিযোগে তিনজন আটক, ২২টি পেট্রলবোমা উদ্ধার",
-      "link": "https://www.prothomalo.com/bangladesh/crime/ra3h8yhymd",
-      "summary": "ঢাকা মহানগর পুলিশের (ডিএমপি) এক সংবাদ বিজ্ঞপ্তিতে জানানো হয়েছে, সূত্রাপুর ও কেরানীগঞ্জ থানা-পুলিশের যৌথ দল সোমবার ভোর চারটার দিকে অভিযান চালায়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T20:33:23+00:00"
-    },
-    {
       "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
       "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
       "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
@@ -292,36 +300,12 @@
       "published": "2026-11-30T20:25:07+00:00"
     },
     {
-      "title": "ডিম-পরোটা খাইয়ে ছাত্রলীগ নেতাকে পুলিশে দিলেন যুবদল নেতা নয়ন",
-      "link": "https://www.prothomalo.com/bangladesh/crime/qlo0i95g7y",
-      "summary": "রোববার রাতে পুলক নামের কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগের এক নেতাকেও আটক করে পুলিশে দেন রবিউল ইসলাম নয়ন। তাঁকে আটকের আগে ‘খুনি হাসিনা আর আসবে না’ লেখা একটি কেক কাটেন তিনি।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T20:22:35+00:00"
-    },
-    {
-      "title": "কপ৩১ থেকে ৬ কোটি ২৯ লাখ ডলার অনুদানের প্রতিশ্রুতি পেয়েছে বাংলাদেশ",
-      "link": "https://www.prothomalo.com/bangladesh/88uidi4fd3",
-      "summary": "বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়ন ঘটানো কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি বাংলাদেশ।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T20:02:05+00:00"
-    },
-    {
       "title": "French mother of five gets 16 years for role as Islamic State propagandist",
       "link": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
       "summary": "A French mother of five who became a propagandist for the Islamic State group in Syria was on Monday sentenced by a Paris court to 16 years in prison. Emilie König, 41, is on the UN and US blacklists of dangerous militants, accused of encouraging other women to join the jihadist group. On Monday, the Paris Assize Court sentenced her to 16 years in prison, wi",
       "source": "France 24",
       "category": "World",
       "published": "2026-11-30T19:57:09+00:00"
-    },
-    {
-      "title": "নির্বাহী ম্যাজিস্ট্রেটদের আমলি ক্ষমতাসংক্রান্ত প্রজ্ঞাপন অবিলম্বে বাতিলের দাবি",
-      "link": "https://www.prothomalo.com/bangladesh/qawwbyvd8y",
-      "summary": "নির্বাহী ম্যাজিস্ট্রেটদের আমলি ক্ষমতা প্রদানসংক্রান্ত প্রজ্ঞাপন বিচার বিভাগের স্বাধীনতা ও প্রাতিষ্ঠানিক স্বাতন্ত্র্যের ওপর হস্তক্ষেপের আশঙ্কা সৃষ্টি করেছে—বাংলাদেশ জুডিশিয়াল সার্ভিস অ্যাসোসিয়েশন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T19:50:38+00:00"
     },
     {
       "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
@@ -362,14 +346,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-30T19:39:58+00:00"
-    },
-    {
-      "title": "৪১ জেলার এসপি ও ৯৭ ওসির পদত্যাগের খবর গুজব: পুলিশ সদর দপ্তর",
-      "link": "https://www.prothomalo.com/bangladesh/yuutwt5852",
-      "summary": "একযোগে ৪১ জেলার পুলিশ সুপার (এসপি) ও ৯৭ থানার ভারপ্রাপ্ত কর্মকর্তার (ওসি) পদত্যাগের সিদ্ধান্তের খবর গুজব বলে জানিয়েছে বাংলাদেশ পুলিশ। পুলিশ সদর দপ্তর বলেছে, পুলিশের মধ্যে এ ধরনের কোনো ঘটনা ঘটেনি। জনমনে বিভ্রান্তি সৃষ্টি এবং আইনশৃঙ্খলা পরিস্থিতি সম্পর্কে নেতিবাচক ধারণা তৈরির উদ্দেশ্যে পরিকল্পিতভাবে এ গুজব ছড়ানো হচ্ছে বলে প্রতীয়মান হচ্ছে। সোমবার পুলিশ সদর দপ্ত",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-11-30T19:39:35+00:00"
     },
     {
       "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
@@ -454,7 +430,7 @@
     {
       "title": "অর্থাভাবে এক বছর স্টাডি গ্যাপ দেওয়ার ভাবনা, পাশে দাঁড়ালেন ছাত্রদল নেতা",
       "link": "https://www.jagonews24.com/campus/news/1185546",
-      "summary": "ঢাকা বিশ্ববিদ্যালয়ে (ঢাবি) পড়ার স্বপ্ন পূরণ হলেও বাধা হয়ে দাঁড়ায় আর্থিক সংকট। নির্ধারিত সময়ের মধ্যে ভর্তি হতে না পারায় সামনে ছিল জরিমানা, প্রয়োজনীয় অর্থের সংস্থানও ছিল না। শেষ পর্যন্ত এক বছরের শিক্ষাজীবন পিছিয়ে দেওয়ার (ইয়ার গ্যাপ) সিদ্ধান্ত নেওয়ার...",
+      "summary": "অর্থাভাবে এক বছর স্টাডি গ্যাপ দেওয়ার ভাবনা, পাশে দাঁড়ালেন ছাত্রদল নেতা",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-30T18:28:06+00:00"
@@ -492,7 +468,7 @@
       "published": "2026-11-30T18:19:46+00:00"
     },
     {
-      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+      "title": "Board of Peace officials brief Trump on Gaza stabilization force",
       "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
       "summary": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
       "source": "Al Jazeera",
@@ -502,7 +478,7 @@
     {
       "title": "লঞ্চে নাশকতার পরিকল্পনা, ২২ পেট্রোল বোমাসহ গ্রেফতার ৩",
       "link": "https://www.jagonews24.com/national/news/1185545",
-      "summary": "রাজধানীর সূত্রাপুর থানাধীন লালকুঠি ঘাট এলাকায় লঞ্চে পেট্রোল বোমা বিস্ফোরণের মাধ্যমে নাশকতার পরিকল্পনা এবং দেশে অস্থিতিশীল পরিস্থিতি সৃষ্টির অপচেষ্টায় লিপ্ত তিনজনকে গ্রেফতার করেছে পুলিশ। এ সময় ২২টি অবিস্ফোরিত পেট্রোল বোমা উদ্ধার...",
+      "summary": "লঞ্চে নাশকতার পরিকল্পনা, ২২ পেট্রোল বোমাসহ গ্রেফতার ৩",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-11-30T18:12:42+00:00"
@@ -652,28 +628,12 @@
       "published": "2026-11-30T16:51:27+00:00"
     },
     {
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-      "summary": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-30T16:49:35+00:00"
-    },
-    {
       "title": "Paris appeals court sentences Sarkozy to five years in jail",
       "link": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
       "summary": "The Paris ​Court of ​Appeals on Monday sentenced former French president Nicolas ​Sarkozy ‌to five years ⁠in jail – though ‌he will not start ⁠his sentence immediately. The court upheld his conviction ​for criminal ‌conspiracy over attempts to raise campaign funds ‌from Libya.",
       "source": "France 24",
       "category": "World",
       "published": "2026-11-30T16:49:28+00:00"
-    },
-    {
-      "title": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
-      "summary": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-11-30T16:37:54+00:00"
     },
     {
       "title": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
@@ -764,14 +724,6 @@
       "published": "2026-11-30T15:55:29+00:00"
     },
     {
-      "title": "জুয়ার আসরে যুবলীগ নেতার সঙ্গে বিএনপি নেতা, পেলেন শোকজ নোটিশ",
-      "link": "https://www.jagonews24.com/country/news/1185531",
-      "summary": "জুয়ার আসরে যুবলীগ নেতার সঙ্গে বিএনপি নেতা, পেলেন শোকজ নোটিশ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-11-30T15:53:37+00:00"
-    },
-    {
       "title": "Germany: Trier shuts Christmas market over security threat",
       "link": "https://www.dw.com/en/germany-trier-shuts-christmas-market-over-security-threat/a-80099995?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Police have arrested a man in Trier amid a security threat that prompted closures in the western city. Authorities urged people to avoid the city center but soon after the arrest said the Christmas market could reopen.",
@@ -802,12 +754,60 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-11-30T15:46:43+00:00"
+    },
+    {
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-30T15:42:06+00:00"
+    },
+    {
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-11-30T15:36:37+00:00"
+    },
+    {
+      "title": "Abstentions and realignment: Why BSW and FDP are dropping the 'firewall' against the far-right AfD",
+      "link": "https://www.dw.com/en/abstentions-and-realignment-why-bsw-and-fdp-are-dropping-the-firewall-against-the-far-right-afd/a-80099605?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Two small parties, the BSW and the FDP, have decided to consider cooperating with the far-right Alternative for Germany (AfD). What will this shift mean for German politics?",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-30T15:22:00+00:00"
+    },
+    {
+      "title": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+      "link": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Hasina has said she plans to return to Bangladesh, despite being sentenced to death and Dhaka insisting that the ousted prime minister be extradited to face justice. Political violence has spiked amid the standoff.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-30T15:17:00+00:00"
+    },
+    {
+      "title": "Kabayel defends title — but wants call from Chancellor",
+      "link": "https://www.dw.com/en/kabayel-defends-title-but-wants-call-from-chancellor/a-80098784?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Kabayel won his World Heavyweight Championship bout, following in the footsteps of German boxing legend Max Schmeling. Outside the ring, the 'Boy from Bochum' fights for recognition of Kurdish immigrants in Germany.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-30T15:12:00+00:00"
+    },
+    {
+      "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+      "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-11-30T15:07:00+00:00"
     }
   ],
   "sourceErrors": [
     "The Daily Star: no items parsed",
     "bdnews24.com: not well-formed (invalid token): line 8, column 46",
-    "Bangla News 24: HTTP Error 403: Forbidden",
+    "Bangla News 24: HTTP Error 404: Not Found",
     "Jugantor: HTTP Error 403: Forbidden",
     "Kaler Kantho: HTTP Error 403: Forbidden"
   ],
