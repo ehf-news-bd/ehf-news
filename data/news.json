@@ -1,8 +1,272 @@
 {
-  "updatedAt": "2026-12-02T19:19:56.832190+00:00",
+  "updatedAt": "2026-12-02T21:24:39.826115+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-02T21:23:48+00:00"
+    },
+    {
+      "title": "US Congress passes a new Epstein files bill. What would it do?",
+      "link": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
+      "summary": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T21:01:05+00:00"
+    },
+    {
+      "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
+      "summary": "UN Secretary-General Antonio Guterres says that progress in Gaza remains difficult amid Israeli resistance.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:56:13+00:00"
+    },
+    {
+      "title": "চসিকের অভিযানে ফুটপাতের শতাধিক দোকান উচ্ছেদ",
+      "link": "https://www.jagonews24.com/national/news/1186319",
+      "summary": "চট্টগ্রাম নগরের মুরাদপুর থেকে মির্জাপুল শপিং কমপ্লেক্স পর্যন্ত সড়ক ও ফুটপাত দখল করে গড়ে ওঠা শতাধিক টং দোকান উচ্ছেদ করেছে চট্টগ্রাম সিটি করপোরেশন...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-02T20:52:36+00:00"
+    },
+    {
+      "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
+      "summary": "Nvidia CEO Jensen Huang made an unannounced appearance at the company’s developers conference in Washington DC.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:50:22+00:00"
+    },
+    {
+      "title": "স্বাচিপের সাংগঠনিক সম্পাদক বিরু গ্রেফতার",
+      "link": "https://www.jagonews24.com/national/news/1186318",
+      "summary": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নারায়ণগঞ্জ জেলা কমিটির সাবেক যুগ্ম সাধারণ সম্পাদক অধ্যাপক ডা. আবু জাফর চৌধুরী বিরুকে গ্রেফতার করেছে পুলিশ। বিরু স্বাধীনতা চিকিৎসক পরিষদের (স্বাচিপ) কেন্দ্রীয় কমিটির...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-02T20:45:51+00:00"
+    },
+    {
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-02T20:42:41+00:00"
+    },
+    {
+      "title": "উত্তরায় পুলিশের অভিযান, ছাত্রলীগ সভাপতি রব্বানী গ্রেফতার",
+      "link": "https://www.jagonews24.com/national/news/1186317",
+      "summary": "রাজধানীর উত্তরার ১১ নম্বর সেক্টর থেকে নিষিদ্ধ সংগঠন ছাত্রলীগের কুমিল্লার লাকসাম উপজেলার কান্দিরপাড় ইউনিয়ন ইউনিটের সভাপতি গোলাম রব্বানীকে (২৯) গ্রেফতার করেছে উত্তরা পশ্চিম থানা পুলিশ...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-02T20:41:11+00:00"
+    },
+    {
+      "title": "Rubio: Russia-Ukraine war could spread across the globe",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+      "summary": "US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:37:33+00:00"
+    },
+    {
+      "title": "ইসলামী ব্যাংকের পণ্য ও বিনিয়োগে বাড়ছে শরীয়াহ তদারকি",
+      "link": "https://www.jagonews24.com/economy/news/1186316",
+      "summary": "ইসলামী ব্যাংকগুলোর নতুন পণ্য চালু এবং বিনিয়োগ কার্যক্রমে শরীয়াহ নীতিমালা যথাযথভাবে অনুসরণ নিশ্চিত করতে নজরদারি জোরদার করেছে বাংলাদেশ ব্যাংক। নতুন কোনো পণ্য চালু...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-02T20:32:57+00:00"
+    },
+    {
+      "title": "Eisenkot's minority coalition and challenges ahead: Toward a policy that goes beyond military force",
+      "link": "https://www.france24.com/en/eisenkot-s-minority-coalition-and-challenges-ahead-toward-a-policy-that-goes-beyond-military-force",
+      "summary": "Genie Godula welcomes Yossi Mekelberg, Senior Consulting Fellow with the Middle East and North Africa Programme at Chatham House. Can Gadi Eisenkot secure the parliamentary support he needs to replace Benjamin Netanyahu, and what might a change of government bring to Israel and its neighbours? With agreements reached within his 48-seat bloc, Eisenkot still n",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-02T20:30:45+00:00"
+    },
+    {
+      "title": "Suspected arson attacks gut two mosques in Texas",
+      "link": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
+      "summary": "An official from one of the mosques estimated more than $1m in damage had been done.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:25:21+00:00"
+    },
+    {
+      "title": "Syria general, Assad adviser extradited to France on war crime charges",
+      "link": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-02T20:23:00+00:00"
+    },
+    {
+      "title": "Trump administration clears Syria to receive military assistance",
+      "link": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
+      "summary": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:22:40+00:00"
+    },
+    {
+      "title": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
+      "summary": "Kyiv Mayor Vitali Klitschko says Russia is trying to destroy Ukraine from within.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:21:50+00:00"
+    },
+    {
+      "title": "চট্টগ্রাম বন্দরে চার লাইটার জাহাজকে ১ লাখ ১০ হাজার টাকা জরিমানা",
+      "link": "https://www.jagonews24.com/national/news/1186315",
+      "summary": "লাইটার জাহাজকে ভোগ্যপণ্যের ভাসমান গুদাম হিসেবে ব্যবহার প্রতিরোধে বঙ্গোপসাগরে পরিচালিত অভিযানে বিভিন্ন আইন ভঙ্গ করার অভিযোগে ৪ লাইটার জাহাজকে ১ লাখ ১০ হাজার টাকা জরিমানা করেছেন ভ্রাম্যমাণ আদালত...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-02T20:15:42+00:00"
+    },
+    {
+      "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+      "link": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
+      "summary": "Nvidia's general counsel is being interviewed by US House committees overseeing foreign affairs and US-China issues.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:15:09+00:00"
+    },
+    {
+      "title": "আমি কি সত্যিই আমি—পর্ব: ২",
+      "link": "https://nagorik.prothomalo.com/ayojon/ac7xp9gisv",
+      "summary": "রাত ৩টায় রফিক নিজের নাম্বার থেকে মিসড কল পান। আয়নায় খোলেন একটি রহস্যময় ঘরের দরজা।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T20:04:58+00:00"
+    },
+    {
+      "title": "The coffee culture bringing people together in eastern Sudan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/the-coffee-culture-bringing-people-together-in-eastern-sudan?traffic_source=rss",
+      "summary": "In eastern Sudan, ‘jabana’ coffee is a tradition that brings people together, including those displaced by war.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T20:01:47+00:00"
+    },
+    {
+      "title": "ছায়ায় ভালো ফলন, সৌরবিদ্যুতে আশা জাগাচ্ছে ‘ছায়াব্রিহী ধান’",
+      "link": "https://www.prothomalo.com/bangladesh/u3b6w7fvov",
+      "summary": "ধানিজমিতে সৌরবিদ্যুতের কারণে উৎপাদন কমার উদ্বেগ কাটাতে আশা জাগাচ্ছে নতুন ‘ছায়াব্রীহি’ ধান। পরীক্ষামূলক গবেষণায় সৌর প্যানেলের নিচে খোলা মাঠের চেয়েও বেশি ফলন মিলেছে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:58:03+00:00"
+    },
+    {
+      "title": "গাজা নিয়ে প্রামাণ্যচিত্র ‘নাজা’ সোমবার থেকে বিনা মূল্যে দেখা যাবে গার্ডিয়ানে",
+      "link": "https://www.prothomalo.com/world/middle-east/dgh1yj4dma",
+      "summary": "গাজায় ইসরায়েলি সামরিক বাহিনীর হত্যাকাণ্ডের প্রযুক্তিগত ব্যবস্থা নিয়ে নির্মিত পুরস্কারজয়ী প্রামাণ্যচিত্র ‘নাজা’ ৭ ডিসেম্বর থেকে দ্য গার্ডিয়ানের ওয়েবসাইটে বিনা মূল্যে দেখা যাবে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:54:14+00:00"
+    },
+    {
+      "title": "স্মরণীয় এক জীবন কাটিয়ে গেলেন ওয়ারেন বাফেট",
+      "link": "https://www.prothomalo.com/world/8hype18ucv",
+      "summary": "বিনিয়োগজগতের কিংবদন্তি ছিলেন ওয়ারেন বাফেট। মঙ্গলবার ৯৬ বছর বয়সে মারা যান তিনি।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:44:50+00:00"
+    },
+    {
+      "title": "US Congress seeks further 'Epstein files' release",
+      "link": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party. That puts it on the desk of President Donald Trump, who features in the files.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-02T19:43:00+00:00"
+    },
+    {
+      "title": "নিজস্ব ইসিএল ফ্রেমওয়ার্ক ও সফটওয়্যার তৈরি করল আইএফআইসি ব্যাংক",
+      "link": "https://www.prothomalo.com/business/corporate/6lokynjbvb",
+      "summary": "আইএফআইসি জানিয়েছে, বাংলাদেশ ব্যাংকের নির্দেশিকা ও আইএফআরএস–৯-এর মূলনীতি অনুসরণ করে এই ফ্রেমওয়ার্ক ও সফটওয়্যার তৈরি করা হয়েছে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:37:46+00:00"
+    },
+    {
+      "title": "চট্টগ্রামে বৃদ্ধা নুরুন নাহার হত্যা মামলার আসামি কুমিল্লায় গ্রেফতার",
+      "link": "https://www.jagonews24.com/national/news/1186314",
+      "summary": "চট্টগ্রাম নগরীর সদরঘাট এলাকার বৃদ্ধা নুরুন নাহার বেগম হত্যাকারী প্রধান আসামি মো. বশিরকে (৪৫) গ্রেফতার করেছে পুলিশ। মঙ্গলবার (১ ডিসেম্বর) কুমিল্লা জেলার মুরাদনগর থানাধীন কোম্পানীগঞ্জ এলাকা থেকে তাকে গ্রেফতার করা হয়...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:37:12+00:00"
+    },
+    {
+      "title": "UNESCO recognises Jerusalem bread as Palestinian cultural heritage",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/unesco-recognises-jerusalem-bread-as-palestinian-cultural-heritage?traffic_source=rss",
+      "summary": "UNESCO has recognised Jerusalem's traditional sesame bread as part of Palestinian intangible cultural heritage",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T19:35:59+00:00"
+    },
+    {
+      "title": "জুলাইয়ের হত্যা মামলায় ছেলেসহ সাবেক এমপি শিরীন আহমেদ কারাগারে",
+      "link": "https://www.prothomalo.com/bangladesh/crime/54os8qhoev",
+      "summary": "জুলাই আন্দোলনে মোহাম্মদপুরে গুলিবিদ্ধ হয়ে শামীম হাওলাদার নিহতের মামলায় সাবেক সংসদ সদস্য শিরীন আহমেদ ও তাঁর ছেলে তামজিদকে কারাগারে পাঠানোর আদেশ।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:31:40+00:00"
+    },
+    {
+      "title": "ঢাকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কেন্দ্রীয় নেতা ও স্বাচিপ নেতাসহ চারজন গ্রেপ্তার",
+      "link": "https://www.prothomalo.com/bangladesh/crime/f9z3pcxd5q",
+      "summary": "উত্তরা ক্রিসেন্ট হাসপাতাল এলাকা থেকে অধ্যাপক ডা. আবু জাফর চৌধুরীকে গ্রেপ্তার করা হয়। তিনি নারায়ণগঞ্জ জেলা আওয়ামী লীগের সাবেক যুগ্ম সাধারণ সম্পাদক এবং স্বাচিপের সাবেক সাংগঠনিক সম্পাদক।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:28:52+00:00"
+    },
+    {
+      "title": "Deadly unrest sweeps Indonesia’s Papua around independence day",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226?traffic_source=rss",
+      "summary": "At least 17 killed in Indonesia’s Papua region amid tensions over independence anniversary.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T19:28:33+00:00"
+    },
+    {
+      "title": "সরকার গঠনের পথে আইজেনকট, নেতানিয়াহুর পক্ষে তাঁকে ক্ষমতাচ্যুত করা কঠিন হবে",
+      "link": "https://www.prothomalo.com/world/middle-east/ifu614ynqy",
+      "summary": "আইজেনকট সংখ্যালঘু সরকার গঠনের পথে রয়েছে। সংখ্যালঘু হলেও ইসরায়েলের সংসদ নেসেটের নানা সমীকরণের কারণে আইজেনকট সরকারকে ক্ষমতাচ্যুত করা কঠিন হবে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:25:25+00:00"
+    },
+    {
+      "title": "মুক্তিযুদ্ধ ভারতের প্রতি স্থায়ী আনুগত্যের দলিল নয়: পাটওয়ারী",
+      "link": "https://www.jagonews24.com/politics/news/1186313",
+      "summary": "মুক্তিযুদ্ধ ভারতের প্রতি কোনো স্থায়ী আনুগত্যের দলিল নয় বলে মন্তব্য করেছেন জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম আহ্বায়ক নাসীরুদ্দীন পাটওয়ারী। তিনি বলেন, মুক্তিযুদ্ধের ইতিহাসকে ঢাল...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:24:09+00:00"
+    },
+    {
+      "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+      "link": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+      "summary": "Legislation would create new pathways for access to Jeffrey Epstein-related files amid criticism of earlier releases.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T19:22:56+00:00"
+    },
+    {
+      "title": "জামায়াতের এমপি আমির হামজার বক্তব্য প্রত্যাহার ও ব্যাখ্যা চেয়ে আইনি নোটিশ",
+      "link": "https://www.prothomalo.com/politics/han2t83e7w",
+      "summary": "ওয়াজ মাহফিলে ধর্মান্তরের চেষ্টা নিয়ে বক্তব্যের জেরে জামায়াতের এমপি আমির হামজার বক্তব্য প্রত্যাহার ও ব্যাখ্যা চেয়ে আইনি নোটিশ পাঠিয়েছেন তিন ব্যক্তি।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-02T19:17:19+00:00"
+    },
     {
       "title": "'Last-ditch attempt'? Political tensions soar in Israel with Eisenkot poised to oust Netanyahu",
       "link": "https://www.france24.com/en/middle-east/20261202-last-ditch-attempt-political-tensions-soar-in-israel-with-eisenkot-poised-to-oust-netanyahu",
@@ -10,6 +274,14 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-12-02T19:10:59+00:00"
+    },
+    {
+      "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
+      "link": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+      "summary": "Prosecutors have accused Leticia Ocampos and her husband, Santiago Pena, of directing $350,000 towards summer home.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T19:10:02+00:00"
     },
     {
       "title": "খুঁটিতে বাঁধা ব্যক্তির আকুতি, ‘আমি কোনো কিছুর মধ্যে নাই, আমাকে মাফ করে দেন’",
@@ -20,6 +292,14 @@
       "published": "2026-12-02T19:09:20+00:00"
     },
     {
+      "title": "UK police arrest two on suspicion of aiding Iranian intelligence",
+      "link": "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence?traffic_source=rss",
+      "summary": "Counter Terrorist Police say the arrests are unrelated to a series of incidents linked to airbases used by US forces.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-02T19:04:19+00:00"
+    },
+    {
       "title": "আমির হামজার বক্তব্য ইসলাম পরিপন্থি: হাসনাত আবদুল্লাহ",
       "link": "https://www.jagonews24.com/politics/news/1186312",
       "summary": "জামায়াতের সংসদ সদস্য আমির হামজার বক্তব্যের যথাযথ আইনি পর্যালোচনা ও রাজনৈতিক জবাবদিহি জরুরি বলে মন্তব্য করেছেন জাতীয় নাগরিক পার্টির (এনসিপি) জ্যেষ্ঠ যুগ্ম আহ্বায়ক ও সংসদ সদস্য (এমপি) হাসনাত আবদুল্লাহ...",
@@ -28,12 +308,12 @@
       "published": "2026-12-02T19:04:02+00:00"
     },
     {
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-      "source": "BBC News",
+      "title": "King Charles speaks out against Israeli settler attacks on churches",
+      "link": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
+      "summary": "The British monarch met with Arab Christians who called on countries to support their persecuted coreligionists.",
+      "source": "Al Jazeera",
       "category": "World",
-      "published": "2026-12-02T19:01:39+00:00"
+      "published": "2026-12-02T19:03:13+00:00"
     },
     {
       "title": "বাংলাদেশের ভূখণ্ড থেকে সীমান্ত বেড়া সরানোর দাবি",
@@ -82,14 +362,6 @@
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-12-02T18:51:22+00:00"
-    },
-    {
-      "title": "US Congress seeks further 'Epstein files' release",
-      "link": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party. That puts it on the desk of President Donald Trump, who features in the files.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-02T18:45:00+00:00"
     },
     {
       "title": "এক টি–টুয়েন্টিতে ভাঙল ৪ বিশ্ব রেকর্ড",
@@ -324,14 +596,6 @@
       "published": "2026-12-02T17:17:36+00:00"
     },
     {
-      "title": "চার ব্যক্তি-প্রতিষ্ঠান পেল ডিএইচএল-ডেইলি স্টার বিজনেস অ্যাওয়ার্ড",
-      "link": "https://www.prothomalo.com/business/economics/g7fp29vhiz",
-      "summary": "ব্যবসায়িক নেতৃত্ব, উদ্ভাবন ও প্রাতিষ্ঠানিক উৎকর্ষের স্বীকৃতি হিসেবে দেশের দুই ব্যক্তি ও দুই ব্যবসাপ্রতিষ্ঠানকে পুরস্কৃত করেছে আন্তর্জাতিক কুরিয়ার সেবাদাতা প্রতিষ্ঠান ডিএইচএল এক্সপ্রেস ও ইংরেজি দৈনিক দ্য ডেইলি স্টার। ২০২৫ সালে নিজ নিজ ব্যবসায়িক ক্ষেত্রে উল্লেখযোগ্য সাফল্য ও দেশের অর্থনীতিতে অবদানের জন্য তাঁদের এ সম্মাননা দেওয়া হয়েছে। ২০২৫ সালে সেরা ব্যবসায়ী ব",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T17:17:31+00:00"
-    },
-    {
       "title": "বগুড়া উন্নয়ন কর্তৃপক্ষ প্রতিষ্ঠা, প্রজ্ঞাপন জারি",
       "link": "https://www.jagonews24.com/national/news/1186307",
       "summary": "বগুড়া উন্নয়ন কর্তৃপক্ষ প্রতিষ্ঠা করেছে সরকার। ‘বগুড়া উন্নয়ন কর্তৃপক্ষ আইন, ২০২৬’ অনুযায়ী এ কর্তৃপক্ষ প্রতিষ্ঠা করা হয়েছে...",
@@ -356,28 +620,12 @@
       "published": "2026-12-02T17:04:26+00:00"
     },
     {
-      "title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের টেলি নেটওয়ার্ক স্থাপনের উদ্যোগ",
-      "link": "https://www.prothomalo.com/business/economics/jily2j270y",
-      "summary": "১ লাখ ১৫ হাজার মেট্রিক টন সার আমদানি করা হবে। এতে ব্যয় হবে ৭৩০ কোটি টাকা। কয়েকটি নদীর পানিপ্রবাহ পুনরুদ্ধারে খননকাজের জন্য ১,৩১১ কোটি টাকার বরাদ্দ। রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে এক্সটারনাল টেলিযোগাযোগ নেটওয়ার্ক স্থাপন প্রকল্পের আওতায় আইপি নেটওয়ার্ক ও নেটওয়ার্ক নিরাপত্তা সরঞ্জাম সরবরাহ, স্থাপন এবং চালুর উদ্যোগ নিয়েছে সরকার। এ কাজে ব্যয় হবে ১১২ কোটি টাকা। স",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T17:01:16+00:00"
-    },
-    {
       "title": "Newcastle vs Manchester United LIVE: Premier League",
       "link": "https://www.aljazeera.com/sports/liveblog/2026/12/2/newcastle-vs-manchester-united-live-premier-league?traffic_source=rss",
       "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-02T17:00:20+00:00"
-    },
-    {
-      "title": "‘ছেলে মিছিলে যাইতে চাইছিল না, গালিগালাজ কইরা নিছে’",
-      "link": "https://www.prothomalo.com/bangladesh/district/ia9mwseenb",
-      "summary": "‘২০ বছর আগে স্বামীরে হারাইছি। অনেক কষ্টে তিনডা ছেলেকে বড় করছি। গেরস্তি–দিনমজুরি আর অটো চালাইয়া তিন ভাই সংসারডা চালাইতো। কোনো দিন রাজনীতি বা মিছিল–মিটিংয়ে যায় নাই। আমার সামনেই মোমিনরে জোর কইরা লইয়া গেছিল ফাহিম। ছেলে আমার মিছিলে যাইতে চাইছিল না, গালিগালাজ কইরা নিছে। এহন আমার ছেলেও নাই, ওই ফাহিমও নাই। আরেক ছেলে আমিনও যায় যায় অবস্থা। আমগোর সংসারডা শেষ।’ আহাজারি ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T17:00:00+00:00"
     },
     {
       "title": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
@@ -412,22 +660,6 @@
       "published": "2026-12-02T16:57:18+00:00"
     },
     {
-      "title": "কারা পাবেন ওয়ারেন বাফেটের রেখে যাওয়া বিপুল সম্পদ",
-      "link": "https://www.prothomalo.com/video/international/g3ecul41m3",
-      "summary": "https://admin-prothomalo-video.chorki.net/v1/bytes/kara-paben-oozaren-bafeter-rekhe-zaooza-bipul-smpd",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T16:56:05+00:00"
-    },
-    {
-      "title": "মায়ের সঙ্গে ঘুরতে বের হয়েছিল, ইজিবাইকের চাকায় ওড়না পেঁচিয়ে কিশোরীর মৃত্যু",
-      "link": "https://www.prothomalo.com/bangladesh/district/lqsh35us13",
-      "summary": "মানিকগঞ্জ শহরে ইজিবাইকের চাকায় ওড়না পেঁচিয়ে ইতি আক্তার (১৫) নামের এক কিশোরীর মৃত্যু হয়েছে। আজ বুধবার বিকেলে জেলা শহরের গঙ্গাধরপট্টি এলাকায় এ দুর্ঘটনা ঘটে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T16:55:10+00:00"
-    },
-    {
       "title": "Estonia border closure: After escalating Russian 'sabotage attacks' & other forms of hybrid warfare",
       "link": "https://www.france24.com/en/tv-shows/spotlight/20261202-estonia-border-closure-after-escalating-russian-sabotage-attacks-other-forms-of-hybrid-warfare",
       "summary": "François Picard is pleased to welcome Kristi Raik, Political Scientist, Director of ICDS, and Adjunct Professor of International Relations at the University of Turku. Estonia had been preparing to close its land border with Russia since Finland closed its own border, explains Kristi Raik. Speaking from Tallinn, she describes Estonia's decision as “an appropr",
@@ -446,55 +678,31 @@
     {
       "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
       "link": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "NATO foreign ministers gathered in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within. Follow DW for the latest.",
+      "summary": "NATO foreign ministers gathered in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within.",
       "source": "DW",
       "category": "World",
       "published": "2026-12-02T16:49:00+00:00"
     },
     {
-      "title": "দুই–তিন মাসের মধ্যে এনবিআর পৃথক হবে: অর্থমন্ত্রী",
-      "link": "https://www.prothomalo.com/business/economics/e7h75042xv",
-      "summary": "অর্থ ও পরিকল্পনামন্ত্রী আমির খসরু মাহমুদ চৌধুরী বলেছেন, আগামী দুই–তিন মাসের মধ্যে জাতীয় রাজস্ব বোর্ড (এনবিআর) পৃথক হবে। অর্থমন্ত্রী বলেন, ‘আমি জানি, এনবিআর পৃথক করার বিষয়ে অনেকের সংশয় রয়েছে। তাঁরা মনে করেন, এটি কেবল লোকদেখানো পরিবর্তন হবে। তাঁদের সংশয়ের কারণও আমি বুঝতে পারি। বছরের পর বছর ধরে করনীতি ও বাস্তবায়ন পৃথক করার কথা বলা হয়েছে, কিন্তু তা কখনো বাস্তবায়",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T16:42:09+00:00"
-    },
-    {
-      "title": "নাশকতা ঠেকাতে ব্যাংকে নিরাপত্তা বাড়ানোর নির্দেশ ও অন্যান্য খবর",
-      "link": "https://www.prothomalo.com/video/bangladesh/8eeulic2n1",
-      "summary": "দেশজুড়ে বিভিন্ন ব্যাংকের শাখা ও এটিএম বুথে নাশকতা ঠেকাতে নিরাপত্তা জোরদারের নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। এ ছাড়া দিনের গুরুত্বপূর্ণ খবর শুনুন অডিও সংবাদে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T16:39:58+00:00"
-    },
-    {
       "title": "আমির হামজা ভাইকে নিয়ে খুব ভয় হচ্ছে, তিনি মানসিক চাপে আছেন: তাশরীফ",
       "link": "https://www.jagonews24.com/politics/news/1186304",
-      "summary": "জামায়াতের সংসদ সদস্য আমির হামজার বিরুদ্ধে জোরপূর্বক এক হিন্দু ব্যক্তিকে গরুর মাংস খাওয়ানো এবং ব্ল্যাকমেইল করে ধর্মান্তরিত করার অপচেষ্টার অভিযোগের বিষয়ে এবার মুখ খুলেছেন আলোচিত ইসলামি বক্তা হাফেজ কারি জুবায়ের আহমাদ তাশরীফ...",
+      "summary": "আমির হামজা ভাইকে নিয়ে খুব ভয় হচ্ছে, তিনি মানসিক চাপে আছেন: তাশরীফ",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-02T16:30:29+00:00"
     },
     {
-      "title": "Russia unleashes deadly drone attack on central Kyiv, damaging German embassy",
+      "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
       "link": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
-      "summary": "Central Kyiv was struck by Russian drone strikes on Wednesday, setting a fire near the Ukrainian capital's landmark opera house and damaging the German embassy. At least eight people were killed in the attack, Ukrainian President Volodymyr Zelensky said.",
+      "summary": "At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy.",
       "source": "France 24",
       "category": "World",
       "published": "2026-12-02T16:30:06+00:00"
     },
     {
-      "title": "জামায়াতের এমপি আমির হামজার বিচার চাইল জোটসঙ্গী এনসিপি",
-      "link": "https://www.prothomalo.com/politics/g5qbjezehl",
-      "summary": "হিন্দুধর্মাবলম্বীদের প্রতি জামায়াতে ইসলামীর সংসদ সদস্য আমির হামজার ‘সাম্প্রদায়িক ও অবমাননাকর বক্তব্যের’ নিন্দা ও প্রতিবাদ জানিয়েছে দলটির জোটসঙ্গী জাতীয় নাগরিক পার্টি (এনসিপি)। আমির হামজার সাম্প্রতিক একটি ওয়াজ মাহফিলের বক্তব্যে একজন হিন্দু ব্যক্তিকে কৌশলে গরুর মাংস খাওয়ানো, তাঁকে ধর্মান্তরিত করার জন্য চাপ সৃষ্টি এবং এ–সংক্রান্ত ভিডিও ধারণ করে রাখার যে বিবরণ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-02T16:29:45+00:00"
-    },
-    {
       "title": "বিদায় অনুষ্ঠানে প্রধান শিক্ষকের মুখে ‘জয় বাংলা, জয় বঙ্গবন্ধু’ স্লোগান",
       "link": "https://www.jagonews24.com/country/news/1186303",
-      "summary": "পটুয়াখালীর বাউফলে পঞ্চম শ্রেণির শিক্ষার্থীদের বিদায় অনুষ্ঠানে বক্তব্যের শেষে ‘জয় বাংলা, জয় বঙ্গবন্ধু’ স্লোগান দিয়েছেন একটি সরকারি প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষক...",
+      "summary": "বিদায় অনুষ্ঠানে প্রধান শিক্ষকের মুখে ‘জয় বাংলা, জয় বঙ্গবন্ধু’ স্লোগান",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-02T16:28:04+00:00"
@@ -502,7 +710,7 @@
     {
       "title": "A Mumbai slum exhibit brings broad lessons to Europe's museums",
       "link": "https://www.france24.com/en/asia-pacific/20261202-a-mumbai-slum-exhibit-brings-broad-lessons-to-europe-s-museums",
-      "summary": "“Homegrown Street”, a show featuring models of “tool-houses” designed and built by residents of a slum in Mumbai, India, begins its European tour in Paris Wednesday. It comes as Dharavi, Asia’s largest slum, faces an uncertain future under a multi-billion-dollar redevelopment plan, and as many European cities grapple with housing crises.",
+      "summary": "“Homegrown Street”, a show featuring models of “tool-houses” designed and built by residents of a slum in Mumbai, India, begins its European tour in Paris Wednesday. It comes as Dharavi, Asia’s largest slum, faces an uncertain future under a multi-million-dollar redevelopment plan, and as many European cities grapple with housing crises.",
       "source": "France 24",
       "category": "World",
       "published": "2026-12-02T16:23:12+00:00"
@@ -518,7 +726,7 @@
     {
       "title": "ঢাকায় পাকিস্তান দূতাবাসের সামনে ‘জয় বাংলা’ স্লোগান, আটক ৩",
       "link": "https://www.jagonews24.com/national/news/1186302",
-      "summary": "রাজধানীর গুলশানে পাকিস্তান দূতাবাসের সামনে জয় বাংলা স্লোগান দেওয়ার অভিযোগে তিনজনকে আটক করেছেন নিরাপত্তার দায়িত্বে থাকা স্পেশাল সিকিউরিটি অ্যান্ড প্রোটেকশন ব্যাটালিয়নের (এসপিবিএন) সদস্যরা...",
+      "summary": "ঢাকায় পাকিস্তান দূতাবাসের সামনে ‘জয় বাংলা’ স্লোগান, আটক ৩",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-02T16:15:40+00:00"
@@ -526,7 +734,7 @@
     {
       "title": "স্পিডবোটের ধাক্কায় ভেঙে গেল নৌকা, বিচার চেয়ে ডিসির বাসভবন ঘেরাও",
       "link": "https://www.jagonews24.com/country/news/1186301",
-      "summary": "সুরমা নদীর সুনামগঞ্জ শহরের লঞ্চঘাট এলাকায় যাত্রীবাহী নৌকায় পানি উন্নয়ন বোর্ডের (পাউবো) স্পিডবোটের ধাক্কা লাগার ঘটনা ঘটেছে...",
+      "summary": "স্পিডবোটের ধাক্কায় ভেঙে গেল নৌকা, বিচার চেয়ে ডিসির বাসভবন ঘেরাও",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-02T16:15:27+00:00"
@@ -564,25 +772,9 @@
       "published": "2026-12-02T16:08:12+00:00"
     },
     {
-      "title": "As US, China deploy weapons into orbit, is a space war on the horizon?",
-      "link": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss",
-      "summary": "The US, China and Russia move to weaponise space, prompting concerns about future global security.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-02T16:01:06+00:00"
-    },
-    {
-      "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
-      "summary": "Yemen's separatist Southern Transitional Council sees an opportunity to capitalise on government losses to the Houthis.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-02T15:58:11+00:00"
-    },
-    {
       "title": "মোদী সরকারের আনা বিলে সমর্থন, পদত্যাগের হিড়িক শারদ পাওয়ারের দলে",
       "link": "https://www.jagonews24.com/international/news/1186300",
-      "summary": "ভারতের সংসদে বিজেপি নেতৃত্বাধীন এনডিএ সরকারের আসন পুনর্বিন্যাসের উদ্যোগকে সমর্থন করার সিদ্ধান্ত নিয়ে শারদ পাওয়ারের দল ন্যাশনালিস্ট কংগ্রেস পার্টির (এনসিপি-এসপি) মধ্যে বড় ধরনের ভাঙন দেখা দিয়েছে...",
+      "summary": "মোদী সরকারের আনা বিলে সমর্থন, পদত্যাগের হিড়িক শারদ পাওয়ারের দলে",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-02T15:57:22+00:00"
@@ -590,7 +782,7 @@
     {
       "title": "পানির মোটরে বিদ্যুৎ সংযোগ দিতে গিয়ে প্রাণ গেলো নির্মাণশ্রমিকের",
       "link": "https://www.jagonews24.com/national/news/1186298",
-      "summary": "চট্টগ্রামের বোয়ালখালীতে বিদ্যুৎস্পৃষ্টে মো. ইমন (২৪) নামের এক নির্মাণ শ্রমিক মারা গেছেন। বুধবার (২ ডিসেম্বর) বিকেলে উপজেলার পশ্চিম শাকপুরা ২ নম্বর ওয়ার্ডে এ দুর্ঘটনা ঘটে। তিনি নির্মাণাধীন এক ভবনে পানির মোটরে সংযোগ দিতে গিয়ে বিদ্যুৎস্পৃষ্ট হন...",
+      "summary": "পানির মোটরে বিদ্যুৎ সংযোগ দিতে গিয়ে প্রাণ গেলো নির্মাণশ্রমিকের",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-02T15:53:44+00:00"
@@ -604,204 +796,12 @@
       "published": "2026-12-02T15:50:42+00:00"
     },
     {
-      "title": "At least three children among four killed by roadside bomb in Pakistan",
-      "link": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan?traffic_source=rss",
-      "summary": "Police say the bomb went off as rickshaws carrying schoolchildren home passed through Bannu city in Khyber Pakhtunkhwa.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-02T15:49:40+00:00"
-    },
-    {
       "title": "‘দরজা-জানালা খুলে রাখুন, টাকা-পয়সা প্রস্তুত রাখুন’ চিরকুট ঘিরে আতঙ্ক",
       "link": "https://www.jagonews24.com/country/news/1186297",
       "summary": "‘দরজা-জানালা খুলে রাখুন, টাকা-পয়সা প্রস্তুত রাখুন’ চিরকুট ঘিরে আতঙ্ক",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-02T15:48:18+00:00"
-    },
-    {
-      "title": "লাখ টাকার হেরোইনসহ ২ নারী গ্রেফতার",
-      "link": "https://www.jagonews24.com/country/news/1186296",
-      "summary": "লাখ টাকার হেরোইনসহ ২ নারী গ্রেফতার",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-02T15:38:59+00:00"
-    },
-    {
-      "title": "শ্রমিকলীগ নেতাকে খুঁটিতে বেঁধে মারধর, ভিডিও ভাইরাল",
-      "link": "https://www.jagonews24.com/country/news/1186295",
-      "summary": "শ্রমিকলীগ নেতাকে খুঁটিতে বেঁধে মারধর, ভিডিও ভাইরাল",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-02T15:36:42+00:00"
-    },
-    {
-      "title": "ভারতের হাসপাতালে সাদ উদ্দিনের পায়ে অস্ত্রোপচার",
-      "link": "https://www.jagonews24.com/sports/football/1186294",
-      "summary": "ভারতের হাসপাতালে সাদ উদ্দিনের পায়ে অস্ত্রোপচার",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-02T15:31:40+00:00"
-    },
-    {
-      "title": "Russia threatens Munich Olympic bid over hockey ban",
-      "link": "https://www.dw.com/en/russia-threatens-munich-olympic-bid-over-hockey-ban/a-80119550?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Russia's sports minister has warned that Munich's Olympic bid could be annulled if Russia is excluded from next year's Ice Hockey World Championship in Germany. The IOC has declined to back the claim.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-02T15:31:00+00:00"
-    },
-    {
-      "title": "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
-      "link": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
-      "summary": "Netanyahu calls for 'Zionist unity' as opponents warn against violence.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-02T15:26:09+00:00"
-    },
-    {
-      "title": "FRANCE 24's 20th anniversary: Reporting from Rome and the Vatican with Seema Gupta",
-      "link": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-from-rome-and-the-vatican-with-seema-gupta",
-      "summary": "As France 24 marks its 20th anniversary on December 6, we look back at two decades of international news reporting through the eyes of our 200 correspondents around the world. From political upheavals to historic moments at the Vatican, France 24's Seema Gupta has covered some of Italy's biggest stories during more than 15 years reporting from Rome. Among he",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:24:57+00:00"
-    },
-    {
-      "title": "2027 French presidential race: Lisnard makes unexpected breakthrough in new poll",
-      "link": "https://www.france24.com/en/video/20261202-2027-french-presidential-race-lisnard-makes-unexpected-breakthrough-in-new-poll",
-      "summary": "A new opinion poll has shaken up the race for France's 2027 presidential election, putting a previously less prominent figure in the spotlight. David Lisnard, the mayor of Cannes, is now projected to reach the second round for the first time – but only in a scenario where he becomes the sole candidate representing the right and centre. FRANCE 24's James Andr",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:22:46+00:00"
-    },
-    {
-      "title": "জুলাইয়ে মানবতাবিরোধী অপরাধ: জাহাংগীর-ধনঞ্জয়ের বিচার শুরু",
-      "link": "https://www.jagonews24.com/law-courts/news/1186293",
-      "summary": "জুলাইয়ে মানবতাবিরোধী অপরাধ: জাহাংগীর-ধনঞ্জয়ের বিচার শুরু",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-02T15:21:37+00:00"
-    },
-    {
-      "title": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
-      "link": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
-      "summary": "On December 6, FRANCE 24 will celebrate 20 years of international news coverage, bringing stories from around the world to audiences through a network of 200 correspondents. To mark the anniversary, we asked our journalists which events have left the deepest impression on them over the years. For our Ukraine correspondent, Gulliver Cragg, two moments stand o",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:21:12+00:00"
-    },
-    {
-      "title": "How parents can use AI to their advantage",
-      "link": "https://www.france24.com/en/tv-shows/entre-nous/20261202-how-parents-can-use-ai-to-their-advantage",
-      "summary": "Parents are bombarded with talk of AI – whether in the form of discussion on AI chatbots, the use of AI in schools, how AI can be used for homework and more. One thing is clear: AI is here to stay and with it, \"AI parenting\". Entre Nous speaks to digital parenting expert Dr Elizabeth Milovidov to help make sense of it all.",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:19:55+00:00"
-    },
-    {
-      "title": "Ford's long history of car production in Germany comes to an end",
-      "link": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that will end and Ford will no longer build any cars in Germany. It marks the end of an era and serves as a wake-up call.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-02T15:17:00+00:00"
-    },
-    {
-      "title": "থাইল্যান্ডে সিরিজ জিতলো বিএসপিএ মিনি ফুটবল দল",
-      "link": "https://www.jagonews24.com/sports/football/1186292",
-      "summary": "থাইল্যান্ডে সিরিজ জিতলো বিএসপিএ মিনি ফুটবল দল",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-02T15:16:51+00:00"
-    },
-    {
-      "title": "Haiti presidential candidate Martine Moïse in 'fight for justice' for her slain husband",
-      "link": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261202-haiti-presidential-candidate-martine-mo%C3%AFse-in-fight-for-justice-for-her-slain-husband",
-      "summary": "In an interview with FRANCE 24, Haitian presidential candidate Martine Moïse said she would continue her \"fight for justice\" for her husband, former president Jovenel Moïse, who was assassinated in 2021. She also called for \"all those who participated\" in her husband's murder to be tried and said El Salvador \"has been able to produce results\" against gangs i",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:16:31+00:00"
-    },
-    {
-      "title": "Russia says detained Japanese reporter was not operating as a journalist",
-      "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist?traffic_source=rss",
-      "summary": "Foreign Ministry accuses Yuki Imai of acting 'counter to the stated objectives of journalistic work'.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-02T15:16:28+00:00"
-    },
-    {
-      "title": "From Bordeaux to Bollywood: French wine producers look to uncork Indian market",
-      "link": "https://www.france24.com/en/video/20261202-from-bordeaux-to-bollywood-french-wine-producers-look-to-uncork-indian-market",
-      "summary": "Top French wine producers are hoping to uncork India's vast but largely untapped market, as a planned EU-India trade deal promises to slash import tariffs and make French wines more affordable. As European exporters seek new markets with trade tensions and slowing demand in traditional economies, India, one of the world's fastest-growing major economies, is ",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:16:22+00:00"
-    },
-    {
-      "title": "'Reckless campaign of aggression': NATO Foreign ministers hold talks amid Russian threats",
-      "link": "https://www.france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
-      "summary": "NATO chief Mark Rutte said on Tuesday that a \"desperate\" Russia ​was pursuing a \"reckless campaign of aggression\" against the alliance but would not succeed as its members were stronger and more powerful than Moscow. Rutte's remarks came against ​a backdrop ‌of what Western nations say is an increase in ⁠sabotage, cyber attacks, arson, assassination attempts",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:14:47+00:00"
-    },
-    {
-      "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
-      "link": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Ukrainian President Volodymyr Zelenskyy said at least 8 people were killed in a Russian drone strike that he said damaged Germany's embassy. The strike came after overnight attacks killed at least 6 people in Kharkiv.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-02T15:14:00+00:00"
-    },
-    {
-      "title": "The race for AI: Nvidia under pressure over AI chip smuggling to China",
-      "link": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china",
-      "summary": "Nvidia CEO Jensen Huang's grilling at a closed-door Congressional committee hearing Tuesday is shining further light on how the company's high-end technology has been smuggled into China. Investigations by The New York Times and other media outlets have found that some of Nvidia's AI chips accelerators ended up in Chinese data centres, despite Washington's e",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:12:14+00:00"
-    },
-    {
-      "title": "Several people killed in Russian strike on Ukraine bus station",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss",
-      "summary": "At least six people have been killed and 12 injured in a Russian strike on a bus station in Ukraine’s Kharkiv.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-02T15:11:49+00:00"
-    },
-    {
-      "title": "৩০০ বডিবিল্ডার নিয়ে ‘মিস্টার চট্টগ্রাম ২.০’ প্রতিযোগিতা",
-      "link": "https://www.jagonews24.com/national/news/1186291",
-      "summary": "৩০০ বডিবিল্ডার নিয়ে ‘মিস্টার চট্টগ্রাম ২.০’ প্রতিযোগিতা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-02T15:11:27+00:00"
-    },
-    {
-      "title": "Israel's Eisenkot courts ultra-Orthodox parties before new govt announcement",
-      "link": "https://www.france24.com/en/video/20261202-israel-s-eisenkot-courts-ultra-orthodox-parties-before-new-govt-announcement",
-      "summary": "Former Israeli army chief Gadi Eisenkot was on Wednesday seeking a deal with ultra-Orthodox Jewish parties ahead of presenting a new government to parliament to replace caretaker Prime Minister Benjamin Netanyahu. After several weeks of talks, Eisenkot announced on Tuesday that he had reached coalition agreements with all members of his broad political bloc ",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:11:18+00:00"
-    },
-    {
-      "title": "একই জমিতে চাষাবাদ ও সৌরবিদ্যুৎ জ্বালানি রূপান্তরের সম্ভাবনাময় উপায়",
-      "link": "https://www.jagonews24.com/national/news/1186290",
-      "summary": "একই জমিতে চাষাবাদ ও সৌরবিদ্যুৎ জ্বালানি রূপান্তরের সম্ভাবনাময় উপায়",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-02T15:10:14+00:00"
-    },
-    {
-      "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
-      "link": "https://www.france24.com/en/video/20261202-massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding",
-      "summary": "A monster storm swamped Southern California with torrential rains Tuesday, stranding drivers in submerged cars in the Los Angeles region as floodwaters and debris rushed onto roads and into a home, sweeping away one person who was missing and presumed dead. Millions of people were under flood warnings as rockslides and fast-moving water closed roads through ",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-02T15:09:00+00:00"
     }
   ],
   "sourceErrors": [
