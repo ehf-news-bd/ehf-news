@@ -1,8 +1,104 @@
 {
-  "updatedAt": "2026-12-03T22:29:58.367504+00:00",
+  "updatedAt": "2026-12-04T00:16:42.360235+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+      "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "title": "Trump signs permitting bill for development despite environment concerns",
+      "link": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
+      "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-03T23:54:34+00:00"
+    },
+    {
+      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+      "link": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
+      "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-03T23:53:49+00:00"
+    },
+    {
+      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+      "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
+      "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-03T23:38:42+00:00"
+    },
+    {
+      "title": "ভারতের কারাগার থেকে মুক্ত হয়ে ফিরলেন ৪১ বাংলাদেশি",
+      "link": "https://www.jagonews24.com/country/news/1186665",
+      "summary": "ভালো কাজের প্রলোভনে ভারতে গিয়ে দীর্ঘ এক থেকে পাঁচ বছর কারাভোগ শেষে দেশে ফিরলেন শিশুসহ বাংলাদেশি ৪১ নারী-পুরুষ। ভারত সরকারের বিশেষ ট্রাভেল পারমিটের মাধ্যমে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-03T23:18:47+00:00"
+    },
+    {
+      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+      "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-03T23:15:32+00:00"
+    },
+    {
+      "title": "US Muslim groups report bomb threat against mosques in North Carolina",
+      "link": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
+      "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-03T23:10:25+00:00"
+    },
+    {
+      "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
+      "link": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
+      "summary": "UNESCO's decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-03T23:06:42+00:00"
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-03T23:02:31+00:00"
+    },
+    {
+      "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+      "link": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+      "summary": "Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-03T22:45:20+00:00"
+    },
+    {
+      "title": "Houthi rebels strike central Riyadh for first time in years-long war",
+      "link": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "summary": "Saudi Arabia said Thursday that Houthi rebels targeted Riyadh with a missile, with falling debris striking an office tower in the city centre and injuring four people. The incident marks the first reported strike to hit central Riyadh in the years-long conflict between the Iran-backed group and the Saudi-led coalition.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-03T22:39:23+00:00"
+    },
+    {
+      "title": "সিজদার মতো করে মাটিতে পড়ে আছে, চোখ দুটি খোলা, কপালে গুলির চিহ্ন",
+      "link": "https://www.jagonews24.com/law-courts/news/1186664",
+      "summary": "কিছুক্ষণ আগেও বন্ধুদের সঙ্গে বসে ছবি তুলেছেন, কথা বলেছেন। কিন্তু মুহূর্তেই সবকিছু বদলে যায়। পুলিশের এলোপাতাড়ি গুলিতে কপালে গুলিবিদ্ধ হয়ে মাটিতে লুটিয়ে পড়েন...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-03T22:34:59+00:00"
+    },
     {
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
@@ -10,6 +106,14 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-03T22:21:29+00:00"
+    },
+    {
+      "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+      "link": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
+      "summary": "Trump’s former national security adviser faces up to five years in prison under a plea agreement.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-03T22:19:21+00:00"
     },
     {
       "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
@@ -28,20 +132,20 @@
       "published": "2026-12-03T22:01:10+00:00"
     },
     {
+      "title": "Brigitte Macron's brother Jean-Michel Trogneux's death reignites false claims",
+      "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims",
+      "summary": "The death this week of Brigitte Macron’s brother, Jean-Michel Trogneux, has reignited a debunked but stubborn and transphobic conspiracy theory online, that Brigitte herself was actually born Jean-Michel. Internet users accuse the Macrons, with no evidence, of lying about his death.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-03T21:51:54+00:00"
+    },
+    {
       "title": "চসিকের অভিযানে দুই শতাধিক অবৈধ স্থাপনা উচ্ছেদ",
       "link": "https://www.jagonews24.com/national/news/1186663",
       "summary": "চট্টগ্রাম নগরীর নিউমার্কেট, বহদ্দারহাট ও ষোলশহর এলাকায় অভিযান চালিয়ে দুই শতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে চট্টগ্রাম...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T21:48:59+00:00"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-03T21:35:35+00:00"
     },
     {
       "title": "Gambia President Adama Barrow seeks controversial third term",
@@ -84,7 +188,7 @@
       "published": "2026-12-03T21:09:36+00:00"
     },
     {
-      "title": "পাহাড়কে উত্তপ্ত করার ঘৃণ্য চেষ্টা চলছে, সতর্ক থাকতে বললেন রাশেদ খাঁন",
+      "title": "পাহাড় উত্তপ্ত করার ঘৃণ্য চেষ্টা চলছে, সতর্ক থাকার কথা বললেন রাশেদ খাঁন",
       "link": "https://www.jagonews24.com/politics/news/1186661",
       "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় নিরাপত্তা বাহিনীর সঙ্গে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) গোলাগুলিতে এক সেনাসদস্য নিহত...",
       "source": "Jago News 24",
@@ -196,14 +300,6 @@
       "published": "2026-12-03T20:02:09+00:00"
     },
     {
-      "title": "অন্যের দোষ দেখলে মুমিনের ৪ করণীয়",
-      "link": "https://www.prothomalo.com/religion/islam/nf7qefufsv",
-      "summary": "ভুল সংশোধন করা ভালো কাজ বটে, তবে তার নির্দিষ্ট নীতিমালা আছে। আজকাল সংশোধনের নামে ‘লাঞ্ছনা’ বা ‘দোষ ধরে লজ্জা দেওয়া’র প্রবণতা দেখা যায়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T20:00:00+00:00"
-    },
-    {
       "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
       "link": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund?traffic_source=rss",
       "summary": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser.",
@@ -234,14 +330,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T19:25:50+00:00"
-    },
-    {
-      "title": "বাংলাদেশে জাতিসংঘের ভ্রমণ সতর্কতা জারি",
-      "link": "https://www.prothomalo.com/bangladesh/ce61ldr86b",
-      "summary": "আগামী ১১ থেকে ১৯ ডিসেম্বর পর্যন্ত বিদেশ থেকে জাতিসংঘের কর্মকর্তাদের বাংলাদেশ সফরে না আসতে বলা হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T19:14:49+00:00"
     },
     {
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
@@ -308,28 +396,12 @@
       "published": "2026-12-03T18:46:17+00:00"
     },
     {
-      "title": "মিরসরাই ভূমি কার্যালয়ের ‘ঘুষ লেনদেনের’ ভিডিও, গুনে গুনে নিচ্ছেন টাকা",
-      "link": "https://www.prothomalo.com/bangladesh/district/qpa3jokoup",
-      "summary": "ভিডিওতে দেখা যায়, কার্যালয়ের একটি কক্ষে এক ব্যক্তি টাকা নিয়ে গুনছেন; পরে তা পকেটে রাখছেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T18:40:08+00:00"
-    },
-    {
       "title": "আওয়ামী লীগের ফেসবুক পেজ বাংলাদেশে আবার দেখা যাচ্ছে",
       "link": "https://www.jagonews24.com/politics/news/1186655",
       "summary": "টানা ছয় ঘণ্টার বেশি সময় বন্ধ থাকার পর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ফেসবুক পেজটি বাংলাদেশে আবার দেখা যাচ্ছে। বৃহস্পতিবার...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T18:39:36+00:00"
-    },
-    {
-      "title": "বিএনপির নাশকতাবিরোধী মিছিলের পরপরই বাসে আগুন দিল দুর্বৃত্তরা",
-      "link": "https://www.prothomalo.com/bangladesh/district/dlpngemdp6",
-      "summary": "স্থানীয় লোকজন ও পরিবহনশ্রমিকেরা মিলে আগুন নিয়ন্ত্রণে আনেন। আগুন লাগা বাসটির নাম দীপ ডিলাক্স। এটি রাজবাড়ীর গোয়ালন্দের দৌলতদিয়া-কুষ্টিয়া রুটে লোকাল বাস হিসেবে চলাচল করত।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T18:33:28+00:00"
     },
     {
       "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
@@ -348,52 +420,12 @@
       "published": "2026-12-03T18:32:21+00:00"
     },
     {
-      "title": "‘আবার টেস্ট খেলতে নামলে আমার পিঠের দফারফা হয়ে যাবে’",
-      "link": "https://www.prothomalo.com/sports/cricket/dyl9zwiueg",
-      "summary": "নিউজিল্যান্ডের বিপক্ষে নটিংহাম টেস্টের চতুর্থ দিন চমক হয়েই এসেছিল আন্তর্জাতিক ক্রিকেট থেকে তাঁর অবসরের ঘোষণা।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T18:30:00+00:00"
-    },
-    {
       "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
       "link": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
       "summary": "Bassam al-Hassan, a former Syrian general and adviser to deposed president Bashar al-Assad, was placed under formal investigation in France on Thursday in connection with war crimes over chemical weapons attacks in Syria in 2013. Hassan was placed in detention after he was extradited to France from Lebanon on Wednesday, a judicial source said.",
       "source": "France 24",
       "category": "World",
       "published": "2026-12-03T18:29:43+00:00"
-    },
-    {
-      "title": "আগুন আতঙ্কে প্রাণ বাঁচাতে নয়তলা থেকে লাফ, চিকিৎসাধীন অবস্থায় তরুণের মৃত্যু",
-      "link": "https://www.prothomalo.com/bangladesh/district/mz38wowtp4",
-      "summary": "নিহত নুরুল ইসলামের বাড়ি সুনামগঞ্জের ছাতক উপজেলার সোলেমানপুর গ্রামে। তাঁর বাবার নাম মইনুল ইসলাম।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T18:28:27+00:00"
-    },
-    {
-      "title": "এক বাসের ধাক্কায় সড়কে ছিটকে পড়েন, পেছনের বাসের চাপায় প্রাণ গেল বৃদ্ধের",
-      "link": "https://www.prothomalo.com/bangladesh/capital/kxh396gbu8",
-      "summary": "রাজধানীর গুলিস্তানে উড়ালসড়কের মুখ দিয়ে রাস্তা পার হওয়ার সময় প্রথমে একটি বাসের ধাক্কায় ছিটকে পড়েন ৭০ বছর বয়সী হারুন অর রশীদ। এরপর পেছন থেকে আসা আরেকটি বাস তাঁকে চাপা দেয়। গুরুতর আহত অবস্থায় তাঁকে ঢাকা মেডিকেল কলেজ হাসপাতালে নেওয়া হলে চিকিৎসক মৃত ঘোষণা করেন। বৃহস্পতিবার সন্ধ্যা ছয়টার দিকে গুলিস্তানে উড়ালসড়কের ঢালে এ ঘটনা ঘটে। এ ঘটনায় একটি বাসের চালককে আটক করলে",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T18:21:47+00:00"
-    },
-    {
-      "title": "Is Lebanon descending into instability?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/3/is-lebanon-descending-into-instability?traffic_source=rss",
-      "summary": "Hezbollah supporters protest against referral of smuggling case to Judicial Council.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T18:16:17+00:00"
-    },
-    {
-      "title": "Is your smart TV spying on you? And who is it working for?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_is-your-smart-tv-spying-on-you-031226?traffic_source=rss",
-      "summary": "Al Jazeera's Hatem Salah explains how smart TVs quietly fingerprint what you watch and turn it into an ad profile.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T18:12:12+00:00"
     },
     {
       "title": "আইপিএল নিলামের চূড়ান্ত তালিকায় নেই বাংলাদেশের ১২ ক্রিকেটারের কেউই",
@@ -422,7 +454,7 @@
     {
       "title": "জমে উঠছে এবিজি মিডিয়া কাপ ফুটবল",
       "link": "https://www.jagonews24.com/sports/football/1186651",
-      "summary": "দেশের গণমাধ্যমকর্মীদের অংশগ্রহণে আয়োজিত ‘এবিজি মিডিয়া কাপ-২০২৬, পাওয়ার্ড বাই বসুন্ধরা সিটি-২’-এর তৃতীয় দিনের টানটান লড়াই ক্রমেই জমিয়ে তুলছে আসরটিকে। বৃহষ্পতিবার (৩ ডিসেম্বর) হওয়া ম্যাচগুলোতে...",
+      "summary": "জমে উঠছে এবিজি মিডিয়া কাপ ফুটবল",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T17:53:41+00:00"
@@ -438,7 +470,7 @@
     {
       "title": "পিস্তল-গুলিসহ গ্রেফতার সানি রিমান্ডে, অস্ত্রের উৎস জানতে চায় পুলিশ",
       "link": "https://www.jagonews24.com/law-courts/news/1186650",
-      "summary": "রাজধানীর পল্লবীতে একটি নির্মাণাধীন মার্কেটে পুলিশের অভিযানে পিস্তল ও গুলিসহ গ্রেফতার মো. সানিকে জিজ্ঞাসাবাদের জন্য তিনদিনের...",
+      "summary": "পিস্তল-গুলিসহ গ্রেফতার সানি রিমান্ডে, অস্ত্রের উৎস জানতে চায় পুলিশ",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T17:51:48+00:00"
@@ -454,34 +486,10 @@
     {
       "title": "ব্যাংক থেকে ঋণ নিয়ে হুন্ডির মাধ্যমে পাচার করতেন বিদেশে",
       "link": "https://www.jagonews24.com/law-courts/news/1186649",
-      "summary": "একটি অস্তিত্বহীন বা নামসর্বস্ব প্রতিষ্ঠানের নামে ব্যাংক ঋণ অনুমোদন করিয়ে ২৫ কোটি টাকা আত্মসাৎ ও বিদেশে পাচারের অভিযোগে সাবেক ভূমিমন্ত্রী...",
+      "summary": "ব্যাংক থেকে ঋণ নিয়ে হুন্ডির মাধ্যমে পাচার করতেন বিদেশে",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T17:43:22+00:00"
-    },
-    {
-      "title": "চাপাতি দেখিয়ে চায় ফোন-মানিব্যাগ, দিতে দেরি করায় আঘাত, পরে নিয়ে যায় সব",
-      "link": "https://www.prothomalo.com/bangladesh/crime/j7486d7qt8",
-      "summary": "ব্যাটারিচালিত অটোরিকশায় করে এসে এক যুবকের সামনে চাপাতি বের করে কয়েক ব্যক্তি। চায় মুঠোফোন ও মানিব্যাগ। সেগুলো দিতে কিছুটা দেরি করায় চাপাতি দিয়ে আঘাত করা হয় তাঁকে। পরে দুটি মুঠোফোন ও মানিব্যাগ নিয়ে চলে যায় ছিনতাইকারীরা। রাজধানীর মোহাম্মদপুরের চান মিয়া হাউজিং এলাকায় আজ বৃহস্পতিবার দুপুরে এ ঘটনা ঘটে। ছিনতাইয়ের শিকার ওই যুবকের নাম খালিদ মাহমুদ খান। ঘটনার পর তিনি ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-03T17:40:50+00:00"
-    },
-    {
-      "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
-      "link": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
-      "summary": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T17:33:05+00:00"
-    },
-    {
-      "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
-      "link": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-      "summary": "The UN-mandated 'stabilisation' force will include troops from several countries.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T17:25:16+00:00"
     },
     {
       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
@@ -516,28 +524,12 @@
       "published": "2026-12-03T17:13:53+00:00"
     },
     {
-      "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
-      "summary": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T17:11:02+00:00"
-    },
-    {
       "title": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
       "link": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing",
       "summary": "Nvidia CEO Jensen Huang arrived on Capitol Hill Thursday, December 3, for his first public congressional hearing where lawmakers will probe his ties to a woman accused ​of being a Chinese spy and look into exports of the company's advanced AI chips ‌to ⁠China.",
       "source": "France 24",
       "category": "World",
       "published": "2026-12-03T17:10:39+00:00"
-    },
-    {
-      "title": "Manila fire injures five people, displaces hundreds of families",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-      "summary": "A huge fire swept through Manila’s densely populated Parola community, engulfing rows of homes",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T17:08:35+00:00"
     },
     {
       "title": "REPLAY: Nvidia CEO Jensen Huang testifies before US Congress",
@@ -570,14 +562,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T17:03:24+00:00"
-    },
-    {
-      "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
-      "summary": "ISF commander says troops are 'ready' to 'demilitarise' Gaza more than three years after Israel’s genocidal war began.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T17:02:45+00:00"
     },
     {
       "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
@@ -642,14 +626,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-03T16:18:58+00:00"
-    },
-    {
-      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
-      "summary": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-03T16:18:50+00:00"
     },
     {
       "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
@@ -756,22 +732,6 @@
       "published": "2026-12-03T15:52:59+00:00"
     },
     {
-      "title": "মেডিকেল ভর্তি: ৫ কলেজের কার্যক্রম স্থগিত, কয়েকটির আসন কমলো",
-      "link": "https://www.jagonews24.com/education/news/1186635",
-      "summary": "মেডিকেল ভর্তি: ৫ কলেজের কার্যক্রম স্থগিত, কয়েকটির আসন কমলো",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-03T15:51:55+00:00"
-    },
-    {
-      "title": "জিম্বাবুয়ে সিরিজে বিশ্রামে গম্ভীর, কোচের দায়িত্বে লক্ষ্মণ",
-      "link": "https://www.jagonews24.com/sports/cricket/1186633",
-      "summary": "জিম্বাবুয়ে সিরিজে বিশ্রামে গম্ভীর, কোচের দায়িত্বে লক্ষ্মণ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-03T15:50:57+00:00"
-    },
-    {
       "title": "Disabled people in France: A long road to inclusivity and accessibility",
       "link": "https://www.france24.com/en/tv-shows/entre-nous/20261203-disabled-people-in-france-a-long-road-to-inclusivity-and-accessibility",
       "summary": "How does France treat its disabled people? On the International Day of Persons with Disabilities, we take a deep dive into how the country approaches people with disabilities – from the term \"handicapé\" and its English origins, to what legal advances have been made, to the long road ahead for better inclusion and accessibility.",
@@ -802,6 +762,46 @@
       "source": "DW",
       "category": "World",
       "published": "2026-12-03T14:57:00+00:00"
+    },
+    {
+      "title": "Argentina: Massive fire and explosions at petrochemical plant",
+      "link": "https://www.france24.com/en/video/20261203-argentina-massive-fire-and-explosions-at-petrochemical-plant",
+      "summary": "Flames and smoke billowing from the Pecom petrochemical plant in Comodoro Rivadavia in Argentina's southern Chubut province.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-03T14:56:48+00:00"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-03T14:55:41+00:00"
+    },
+    {
+      "title": "'Wildwood': The 16-year quest to make animation like you've never seen before",
+      "link": "https://www.france24.com/en/tv-shows/arts24/20261203-wildwood-the-16-year-quest-to-make-animation-like-you-ve-never-seen-before",
+      "summary": "From Portland’s forests to a fantastical world of magic, monsters and family secrets, \"Wildwood\" is a stop-motion adventure 16 years in the making. Director Travis Knight tells arts24 why he was determined to bring Colin Meloy's story to the screen, why the film is darker than your average family animation and why handmade filmmaking matters in the age of AI",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-03T14:54:06+00:00"
+    },
+    {
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-03T14:52:17+00:00"
+    },
+    {
+      "title": "Fort Hood shooter files last-minute Supreme Court appeal to halt firing squad execution",
+      "link": "https://www.france24.com/en/americas/20261203-fort-hood-shooter-files-last-ditch-appeal-to-stop-firing-squad-execution",
+      "summary": "Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood in 2009, has made a last-ditch appeal to the US Supreme Court to halt his execution by firing squad, set for Saturday. If it goes ahead, it would be the first execution carried out by the US military in more than 60 years.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-03T14:39:20+00:00"
     }
   ],
   "sourceErrors": [
