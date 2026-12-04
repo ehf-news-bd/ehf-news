@@ -1,8 +1,144 @@
 {
-  "updatedAt": "2026-12-04T20:43:24.437223+00:00",
+  "updatedAt": "2026-12-04T21:40:51.729909+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T21:35:48+00:00"
+    },
+    {
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T21:32:30+00:00"
+    },
+    {
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+      "summary": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:30:18+00:00"
+    },
+    {
+      "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+      "link": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
+      "summary": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:27:47+00:00"
+    },
+    {
+      "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+      "link": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+      "summary": "A small plane painted with a heart and a peace symbol flew over Havana on Friday, dropping packets of instant mashed potatoes and leaflets calling for the \"independence\" of Cubans, prompting President Miguel Diaz-Canel to denounce a \"flagrant violation\" of Cuban airspace. A US official denied any government involvement.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-04T21:16:54+00:00"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T21:14:42+00:00"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T21:13:36+00:00"
+    },
+    {
+      "title": "Colombia arrests three linked to bombing attacks on media outlets",
+      "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+      "summary": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:12:19+00:00"
+    },
+    {
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
+      "summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:05:05+00:00"
+    },
+    {
+      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+      "summary": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:04:24+00:00"
+    },
+    {
+      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+      "summary": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:02:42+00:00"
+    },
+    {
+      "title": "As the number of billionaires rises, how are they spending their wealth?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth?traffic_source=rss",
+      "summary": "A survey of billionaires finds growing interest in stocks and less appetite for art",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:00:56+00:00"
+    },
+    {
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T21:00:52+00:00"
+    },
+    {
+      "title": "Marbles, bells and metal drums: How The Gambia votes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/marbles-bells-and-metal-drums-how-the-gambia-votes?traffic_source=rss",
+      "summary": "How The Gambia’s 65-year-old voting system uses metal drums, marbles, bicycle bells and sawdust to cast ballots.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-04T21:00:04+00:00"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T20:54:46+00:00"
+    },
+    {
+      "title": "পাহাড়ে থামছে না সশস্ত্র হামলা",
+      "link": "https://www.prothomalo.com/bangladesh/district/kfhqyn0pnr",
+      "summary": "পাঁচ বছরে নিরাপত্তা বাহিনীর ওপর অন্তত ৯৮টি হামলা, নিহত ১২ সদস্য। তাঁদের নয়জনই মারা গেছেন কেএনএফের হামলায়।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-04T20:51:24+00:00"
+    },
+    {
+      "title": "নির্বাচন ও কার্যক্রমে অনিয়মে সুপ্ত হতে পারে বাণিজ্য সংগঠন",
+      "link": "https://www.jagonews24.com/economy/news/1186923",
+      "summary": "নির্বাচন ও সাংগঠনিক কার্যক্রমে অনিয়ম, নিয়মিত বার্ষিক সাধারণ সভা (এজিএম) না করা, প্রয়োজনীয় প্রতিবেদন জমা না দেওয়া কিংবা নির্ধারিত তথ্য প্রকাশ...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-04T20:44:38+00:00"
+    },
     {
       "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
       "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
@@ -220,6 +356,14 @@
       "published": "2026-12-04T19:05:28+00:00"
     },
     {
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T19:02:19+00:00"
+    },
+    {
       "title": "US judge says Kennedy Center can close in bump for Trump",
       "link": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
       "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
@@ -284,14 +428,6 @@
       "published": "2026-12-04T18:34:47+00:00"
     },
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T18:33:59+00:00"
-    },
-    {
       "title": "Crete: Protests as more and more refugees arrive from Libya",
       "link": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
@@ -306,14 +442,6 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-04T18:31:20+00:00"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T18:24:10+00:00"
     },
     {
       "title": "বিকাশে ভুল নম্বরে চলে যায় ৫০ হাজার টাকা, পরে যেভাবে উদ্ধার হলো",
@@ -476,14 +604,6 @@
       "published": "2026-12-04T17:21:57+00:00"
     },
     {
-      "title": "বগুড়ার টিএমএসএস বিনোদনজগৎ থেকে ১৩ বন্য প্রাণী উদ্ধার",
-      "link": "https://www.prothomalo.com/bangladesh/district/f8kgla8tt6",
-      "summary": "উদ্ধার করা প্রাণীর মধ্যে রয়েছে পাঁচটি বানর, একটি ঘুঘু, একটি বনবিড়াল, দুটি কুড়া ইগল, দুটি ভুবন চিল, একটি মদনা টিয়া ও একটি গন্ধগোকুল।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-04T17:17:29+00:00"
-    },
-    {
       "title": "শনিবার ৭ ঘণ্টা বিদ্যুৎ থাকবে না যে ৬ এলাকায়",
       "link": "https://www.jagonews24.com/country/news/1186915",
       "summary": "বিদ্যুৎ লাইনের আশপাশে গাছের ডালপালা ছাঁটাই ও পরিষ্কার-পরিচ্ছন্নতার কাজের জন্য শনিবার (৫ ডিসেম্বর) সকাল ৯টা থেকে বিকেল...",
@@ -506,22 +626,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-04T17:13:13+00:00"
-    },
-    {
-      "title": "গৌতম গম্ভীরের লড়াইটা আসলে কার সঙ্গে",
-      "link": "https://www.prothomalo.com/sports/cricket/5u3l1y2nlq",
-      "summary": "এক সংবাদ সম্মেলনে এক সাংবাদিক তাঁকে বলেছিলেন, ক্রিকেটের চিরকালীন ‘অ্যাংরি ইয়ং ম্যান’। গম্ভীরের মুখে তখন বিরল এক হাসি ফুটেছিল।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-04T17:09:26+00:00"
-    },
-    {
-      "title": "অস্বাভাবিক আচরণ করছিল মাদ্রাসার শিশুটি, পরে জানাল শিক্ষক তাকে ধর্ষণ করেছেন",
-      "link": "https://www.prothomalo.com/bangladesh/district/qljlnecvkj",
-      "summary": "মাদ্রাসাটির একাধিক শিক্ষার্থীর অভিভাবকও ওই শিক্ষকের বিরুদ্ধে আগেও একই ধরনের ঘটনা ঘটানোর অভিযোগ করেছেন সাংবাদিকদের কাছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-04T17:07:16+00:00"
     },
     {
       "title": "২০ বছর পর শিবির নেতা হত্যা মামলার আসামি আটক",
@@ -554,14 +658,6 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-12-04T16:58:58+00:00"
-    },
-    {
-      "title": "ফুটপাতে কাপড় বিক্রি করছিলেন ইয়াছিন, ডেকে নেওয়ার কিছুক্ষণ পর মিলল রক্তাক্ত দেহ",
-      "link": "https://www.prothomalo.com/bangladesh/crime/y2w0izfhmu",
-      "summary": "সন্ধ্যা ছয়টার দিকে ইয়াছিনকে দোকান থেকে ডেকে নিয়ে যাওয়া হয়। ছুরিকাঘাতে আহত হয়ে রাত আটটার দিকে তাঁর মৃত্যু হয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-04T16:57:29+00:00"
     },
     {
       "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
@@ -660,30 +756,6 @@
       "published": "2026-12-04T16:17:53+00:00"
     },
     {
-      "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-      "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-      "summary": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-04T16:16:53+00:00"
-    },
-    {
-      "title": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-      "link": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-      "summary": "Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-04T16:15:28+00:00"
-    },
-    {
-      "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-      "link": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-      "summary": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-04T16:13:27+00:00"
-    },
-    {
       "title": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
       "link": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
       "summary": "Senior Hezbollah official Wafiq Safa vowed on Friday to \"cut off the hand\" of anyone targeting the group's members or weapons, as supporters clashed with security forces near the prime minister's office in Beirut on a fourth day of protests against government moves to disarm the Iran-backed movement.",
@@ -694,10 +766,18 @@
     {
       "title": "ফারিনের অভিযোগের মধ্যে প্রকাশ্যে এলো মুশফিক ফারহানের বিয়ের ছবি",
       "link": "https://www.jagonews24.com/entertainment/news/1186908",
-      "summary": "অভিনেতা মুশফিক আর ফারহানের বিরুদ্ধে একাধিক গুরুতর অভিযোগ এনে মামলা করেছেন অভিনেত্রী ফারিন খান। জোরপূর্বক গর্ভপাত, মারধর ও গোপনে...",
+      "summary": "ফারিনের অভিযোগের মধ্যে প্রকাশ্যে এলো মুশফিক ফারহানের বিয়ের ছবি",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-04T16:07:26+00:00"
+    },
+    {
+      "title": "নিখোঁজ তিনজনের জীবিত থাকার ভিডিও পেয়েছে বিজিবি, উদ্ধারে সর্বাত্মক চেষ্টা",
+      "link": "https://www.prothomalo.com/bangladesh/naahlgbf43",
+      "summary": "নিখোঁজ তিনজনকে জীবিত অবস্থায় দেখা গেছে একটি ভিডিওতে। ভিডিওটির সত্যতা যাচাইয়ের পাশাপাশি সেই সূত্র ধরে তাঁদের উদ্ধারের চেষ্টা চালাচ্ছে বিজিবি।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-04T16:06:54+00:00"
     },
     {
       "title": "৫৭ রানে ৪ উইকেট হারানো দক্ষিণ আফ্রিকা করলো ৩৫৭",
@@ -722,86 +802,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-04T16:01:42+00:00"
-    },
-    {
-      "title": "How deadly riots in Indonesia's Papua region unfolded",
-      "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T16:00:32+00:00"
-    },
-    {
-      "title": "বিয়ের পিঁড়িতে বসা বন্ধ করে পড়ার টেবিলে পাঠালেন ইউএনও",
-      "link": "https://www.jagonews24.com/country/news/1186904",
-      "summary": "বিয়ের পিঁড়িতে বসা বন্ধ করে পড়ার টেবিলে পাঠালেন ইউএনও",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T15:58:05+00:00"
-    },
-    {
-      "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-      "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-      "summary": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-04T15:55:12+00:00"
-    },
-    {
-      "title": "ইসরায়েলে নতুন সরকার গঠিত হলে ইরানে ফের হামলা চালানোর ইঙ্গিত ট্রাম্পের",
-      "link": "https://www.jagonews24.com/international/news/1186903",
-      "summary": "ইসরায়েলে নতুন সরকার গঠিত হলে ইরানে ফের হামলা চালানোর ইঙ্গিত ট্রাম্পের",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T15:54:40+00:00"
-    },
-    {
-      "title": "Polar bear triplets born at Danish wildlife park",
-      "link": "https://www.dw.com/en/polar-bear-triplets-born-at-danish-wildlife-park/a-80144391?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Offering a boost to European polar bear breeding efforts, a rare set of triplets has been born at a Danish wildlife park as the Arctic species faces growing threats from climate change.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-04T15:53:00+00:00"
-    },
-    {
-      "title": "বিয়েবাড়ি থেকে গ্রেফতারের চেষ্টা, পালিয়ে গেলেন স্বেচ্ছাসেবকলীগ নেতা",
-      "link": "https://www.jagonews24.com/country/news/1186902",
-      "summary": "বিয়েবাড়ি থেকে গ্রেফতারের চেষ্টা, পালিয়ে গেলেন স্বেচ্ছাসেবকলীগ নেতা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T15:48:11+00:00"
-    },
-    {
-      "title": "চট্টগ্রাম রেঞ্জে পুলিশের বিশেষ অভিযানে গ্রেফতার ৭৫৫",
-      "link": "https://www.jagonews24.com/national/news/1186901",
-      "summary": "চট্টগ্রাম রেঞ্জে পুলিশের বিশেষ অভিযানে গ্রেফতার ৭৫৫",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T15:46:02+00:00"
-    },
-    {
-      "title": "Trump defends Jensen Huang after Senate grilling",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-      "summary": "US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the \"Babe Ruth\" of the chip industry.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-04T15:44:36+00:00"
-    },
-    {
-      "title": "Netflix's first-ever Pakistani TV series becomes political flashpoint",
-      "link": "https://www.france24.com/en/tv-shows/access-asia/20261204-netflix-s-first-ever-pakistani-tv-series-becomes-political-flashpoint",
-      "summary": "Netflix has released its first-ever Pakistani TV series. Titled \"All The Love Our Hearts Carry\" in English, the romance stars Fawad Khan and Mahira Khan and has been made for an international audience. However, while it is being aired in 191 countries, it is banned in India. In a tit-for-tat move, Pakistan has asked the streaming platform to block all Indian",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-04T15:38:13+00:00"
-    },
-    {
-      "title": "নিখোঁজ বিজিবি সদস্যসহ দুই ব্যক্তির ভিডিও প্রকাশ করলো কেএনএফ",
-      "link": "https://www.jagonews24.com/country/news/1186900",
-      "summary": "নিখোঁজ বিজিবি সদস্যসহ দুই ব্যক্তির ভিডিও প্রকাশ করলো কেএনএফ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T15:33:05+00:00"
     }
   ],
   "sourceErrors": [
