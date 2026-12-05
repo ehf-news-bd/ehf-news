@@ -1,8 +1,320 @@
 {
-  "updatedAt": "2026-12-05T03:30:45.694077+00:00",
+  "updatedAt": "2026-12-05T04:49:36.029520+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "রাষ্ট্রীয় মর্যাদায় আলেম-উলামা, ইসলামী জ্ঞানচর্চায় বিশেষ উদ্যোগ",
+      "link": "https://www.jagonews24.com/probash/news/1186970",
+      "summary": "ইসলামী জ্ঞানচর্চা, গবেষণা ও ধর্মীয় ঐতিহ্য সংরক্ষণে আলেম-উলামা ও মাশায়েখদের বিশেষ সম্মান ও মর্যাদা দিয়ে আসছে মালয়েশিয়া। আন্তর্জাতিক খ্যাতিসম্পন্ন ইসলামী পণ্ডিতদের রাষ্ট্রীয় পর্যায়ে সম্পৃক্ত করা...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:36:20+00:00"
+    },
+    {
+      "title": "অনলাইন জুয়ার ওয়েবসাইটের প্রচারণা, চক্রের সক্রিয় সদস্য গ্রেফতার",
+      "link": "https://www.jagonews24.com/national/news/1186968",
+      "summary": "অনলাইন বেটিং ও জুয়ার ওয়েবসাইটের প্রচারণা এবং কমিশনভিত্তিক আর্থিক লেনদেনের সঙ্গে জড়িত থাকার অভিযোগে মো. মারুফ হোসাইন (২৭) নামে একজনকে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:29:49+00:00"
+    },
+    {
+      "title": "হরমুজের কাছে যুক্তরাষ্ট্রের যুদ্ধবিমান বিধ্বস্ত",
+      "link": "https://www.prothomalo.com/world/middle-east/hrmujer-kaache-yuktraassttrer-yuddhbimaan-bidhbst",
+      "summary": "হরমুজের কাছে যুক্তরাষ্ট্রের যুদ্ধবিমান বিধ্বস্ত",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:25:36+00:00"
+    },
+    {
+      "title": "গাইবান্ধায় প্রধানমন্ত্রীর সফর ঘিরে পাঁচ দফা বাস্তবায়নের দাবি",
+      "link": "https://www.jagonews24.com/country/news/1186967",
+      "summary": "উন্নয়ন বঞ্চনা, শিল্পায়নের অভাব আর কর্মসংস্থানের সংকটে দীর্ঘদিন ধরে পিছিয়ে গাইবান্ধা। জেলার মানুষের প্রত্যাশা, দ্বিতীয় যমুনা সেতু, কৃষি বিশ্ববিদ্যালয়...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:23:08+00:00"
+    },
+    {
+      "title": "শ্রীলঙ্কা সিরিজের দলে ফিরলেন বুমরাহ",
+      "link": "https://www.jagonews24.com/sports/cricket/1186966",
+      "summary": "শ্রীলঙ্কার বিপক্ষে ভারতের ওয়ানডে সিরিজের দলে ফিরলেন জসপ্রিত বুমরাহ। দলে ফেরানো হয়েছে রবীন্দ্র জাদেজা ও ওয়াশিংটন সুন্দরকেও...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:22:02+00:00"
+    },
+    {
+      "title": "ডারউইন-জয় থেকে লিটনের বিশ্ব রেকর্ড—২০২৬ সালের বাংলাদেশ টেস্ট দলকে কতটা মনে রেখেছেন",
+      "link": "https://www.prothomalo.com/sports/cricket/gio2dhdj64",
+      "summary": "টেস্ট ক্রিকেটে মিশ্র অনুভূতির এক বছর কাটিয়েছে বাংলাদেশ। ডারউইনে ঐতিহাসিক জয় থেকে সেঞ্চুরিয়নের ব্যর্থতা—২০২৬ সালের সাদা পোশাকের বাংলাদেশ দলকে কতটা মনে রেখেছেন?",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:19:36+00:00"
+    },
+    {
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "summary": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-05T04:16:28+00:00"
+    },
+    {
+      "title": "মালদ্বীপের নারী লিগে সাবিনার গোলে চ্যাম্পিয়ন নিউ রেডিয়্যান্ট",
+      "link": "https://www.jagonews24.com/probash/news/1186964",
+      "summary": "মালদ্বীপের ফুটবলে আবারও নিজের প্রতিভার স্বাক্ষর রাখলেন বাংলাদেশের নারী ফুটবল দলের তারকা সাবিনা খাতুন। তার গোল ও গুরুত্বপূর্ণ অবদানে মালদ্বীপের এফএএম নারী লিগ ২০২৬-এর শিরোপা...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:12:07+00:00"
+    },
+    {
+      "title": "ঢাকাসহ ১০ জেলায় ১৩১ প্লাটুন বিজিবি মোতায়েন",
+      "link": "https://www.prothomalo.com/bangladesh/sucj83nfvg",
+      "summary": "সংবাদ বিজ্ঞপ্তিতে বলা হয়, স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশে মোতায়েন করা বিজিবি সদস্যরা সংশ্লিষ্ট জেলা প্রশাসন ও অন্যান্য আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে সমন্বয় করে দায়িত্ব পালন করছেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:08:17+00:00"
+    },
+    {
+      "title": "জমি জবরদখল হলে প্রথমে যা করবেন, আইনি প্রতিকার পাবেন যেভাবে",
+      "link": "https://www.jagonews24.com/feature/news/1186963",
+      "summary": "জমি জবরদখল হলে কী করবেন, কোথায় অভিযোগ জানাবেন এবং নির্বাহী ম্যাজিস্ট্রেট ও আদালতের মাধ্যমে কীভাবে দখল ফিরে পাবেন, জেনে নিন।",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:05:07+00:00"
+    },
+    {
+      "title": "সঞ্চয়পত্র কেনার আগে যেসব ভুল এড়িয়ে চলবেন",
+      "link": "https://www.jagonews24.com/economy/news/1186962",
+      "summary": "নিরাপদ বিনিয়োগের মাধ্যম হিসেবে দেশের মধ্যবিত্ত ও সীমিত আয়ের মানুষের কাছে সঞ্চয়পত্র বেশ জনপ্রিয়। সংসারের বাড়তি আয়, ভবিষ্যতের সঞ্চয় কিংবা জরুরি...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:04:48+00:00"
+    },
+    {
+      "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
+      "link": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "At least two Australians are among the hostages seized at a Canadian-run mining project in Pakistan, while two other captives appear to be South African.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-05T04:04:00+00:00"
+    },
+    {
+      "title": "ঢাবিতে ভর্তিযুদ্ধ শুরু, ক্যাম্পাসে উপচেপড়া ভিড়",
+      "link": "https://www.jagonews24.com/campus/news/1186961",
+      "summary": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) শ্রেণির ভর্তি পরীক্ষা শুরু হয়েছে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:02:34+00:00"
+    },
+    {
+      "title": "কমিউনিটি ব্যাংকে নিয়োগ, ঢাকায় কাজের সুযোগ",
+      "link": "https://www.jagonews24.com/jago-jobs/news/1186960",
+      "summary": "কমিউনিটি ব্যাংক বাংলাদেশ পিএলসি ‘হেড অব এসএমই অ্যান্ড অ্যাগ্রিকালচার ডিভিশন’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:02:01+00:00"
+    },
+    {
+      "title": "রোহিঙ্গা গণহত্যার ইস্যুতে বিশেষ অধিবেশন ডাকল জাতিসংঘ",
+      "link": "https://www.jagonews24.com/international/news/1186957",
+      "summary": "রোহিঙ্গা গণহত্যার ইস্যুতে বিশেষ অধিবেশন ডাকল জাতিসংঘ",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:00:27+00:00"
+    },
+    {
+      "title": "বন্য প্রাণীদের চলাচলে সবচেয়ে বড় সেতু",
+      "link": "https://www.prothomalo.com/world/qqbx8q1dg8",
+      "summary": "২১০ ফুট লম্বা ও ১৭৪ ফুট চওড়া এই কংক্রিটের সেতুর দুই পাশে ১৩ একর জমির প্রাকৃতিক আবাসস্থল পুনরুদ্ধার করা হয়েছে। স্থানীয় বীজ থেকে জন্মানো ৫ হাজার দেশীয় চারা রোপণ করা হয়েছে এখানে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:00:00+00:00"
+    },
+    {
+      "title": "গুমাই বিলে ধান ঘরে তোলার উৎসব",
+      "link": "https://www.prothomalo.com/photo/bangladesh/suukp3o6xa",
+      "summary": "চট্টগ্রামে রাঙ্গুনিয়ার গুমাই বিলে এখন চলছে আমন ধান কাটার ধুম। মাঠ থেকে ধান কেটে বাড়িতে নেওয়া, শুকানো, মাড়াই ও গোলায় তোলার কাজে ব্যস্ত কৃষকেরা। নানা প্রতিকূলতা পেরিয়ে ফসল ঘরে তুলতে পেরে তাঁদের মুখে স্বস্তি ও আনন্দের হাসি। তবে উৎপাদন খরচের তুলনায় ধানের দাম কম হওয়ায় কিছুটা হতাশাও রয়েছে। গুমাই বিলের মাঠে মাঠে ধান কাটা ও ঘরে তোলার ব্যস্ততা নিয়ে এই ছবির গল্প। ভোরে",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:00:00+00:00"
+    },
+    {
+      "title": "ঢাকার কাক, কুকুর ও কাঠবিড়ালিদের প্রতিদিন খাবার দেন নীলকৃষ্ণ ঘোষ",
+      "link": "https://www.prothomalo.com/video/bangladesh/2ge21e4zvw",
+      "summary": "ভোরের আলো ফুটতেই রাজধানীর রমনা পার্কে চলে আসেন ব্যবসায়ী নীলকৃষ্ণ ঘোষ। এখানে শুধু কাক নয়, খাবারের অপেক্ষায় থাকে নানা প্রজাতির পাখি, কাঠবিড়ালি ও কুকুর। প্রতিদিন এসব প্রাণীকে খাবার খাওয়ান তিনি। মৃত্যুর আগের দিন পর্যন্ত এই কাজ চালিয়ে যেতে চান নীলকৃষ্ণ ঘোষ। বিস্তারিত দেখুন ভিডিওতে...",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:00:00+00:00"
+    },
+    {
+      "title": "ছয় বছরে তিন হাজারের বেশি মানুষ ও স্থানের খোঁজ দিয়েছে আফরিন–সাইফুল দম্পতির ‘বঙ্গ ভিটা’",
+      "link": "https://www.prothomalo.com/lifestyle/qfvlupnqvg",
+      "summary": "কেউ খুঁজছেন শৈশবের হারিয়ে যাওয়া বন্ধু, কেউ বহু বছর আগে ছেড়ে আসা ভিটাবাড়ি। কারও কাছে এটি পুরোনো সম্পর্ক ফিরে পাওয়ার চেষ্টা, কারও কাছে নিজের শিকড়ের সন্ধান। এমন সব মানুষদের হয়েই কাজ করছে ‘বঙ্গ ভিটা’। ফেসবুক পেজটির নেপথ্যে রয়েছেন আফরিন রহমান–সাইফুল ইসলাম দম্পতি। ছয় বছরে তিন হাজারের বেশি মানুষ ও স্থানের খোঁজ দিয়েছে তাঁদের এই উদ্যোগ। আরও গল্প শোনাচ্ছেন সজীব মিয়া ‘",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:00:00+00:00"
+    },
+    {
+      "title": "চাকরি হারিয়ে গ্রামে ফিরে ৩ ভাইয়ের ফলের বাগান, এবার ২২ লাখ টাকা বিক্রির আশা",
+      "link": "https://www.prothomalo.com/bangladesh/district/5i2v6f38gr",
+      "summary": "চার একর জমি ইজারা নিয়ে তিন ভাই শুরু করেন ফলের বাগান। এখন সেই বাগানে দার্জিলিং জাতের কমলা, হলুদ মাল্টা, কুল, আঙুরসহ বিভিন্ন ফল ধরেছে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T04:00:00+00:00"
+    },
+    {
+      "title": "‘এবার কথা বলার সময় এসেছে’, কার ওপর ক্ষুব্ধ পূর্ণিমা?",
+      "link": "https://www.jagonews24.com/entertainment/news/1186956",
+      "summary": "‘এবার কথা বলার সময় এসেছে’, কার ওপর ক্ষুব্ধ পূর্ণিমা?",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:59:59+00:00"
+    },
+    {
+      "title": "কক্সবাজার-সেন্টমার্টিন ভ্রমণের তিক্ত অভিজ্ঞতা",
+      "link": "https://www.jagonews24.com/national/news/1186955",
+      "summary": "কক্সবাজার-সেন্টমার্টিন ভ্রমণের তিক্ত অভিজ্ঞতা",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:59:56+00:00"
+    },
+    {
+      "title": "এক লাফে সোনার দাম বাড়লো ৬৮২৩ টাকা",
+      "link": "https://www.jagonews24.com/economy/news/1186954",
+      "summary": "এক লাফে সোনার দাম বাড়লো ৬৮২৩ টাকা",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:57:14+00:00"
+    },
+    {
+      "title": "বগুড়ায় গেছেন প্রধানমন্ত্রী",
+      "link": "https://www.prothomalo.com/bangladesh/4foeux1157",
+      "summary": "প্রধানমন্ত্রীর অতিরিক্ত প্রেসসচিব জানান, প্রধানমন্ত্রী বগুড়ায় চারটি ও গাইবান্ধার গোবিন্দগঞ্জে তিনটি কর্মসূচিতে অংশ নেবেন। এসব কর্মসূচি শেষ করে তিনি রাতে ঢাকায় ফিরবেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:56:49+00:00"
+    },
+    {
+      "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
+      "link": "https://www.prothomalo.com/bangladesh/75qkvs0mfb",
+      "summary": "চতুর্থ ও ষষ্ঠ শ্রেণিতে যুক্ত হচ্ছে নতুন চারটি পাঠ্যবই। এসব বিষয়ে বার্ষিক পরীক্ষা হবে না; ধারাবাহিক মূল্যায়ন করা হবে। মূল্যায়নে শিক্ষার্থীদের পাস করা বাধ্যতামূলক।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:54:27+00:00"
+    },
+    {
+      "title": "কার্যক্রম নিষিদ্ধ সংগঠনের ৬৪ নেতাকর্মী গ্রেফতার",
+      "link": "https://www.jagonews24.com/national/news/1186953",
+      "summary": "কার্যক্রম নিষিদ্ধ সংগঠনের ৬৪ নেতাকর্মী গ্রেফতার",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:50:08+00:00"
+    },
+    {
+      "title": "পাহাড়ে নিহত তিন বিজিবি সদস্যের জানাজা পিলখানায়",
+      "link": "https://www.jagonews24.com/national/news/1186952",
+      "summary": "পাহাড়ে নিহত তিন বিজিবি সদস্যের জানাজা পিলখানায়",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:49:17+00:00"
+    },
+    {
+      "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+      "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+      "summary": "Transcript shows Jensen Huang said 'I don't recall' and 'I don’t know' at least 200 times during closed-door testimony.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-05T03:48:59+00:00"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-05T03:48:08+00:00"
+    },
+    {
+      "title": "ঢাকায় ২৪ ঘণ্টায় গ্রেফতার ৪৭৪",
+      "link": "https://www.jagonews24.com/national/news/1186951",
+      "summary": "ঢাকায় ২৪ ঘণ্টায় গ্রেফতার ৪৭৪",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:45:02+00:00"
+    },
+    {
+      "title": "ঘরোয়া ফুটবলে পাতানো ম্যাচের জাল, ধরার ব্যবস্থা কোথায়",
+      "link": "https://www.prothomalo.com/sports/football/37u953hogh",
+      "summary": "২০১৭ সাল থেকে ফিফার হয়ে ছয় লাখের বেশি ম্যাচ পর্যবেক্ষণ করেছে স্পোরট্রাডার",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:45:00+00:00"
+    },
+    {
+      "title": "বগুড়া-গাইবান্ধা সফরে রওয়ানা হয়েছেন প্রধানমন্ত্রী তারেক রহমান",
+      "link": "https://www.jagonews24.com/national/news/1186950",
+      "summary": "বগুড়া-গাইবান্ধা সফরে রওয়ানা হয়েছেন প্রধানমন্ত্রী তারেক রহমান",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:43:09+00:00"
+    },
+    {
+      "title": "এক সেকেন্ডের জন্য বেঁচে গেলেন দুই বন্ধু: ভিয়েতনামে ট্রেনে কাটা পড়া থেকে বাঁচানোর পুরো কাহিনি এবং তারপর",
+      "link": "https://www.kishoralo.com/feature/50byhth3tk",
+      "summary": "ঘটনাটি ঘটেছে ভিয়েতনামের দা নাং শহরের তাম আন এলাকায়। রেলক্রসিংয়ের সিসিটিভি ক্যামেরায় ধরা পড়েছে পুরো ঘটনা। ভিডিওটি সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়ার পর প্রশংসায় ভাসছেন ৫৯ বছর বয়সী থান নন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:39:27+00:00"
+    },
+    {
+      "title": "ঢাকাসহ ১০ জেলায় ১৩১ প্লাটুন বিজিবি মোতায়েন, সবচেয়ে বেশি গোপালগঞ্জে",
+      "link": "https://www.jagonews24.com/national/news/1186949",
+      "summary": "ঢাকাসহ ১০ জেলায় ১৩১ প্লাটুন বিজিবি মোতায়েন, সবচেয়ে বেশি গোপালগঞ্জে",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:39:16+00:00"
+    },
+    {
+      "title": "ইউরোপে যাওয়ার পথে নৌকাডুবি, তিউনিসিয়ায় ৪ শিশুসহ নিহত ২৩ জন",
+      "link": "https://www.jagonews24.com/international/news/1186947",
+      "summary": "ইউরোপে যাওয়ার পথে নৌকাডুবি, তিউনিসিয়ায় ৪ শিশুসহ নিহত ২৩ জন",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:32:14+00:00"
+    },
+    {
+      "title": "এই প্রথম নাজমুলের সেঞ্চুরি ‘তেতো’ লাগল বাংলাদেশের",
+      "link": "https://www.prothomalo.com/sports/cricket/t56q9tn763",
+      "summary": "গেবেখায় গতকাল রাতে দক্ষিণ আফ্রিকার বিপক্ষে বাংলাদেশের হারের ম্যাচে সেঞ্চুরি করেন নাজমুল হোসেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:32:10+00:00"
+    },
+    {
+      "title": "মাটির রাসায়নিক ও জৈবিক গুণাগুণ নষ্ট হলে উৎপাদন কমে যায়, করণীয় কী?",
+      "link": "https://www.prothomalo.com/video/bangladesh/3awgmaod93",
+      "summary": "বছরে চার-পাঁচটি ফসল উৎপাদনের ফলে জমিতে বাড়ছে রাসায়নিক সার ও কীটনাশকের ব্যবহার। এতে কমছে মাটির জৈব পদার্থ ও উর্বরতা। মাটির স্বাস্থ্য রক্ষায় কী বলছেন বিশেষজ্ঞরা? দেখুন ভিডিওতে।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:30:00+00:00"
+    },
+    {
+      "title": "শিক্ষক ও শিক্ষা কর্মকর্তার সংকট নিরসন করুন",
+      "link": "https://www.prothomalo.com/opinion/editorial/k0kan11b1s",
+      "summary": "সংকট কেবল বিদ্যালয়ের শ্রেণিকক্ষ বা প্রধান শিক্ষকের চেয়ারে সীমাবদ্ধ নয়; মাধ্যমিক শিক্ষার মান তদারকির দায়িত্বে থাকা প্রশাসনিক পদগুলোতেও বিরাজ করছে ভয়াবহ শূন্যতা।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:26:45+00:00"
+    },
+    {
+      "title": "আইনের শাসন প্রতিষ্ঠায় কঠোর পদক্ষেপ জরুরি",
+      "link": "https://www.prothomalo.com/opinion/editorial/00epohn3z1",
+      "summary": "শুধু রাজনৈতিক অঙ্গনেই নয়, সামাজিক ও প্রাতিষ্ঠানিক পরিসরেও মানবাধিকার পরিস্থিতির অবনতি লক্ষণীয়।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:24:15+00:00"
+    },
     {
       "title": "US immigration agent shoots, critically injures man in Texas",
       "link": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-xml-mrss",
@@ -14,7 +326,7 @@
     {
       "title": "বাঁচানো গেল না টেকনাফের গুলিবিদ্ধ সেই হাতিটিকে",
       "link": "https://www.jagonews24.com/country/news/1186945",
-      "summary": "শরীরে আটটি গুলির চিহ্ন নিয়ে দীর্ঘদিন বেঁচে থাকার লড়াই করা কক্সবাজারের টেকনাফের সেই বন্য হাতিটি মারা গেছে। বন বিভাগের নিবিড় পরিচর্যা, নিয়মিত খাবার সরবরাহ ও বিশেষজ্ঞ চিকিৎসকদের তিন দফা...",
+      "summary": "বাঁচানো গেল না টেকনাফের গুলিবিদ্ধ সেই হাতিটিকে",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T03:20:42+00:00"
@@ -30,7 +342,7 @@
     {
       "title": "হরমুজে মাইনের আঘাতে ৩ ট্যাংকারে আগুন, ফিরে গেল আরও ২টি",
       "link": "https://www.jagonews24.com/international/news/1186944",
-      "summary": "হরমুজ প্রণালিতে নৌমাইনের আঘাতে তিনটি তেলবাহী ট্যাংকারে বিস্ফোরণ ও আগুন লেগেছে। নিরাপত্তার কারণে আরও দুটি ট্যাংকার মাঝপথ থেকে ফিরে গেছে বলে জানিয়েছে আইআরজিসি নৌবাহিনী....",
+      "summary": "হরমুজে মাইনের আঘাতে ৩ ট্যাংকারে আগুন, ফিরে গেল আরও ২টি",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T03:14:42+00:00"
@@ -38,7 +350,7 @@
     {
       "title": "আফ্রিকার বর্ষসেরা পুরস্কার নিয়ে মরক্কোর বিরুদ্ধে সেনেগালের প্রতিবাদ",
       "link": "https://www.jagonews24.com/sports/football/1186943",
-      "summary": "আফ্রিকান ফুটবলের বার্ষিক পুরস্কার অনুষ্ঠানে মরক্কোর একাধিক পুরস্কার জেতা নিয়ে আনুষ্ঠানিক প্রতিবাদ জানিয়েছে আফ্রিকা কাপ অব নেশন্সের (আফকন) চ্যাম্পিয়ন সেনেগাল...",
+      "summary": "আফ্রিকার বর্ষসেরা পুরস্কার নিয়ে মরক্কোর বিরুদ্ধে সেনেগালের প্রতিবাদ",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T03:13:13+00:00"
@@ -46,7 +358,7 @@
     {
       "title": "ফ্লপ ইমরান হাশমির সিনেমা, ৭ দিনে কত হলো আয়?",
       "link": "https://www.jagonews24.com/entertainment/news/1186942",
-      "summary": "বক্স অফিসে মুখ থুবড়ে পড়েছে বলিউড অভিনেতা ইমরান হাশমি ও জেনেলিয়া ডি’সুজা অভিনীত সিনেমা ‘গানমাস্টার জি৯’। মুক্তির প্রথম ছয় দিনেই ছবিটির....",
+      "summary": "ফ্লপ ইমরান হাশমির সিনেমা, ৭ দিনে কত হলো আয়?",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T03:11:12+00:00"
@@ -86,18 +398,10 @@
     {
       "title": "‘দেখতে দেওয়া হয়নি নবজাতককে, রাতে জানানো হয় মারা গেছে’",
       "link": "https://www.jagonews24.com/country/news/1186941",
-      "summary": "কিশোরগঞ্জের ভৈরবে ডা. ইসরাত জাহান স্পেশালাইজড হাসপাতালের সিজারিয়ান অস্ত্রোপচারের কয়েক ঘণ্টা পর ভুল চিকিৎসায় নবজাতকের মৃত্যুর অভিযোগ উঠেছে। স্বজনদের দাবি...",
+      "summary": "‘দেখতে দেওয়া হয়নি নবজাতককে, রাতে জানানো হয় মারা গেছে’",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T03:00:53+00:00"
-    },
-    {
-      "title": "কিশোর গ্যাং নেতার ‘টর্চার সেল’, রেহাই পাননি শিক্ষক, দোকানি, দলীয় কর্মীও",
-      "link": "https://www.prothomalo.com/bangladesh/district/1xa37mvd7g",
-      "summary": "হাত-পা বেঁধে মারধর করা হয়েছে। ভয়ে তিনি মামলা করারও সাহস পাননি। গিয়াস উদ্দিন প্রথম আলোকে বলেন, ‘প্রাণ নিয়ে ফিরে আসব, ভাবিনি। কলেমা পড়ে ফেলেছিলাম।’",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T03:00:00+00:00"
     },
     {
       "title": "বইমেলায় আসছে বন্ধু জাসেদুল ইসলামের গল্পগ্রন্থ ‘স্বপ্নচারিণী’",
@@ -124,9 +428,17 @@
       "published": "2026-12-05T03:00:00+00:00"
     },
     {
+      "title": "কিশোর গ্যাং নেতার ‘টর্চার সেল’, রেহাই পাননি শিক্ষক, দোকানি, দলীয় কর্মীও",
+      "link": "https://www.prothomalo.com/bangladesh/district/1xa37mvd7g",
+      "summary": "হাত-পা বেঁধে মারধর করা হয়েছে। ভয়ে তিনি মামলা করারও সাহস পাননি। গিয়াস উদ্দিন প্রথম আলোকে বলেন, ‘প্রাণ নিয়ে ফিরে আসব, ভাবিনি। কলেমা পড়ে ফেলেছিলাম।’",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T03:00:00+00:00"
+    },
+    {
       "title": "সোয়া কোটি টাকার সড়কে নিম্নমানের খোয়া, অপসারণের নির্দেশ",
       "link": "https://www.jagonews24.com/country/news/1186940",
-      "summary": "কুমিল্লায় এলজিইডির এক কোটি ৩৩ লাখ টাকা সড়ক নির্মাণকাজে নিম্নমানের খোয়া শনাক্ত হওয়ায় ঠিকাদার শাহজালালের বিরুদ্ধে অভিযোগ পাওয়া গেছে। গুণগত...",
+      "summary": "সোয়া কোটি টাকার সড়কে নিম্নমানের খোয়া, অপসারণের নির্দেশ",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T02:59:36+00:00"
@@ -150,7 +462,7 @@
     {
       "title": "সিরিজ হেরে যা বললেন লিটন",
       "link": "https://www.jagonews24.com/sports/cricket/1186939",
-      "summary": "টানা দুই ম্যাচ হেরে ওয়ানডে সিরিজ খুইয়েছে বাংলাদেশ দল। প্রথম ওয়ানডেতে ৬ উইকেটে হারার পর দ্বিতীয় ওয়ানডেতে হার ১২৩ রানে। বল হাতে মোস্তাফিজুর রহমান ভালো শুরু এনে দিলেও একের...",
+      "summary": "সিরিজ হেরে যা বললেন লিটন",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T02:55:03+00:00"
@@ -158,7 +470,7 @@
     {
       "title": "ট্রাম্পের সাবেক উপদেষ্টা জন বোল্টনের ৬ মাসের কারাদণ্ড",
       "link": "https://www.jagonews24.com/international/news/1186938",
-      "summary": "গোপন সরকারি তথ্য অসতর্কভাবে সংরক্ষণ ও ব্যবহারের দায়ে ট্রাম্পের সাবেক জাতীয় নিরাপত্তা উপদেষ্টা জন বোল্টনকে ছয় মাসের কারাদণ্ড দিয়েছেন যুক্তরাষ্ট্রের আদালত....",
+      "summary": "ট্রাম্পের সাবেক উপদেষ্টা জন বোল্টনের ৬ মাসের কারাদণ্ড",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T02:50:07+00:00"
@@ -166,7 +478,7 @@
     {
       "title": "শাহজালাল বিমানবন্দরের হটলাইন ১৩৬০০, যেসব সেবা পাবেন",
       "link": "https://www.jagonews24.com/feature/news/1186937",
-      "summary": "শাহজালাল বিমানবন্দরের হটলাইন ১৩৬০০ নম্বরে ফ্লাইটের তথ্য, লাগেজ হারানো, অভিযোগ ও বিভিন্ন যাত্রীসেবা সম্পর্কে সহায়তা পাবেন।",
+      "summary": "শাহজালাল বিমানবন্দরের হটলাইন ১৩৬০০, যেসব সেবা পাবেন",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T02:49:51+00:00"
@@ -190,7 +502,7 @@
     {
       "title": "লক্ষ্যমাত্রা ছাড়িয়ে মোংলা বন্দরের আয় ৫৯ কোটি টাকা বেশি",
       "link": "https://www.jagonews24.com/country/news/1186936",
-      "summary": "লক্ষ্যমাত্রার চেয়ে ৫৯ কোটি টাকা বেশি আয় করেছে মোংলা বন্দর। একই সঙ্গে বেড়েছে বন্দরের কার্গো ও কন্টেইনার হ্যান্ডেলিং এবং গাড়ি আমদানি। জাহাজের আগমন বাড়ায় আয়ও বেড়েছে বন্দরের। অন্যদিকে...",
+      "summary": "লক্ষ্যমাত্রা ছাড়িয়ে মোংলা বন্দরের আয় ৫৯ কোটি টাকা বেশি",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T02:41:45+00:00"
@@ -198,7 +510,7 @@
     {
       "title": "প্রধানমন্ত্রী তারেক রহমানের অপেক্ষায় বগুড়াবাসী",
       "link": "https://www.jagonews24.com/country/news/1186935",
-      "summary": "একই পরিবারের তিনজন সরকারপ্রধানের বক্তব্যের ঐতিহাসিক মুহূর্তের অপেক্ষায় বগুড়া। শনিবার (৫ ডিসেম্বর) পিতৃভূমিতে যাচ্ছেন প্রধানমন্ত্রী ও বিএনপি চেয়ারম্যান তারেক রহমান...",
+      "summary": "প্রধানমন্ত্রী তারেক রহমানের অপেক্ষায় বগুড়াবাসী",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-05T02:35:26+00:00"
@@ -212,92 +524,12 @@
       "published": "2026-12-05T02:34:15+00:00"
     },
     {
-      "title": "প্রেমিকের কথা ভেবে চুম্বন করেননি লিওনা",
-      "link": "https://www.prothomalo.com/entertainment/hollywood/8vrrgptfm5",
-      "summary": "পর্দায় অন্য কারও সঙ্গে প্রেমে জড়াতে হয়, কখনো চুম্বন কিংবা যৌন দৃশ্যেও অভিনয় করতে হয়। কিন্তু সব অভিনেতা বিষয়টিকে কেবল পেশাগত দায়িত্ব হিসেবে দেখতে চান না।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:30:00+00:00"
-    },
-    {
-      "title": "শ্রমিকের মজুরি বাড়লেও কমেছে মূল বেতনের হার",
-      "link": "https://www.prothomalo.com/business/industry/vra9w6zvp6",
-      "summary": "মজুরি বোর্ডের গত সভায় মালিকপক্ষ ৫৩ শতাংশ মূল বেতন দেওয়ার প্রস্তাব করেছে। অন্যদিকে শ্রমিকপক্ষের দাবি ছিল ৫৫ শতাংশ।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:30:00+00:00"
-    },
-    {
-      "title": "চুক্তি",
-      "link": "https://www.prothomalo.com/fun/stlogb2ijj",
-      "summary": "গ্রামের মধ্যে সবচাইতে বড়লোক আমাদের খাঁ সাহেব; কিন্তু বড়ই কৃপণ। একটি পয়সাও তার হাতের কানি আঙ্গুল গড়াইয়া পড়ে না। তার বাড়িতে কেহ কোনদিন দাওয়াত খাইতে পায় না। সেবার তাহার ছেলের বিবাহ। সমস্ত গ্রামের লোক আসিয়া ধরিল, ‘খাঁ সাহেব! এবার আর আপনাকে ছাড়িব না; আপনার ছেলের বিবাহ। আমাদিগকে দই–চিনি খাওয়াইতে হইবে।’ খাঁ সাহেব অনেক ওজর আপত্তি করিল, ‘এ বছর ক্ষেতের ধান তেমন হয় নাই",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:30:00+00:00"
-    },
-    {
-      "title": "তিন দশকের বাজার, এক বেলাতেই ২৫ লাখ টাকার সবজি বিক্রি",
-      "link": "https://www.prothomalo.com/bangladesh/district/oh1vk7jdu0",
-      "summary": "এই বাজারে আড়ত আছে ২০টি। প্রায় ৩০ বছর ধরে চলছে এই বাজার। কেনাবেচা শুরু হয় সকাল ছয়টায়, চলে বেলা ১০-১১টা পর্যন্ত।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:30:00+00:00"
-    },
-    {
-      "title": "সৌদিতে প্রধানমন্ত্রী তারেক রহমানের সম্ভাব্য সফর নিয়ে আলোচনা",
-      "link": "https://www.jagonews24.com/national/news/1186934",
-      "summary": "সৌদি আরবে প্রধানমন্ত্রী তারেক রহমানের আসন্ন সরকারি সফর নিয়ে আলোচনা করেছেন বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির ও সৌদি আরবের পররাষ্ট্র উপমন্ত্রী ওয়ালিদ বিন আবদুল করিম...",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:28:27+00:00"
-    },
-    {
-      "title": "টিভিতে আজকের খেলা, ৫ ডিসেম্বর ২০২৬",
-      "link": "https://www.jagonews24.com/sports/news/1186933",
-      "summary": "ফুটবল বাংলাদেশ ফুটবল লিগ আবাহনী-বসুন্ধরা বেলা ২টা ৩০ মিনিট ইউটিউব/বিএফএফ টিভি",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:28:17+00:00"
-    },
-    {
-      "title": "হরমুজ প্রণালির কাছে বিধ্বস্ত যুক্তরাষ্ট্রের এফ-১৬ যুদ্ধবিমান",
-      "link": "https://www.jagonews24.com/international/news/1186932",
-      "summary": "হরমুজ প্রণালির কাছে যুক্তরাষ্ট্রের একটি এফ-১৬ যুদ্ধবিমান বিধ্বস্ত হয়েছে। চালকবিহীন মার্কিন নৌযানের সহায়তায় পাইলটকে উদ্ধার করা হয়েছে। দুর্ঘটনার কারণ এখনো জানা যায়নি....",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:27:57+00:00"
-    },
-    {
       "title": "ICC hears testimony linking ex-Philippines president to death squads",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
       "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-05T02:27:54+00:00"
-    },
-    {
-      "title": "আজ ঢাকার আবহাওয়া শুষ্ক থাকতে পারে",
-      "link": "https://www.jagonews24.com/national/news/1186931",
-      "summary": "আজ ঢাকার আবহাওয়া শুষ্ক থাকতে পারে",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:26:49+00:00"
-    },
-    {
-      "title": "আইবিএ দিয়ে ঢাবি ভর্তি পরীক্ষা শুরু আজ",
-      "link": "https://www.prothomalo.com/education/examination/2srvhnwaw1",
-      "summary": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) ২০২৬-২৭ শিক্ষাবর্ষের আন্ডারগ্র্যাজুয়েট ভর্তি পরীক্ষা শুরু হচ্ছে আজ শনিবার (৫ ডিসেম্বর) থেকে। ব্যবসায় প্রশাসন ইনস্টিটিউটের (আইবিএ) বিবিএ প্রোগ্রামের ভর্তি পরীক্ষা দিয়ে শুরু হচ্ছে এবারের ঢাকা বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা। এ ইউনিটে ১২০ আসনের বিপরীতে আবেদন করেছেন ১০ হাজারের বেশি পরীক্ষার্থী। আইবিএর বিবিএ প্রোগ্রামের ভর্তি পরীক্ষা আজ ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:23:49+00:00"
-    },
-    {
-      "title": "শুভ জন্মদিন",
-      "link": "https://www.prothomalo.com/onnoalo/stories/bcaslnvylf",
-      "summary": "আজ তার জন্মদিন। এই দিনে তার মৃত্যুর কথাই বেশি মনে পড়ছে। সে ব্যালকনি থেকে সরে এল। সুনিধি, তার একমাত্র ছেলের বউ, এরই মধ্যে একটা বড় কেক নিয়ে ফিরেছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:15:00+00:00"
     },
     {
       "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
@@ -308,116 +540,12 @@
       "published": "2026-12-05T02:14:48+00:00"
     },
     {
-      "title": "শেষ বিদায়ে পাশে থাকেন, সম্মাননা পেলেন ৩৫০ জন",
-      "link": "https://www.jagonews24.com/country/news/1186930",
-      "summary": "শেষ বিদায়ে পাশে থাকেন, সম্মাননা পেলেন ৩৫০ জন",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:08:48+00:00"
-    },
-    {
-      "title": "উপহারের দুই জোড়া মুরগিতে জাহাঙ্গীরের ভাগ্যবদল",
-      "link": "https://www.prothomalo.com/bangladesh/district/0lhona47nn",
-      "summary": "জাহাঙ্গীরের খামারে থাকা ভিয়েতনামের দংতাও জাতের এক জোড়া মুরগির দাম প্রায় দেড় লাখ টাকা। আছে পৃথিবীর সবচেয়ে ছোট জাতের মুরগি মালয়েশিয়ার সেরামা।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:01:00+00:00"
-    },
-    {
       "title": "US Supreme Court will not stop Fort Hood attacker's execution",
       "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-05T02:00:24+00:00"
-    },
-    {
-      "title": "শিশুর নিরাপদ শৈশব: ইসলামের যে ৬টি নির্দেশনা প্রতিটি মা-বাবার জানা জরুরি",
-      "link": "https://www.prothomalo.com/religion/islam/xc6ct40fnx",
-      "summary": "কেউ অস্বস্তিকর স্পর্শ বা আচরণ করলে কিংবা কোনো কিছু গোপন রাখতে চাপ দিলে সে যেন নির্ভয়ে মা-বাবাকে জানাতে পারে, ঘরে সেই আস্থার পরিবেশ তৈরি করতে হবে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "বাংলাদেশে অপরিণত নবজাতকের যত্ন ও ফলোআপ সেবা জোরদারকরণ",
-      "link": "https://www.prothomalo.com/roundtable/zcy7ddv3yj",
-      "summary": "‘বাংলাদেশে অপরিণত নবজাতকের যত্ন ও ফলোআপ সেবা জোরদারকরণ’ শীর্ষক ইউনিসেফ সংলাপ অনুষ্ঠিত হয় গত ১৫ নভেম্বর ২০২৬ ঢাকার কেআইবি মিলনায়তনে। এ আয়োজনে প্রচার সহযোগী ছিল প্রথম আলো। অধ্যাপক ডা. মোহাম্মদ সহিদুল্লা প্রতিষ্ঠাতা চেয়ারম্যান, নিওনেটোলজি বিভাগ, বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় অপরিণত নবজাতকের যত্নে কোথায় কার্যকর পদক্ষেপ প্রয়োজন, তা আগে চিহ্নিত করতে হবে। দেশের বা",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "ব্যক্তিগত সম্পর্কে বিশ্বাস ও স্বচ্ছতার প্রয়োজন বাড়বে কোন রাশির জাতকের",
-      "link": "https://www.prothomalo.com/lifestyle/horoscope/imy1hmc4um",
-      "summary": "অধিকাংশ ক্ষেত্রে আপনিই আপনার ভাগ্যনিয়ন্ত্রক। গ্রহ-নক্ষত্রের প্রভাব জীবনে ভূমিকা রাখলেও আপনার সিদ্ধান্ত ও কর্মই চূড়ান্ত পরিণতি নির্ধারণ করে। সাহস, ধৈর্য ও সঠিক মানসিকতা আপনাকে যেকোনো পরিস্থিতিতে এগিয়ে নিয়ে যেতে পারে। প্রতি শনিবার ‘এ সপ্তাহের রাশিফল’ লিখছেন জ্যোতিষী চিন্ময় বড়ুয়া এ সপ্তাহের রাশিফল (৫ ডিসেম্বর–১১ ডিসেম্বর ২০২৬) মেষ রাশি মেষ রাশি সম্পর্কের ক্ষেত্",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "প্রকল্প পরিচালক নিজেই এক দিনে ১৮ প্রশিক্ষণের সমন্বয়ক",
-      "link": "https://www.prothomalo.com/bangladesh/gnngge2hcg",
-      "summary": "১২ হাজার প্রশিক্ষণের সমন্বয়ক হয়ে ৩ কোটি ১৪ লাখ টাকা সম্মানী নিয়েছেন তিনি। ব্যবহার করেন প্রকল্পের ৩ গাড়ি।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "ফিলিস্তিনিদের ওপর অবৈধ বসতি স্থাপনকারীদের হামলা ঠেকাতে সেই ‘আগ্রাসী’ ইসরায়েলি সেনারা অবসরে গিয়ে মাঠে নেমেছেন",
-      "link": "https://www.prothomalo.com/world/middle-east/1mydw1zc2x",
-      "summary": "জাতিসংঘের তথ্য বলছে, এ বছর ফিলিস্তিনিদের ওপর ইসরায়েলি বসতি স্থাপনকারীদের হামলা রেকর্ড সর্বোচ্চে পৌঁছেছে। ওসিএইচএ জানিয়েছে, শুধু অক্টোবরেই বসতি স্থাপনকারীদের ৪৬৬টি হামলার ঘটনা নথিভুক্ত হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "ঘোড়দৌড় ঘিরে গ্রামজুড়ে উৎসব",
-      "link": "https://www.prothomalo.com/photo/bangladesh/juo8fudbts",
-      "summary": "হেমন্তে আমন ধান কাটার পর ফাঁকা ফসলি মাঠে আয়োজন করা হয়েছিল ঘোড়দৌড়ের আসর। স্থানীয় তরুণদের উদ্যোগে আয়োজিত এই উৎসবে বিভিন্ন জেলা ও উপজেলা থেকে নিজেদের প্রিয় ঘোড়া নিয়ে অংশ নেন প্রতিযোগীরা। গ্রামীণ ঐতিহ্যের এই রোমাঞ্চকর প্রতিযোগিতা দেখতে দূরদূরান্তের গ্রামগুলো থেকে ছুটে আসেন নানা বয়সী মানুষ। বিজয়ীদের জন্য ছিল আকর্ষণীয় পুরস্কারও। গতকাল শুক্রবার বিকেলে রংপুর শহরতলির",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "জেব্রা ক্রসিংয়ের দাগের পেছনে আছে যে ইতিহাস",
-      "link": "https://www.prothomalo.com/video/international/ingieqflg6",
-      "summary": "রাস্তার ওপর সাদা-কালো দাগ। পথচারীদের কাছে এটি ‘জেব্রা ক্রসিং’ নামেই পরিচিত। কিন্তু কোথায় এবং কবে প্রথম চালু হয়েছিল জেব্রা ক্রসিং? বিস্তারিত ভিডিওতে…",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "রাশিয়ার হাইব্রিড যুদ্ধ, এবার কি পাল্টা আঘাত হানবে ইউরোপ",
-      "link": "https://www.prothomalo.com/opinion/column/e6txt6f3b2",
-      "summary": "কেউ বলতে পারবেন না যে তাঁদের আগে থেকে সতর্ক করা হয়নি। গত এক বছরে ব্রিটেনের গোয়েন্দাপ্রধান, নিরাপত্তা সংস্থা ও সামরিক নেতারা রাশিয়ার ক্রমবর্ধমান হাইব্রিড যুদ্ধের হুমকি নিয়ে অত্যন্ত সোচ্চার হয়েছেন। বিষয়টি নাশকতা বা অগ্নিসংযোগ হোক, সুপারমার্কেটের ফ্রিজারের তাপমাত্রা বাড়িয়ে খাবার নষ্ট করা হোক, বিমানবন্দরে ড্রোন হামলা, ভাড়াটে ঘাতক দল, গোয়েন্দা জাহাজ, সমুদ্রের তলদ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "title": "যুক্তরাষ্ট্রের প্রস্তাবে আবার ভেটো",
-      "link": "https://www.prothomalo.com/bangladesh/7i71arlnb2",
-      "summary": "একাত্তরের ৫ ডিসেম্বর, সর্বাত্মক যুদ্ধ শুরুর দুই দিনের মাথায়, পাকিস্তানের নিজের হিসাবেই যুদ্ধের পরিণতি স্পষ্ট হয়ে যায়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T01:54:32+00:00"
-    },
-    {
-      "title": "টুঙ্গিপাড়া থানা পরিদর্শনে অতিরিক্ত ডিআইজি, দ্রুত কার্যক্রম শুরুর আশা",
-      "link": "https://www.jagonews24.com/country/news/1186929",
-      "summary": "টুঙ্গিপাড়া থানা পরিদর্শনে অতিরিক্ত ডিআইজি, দ্রুত কার্যক্রম শুরুর আশা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T01:53:31+00:00"
-    },
-    {
-      "title": "আইপিএল নিলামে ২৮২ জনের তালিকায় কেন একজন বাংলাদেশিও নেই",
-      "link": "https://www.prothomalo.com/sports/cricket/4eflpxxrxk",
-      "summary": "আইপিএল নিলামের জন্য শুরুতে নিবন্ধন করেছিলেন ১ হাজার ২২০ জন খেলোয়াড়। এর মধ্যে ১২ জন ছিলেন বাংলাদেশের।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-05T01:45:00+00:00"
     },
     {
       "title": "Second US judge blocks Trump's plan to build giant arch",
@@ -436,28 +564,20 @@
       "published": "2026-12-05T01:21:19+00:00"
     },
     {
+      "title": "কবে বিয়ে করছেন পায়েল",
+      "link": "https://www.prothomalo.com/entertainment/tollywood/qaziaq88j8",
+      "summary": "প্রায় দুই দশকের অভিনয়জীবন। টেলিভিশন, সিনেমা, মঞ্চ থেকে ওয়েব সিরিজ—বিভিন্ন মাধ্যমে কাজ করেছেন কলকাতার অভিনেত্রী পায়েল সরকার।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-05T00:58:34+00:00"
+    },
+    {
       "title": "US F-16 fighter jet goes down near Strait of Hormuz",
       "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
       "source": "DW",
       "category": "World",
       "published": "2026-12-05T00:33:00+00:00"
-    },
-    {
-      "title": "আজ বগুড়া ও গাইবান্ধা সফর করবেন প্রধানমন্ত্রী",
-      "link": "https://www.jagonews24.com/national/news/1186928",
-      "summary": "আজ বগুড়া ও গাইবান্ধা সফর করবেন প্রধানমন্ত্রী",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T00:16:12+00:00"
-    },
-    {
-      "title": "‘সম্পর্ক করে এখন কেন বিয়ে করবা না’ বলতেই ভয়ে টাওয়ারে উঠে পড়েন প্রেমিক",
-      "link": "https://www.jagonews24.com/country/news/1186927",
-      "summary": "‘সম্পর্ক করে এখন কেন বিয়ে করবা না’ বলতেই ভয়ে টাওয়ারে উঠে পড়েন প্রেমিক",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-05T00:05:16+00:00"
     },
     {
       "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
@@ -492,14 +612,6 @@
       "published": "2026-12-04T23:45:38+00:00"
     },
     {
-      "title": "প্রধান আসামিকে চেনেনই না বাদী, থানায় হয়ে গেল মামলা রেকর্ড!",
-      "link": "https://www.jagonews24.com/country/news/1186926",
-      "summary": "প্রধান আসামিকে চেনেনই না বাদী, থানায় হয়ে গেল মামলা রেকর্ড!",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T23:42:43+00:00"
-    },
-    {
       "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
       "link": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Sextortion networks based in Nigeria and Ivory Coast targeted thousands of victims, including teenagers, across the US, Canada and countries in Europe.",
@@ -532,36 +644,12 @@
       "published": "2026-12-04T22:36:44+00:00"
     },
     {
-      "title": "৩১ ডিসেম্বর পর্যন্ত সব সীমান্তে পাহারার দেওয়াল গড়ে তোলা হবে",
-      "link": "https://www.jagonews24.com/country/news/1186925",
-      "summary": "৩১ ডিসেম্বর পর্যন্ত সব সীমান্তে পাহারার দেওয়াল গড়ে তোলা হবে",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T22:29:50+00:00"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T22:26:29+00:00"
-    },
-    {
       "title": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
       "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
       "summary": "First, Ethiopian lawmakers change the country's 1995 constitution - moving from a parliamentary system to presidential one - permitting PM Abiy Ahmed to remain in power as the country's first president. Then, Ugandan human rights activist Praise Aloikin Opoloje remains missing. 10 days since she was reportedly detained at Entebbe airport. Her lawyers are tak",
       "source": "France 24",
       "category": "World",
       "published": "2026-12-04T22:03:42+00:00"
-    },
-    {
-      "title": "‘পাহাড় থেকে সন্ত্রাস হটাও’ লিখে জাবিতে বিক্ষোভ মিছিল শিক্ষার্থীদের",
-      "link": "https://www.jagonews24.com/education/news/1186924",
-      "summary": "‘পাহাড় থেকে সন্ত্রাস হটাও’ লিখে জাবিতে বিক্ষোভ মিছিল শিক্ষার্থীদের",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T22:02:33+00:00"
     },
     {
       "title": "Trump posthumously pardons jazz legend Billie Holiday",
@@ -700,14 +788,6 @@
       "published": "2026-12-04T20:54:46+00:00"
     },
     {
-      "title": "নির্বাচন ও কার্যক্রমে অনিয়মে সুপ্ত হতে পারে বাণিজ্য সংগঠন",
-      "link": "https://www.jagonews24.com/economy/news/1186923",
-      "summary": "নির্বাচন ও কার্যক্রমে অনিয়মে সুপ্ত হতে পারে বাণিজ্য সংগঠন",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T20:44:38+00:00"
-    },
-    {
       "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
       "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
       "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
@@ -722,86 +802,6 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-04T20:29:29+00:00"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
-      "link": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
-      "summary": "John Bolton, Donald Trump's former national security adviser turned vocal critic, was sentenced on Friday to six months in federal prison for illegally keeping classified diary entries he used to write his memoir, with the judge saying he \"should have known better\".",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-04T20:27:04+00:00"
-    },
-    {
-      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
-      "summary": "Intense negotiations to form a coalition government continue.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-04T20:21:51+00:00"
-    },
-    {
-      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-      "link": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
-      "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-04T20:19:52+00:00"
-    },
-    {
-      "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
-      "link": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-04T20:03:00+00:00"
-    },
-    {
-      "title": "বিফলে শান্তর সেঞ্চুরি, বড় হারে সিরিজ খোয়ালো বাংলাদেশ",
-      "link": "https://www.jagonews24.com/sports/cricket/1186922",
-      "summary": "বিফলে শান্তর সেঞ্চুরি, বড় হারে সিরিজ খোয়ালো বাংলাদেশ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T19:54:04+00:00"
-    },
-    {
-      "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-      "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "A federal appeals court overturned a ruling pausing the execution of the ex-Army major convicted of killing 13 people at Fort Hood in 2009. Hasan appealed to the US Supreme Court for a temporary stay but did not succeed.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-04T19:54:00+00:00"
-    },
-    {
-      "title": "ময়মনসিংহে ৩ পাইপগানসহ যুবক আটক",
-      "link": "https://www.jagonews24.com/country/news/1186921",
-      "summary": "ময়মনসিংহে ৩ পাইপগানসহ যুবক আটক",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T19:49:27+00:00"
-    },
-    {
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T19:02:19+00:00"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
-      "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "John Bolton, one of President Donald Trump's national security advisers during his first term, has been sentenced to six months in prison.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-04T18:42:00+00:00"
-    },
-    {
-      "title": "বাংলাদেশ ও ভারতের মধ্যে আলোচনার টেবিলে ১৩ বিষয়",
-      "link": "https://www.jagonews24.com/national/news/1186920",
-      "summary": "বাংলাদেশ ও ভারতের মধ্যে আলোচনার টেবিলে ১৩ বিষয়",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-04T18:39:20+00:00"
     }
   ],
   "sourceErrors": [
