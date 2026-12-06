@@ -1,8 +1,80 @@
 {
-  "updatedAt": "2026-12-06T20:37:28.390898+00:00",
+  "updatedAt": "2026-12-06T21:36:24.042876+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "আটক ছাত্রলীগ নেতাকে ছাড়িয়ে নিতে পুলিশের ওপর হামলা বিএনপি নেতাকর্মীদের",
+      "link": "https://www.jagonews24.com/country/news/1187609",
+      "summary": "বাগেরহাটের ফকিরহাটে জেলা গোয়েন্দা পুলিশের সদস্যদের ওপর হামলা করে আটক ছাত্রলীগ নেতা আহাদ শেখকে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-06T21:28:02+00:00"
+    },
+    {
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-06T21:27:27+00:00"
+    },
+    {
+      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+      "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+      "summary": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-06T21:19:03+00:00"
+    },
+    {
+      "title": "Five children killed as landslide buries family home in Ecuador",
+      "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+      "summary": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-06T21:17:08+00:00"
+    },
+    {
+      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+      "summary": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-06T21:14:16+00:00"
+    },
+    {
+      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+      "summary": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-06T21:07:38+00:00"
+    },
+    {
+      "title": "Eisenkot announces new government in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+      "summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-06T21:05:56+00:00"
+    },
+    {
+      "title": "ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকোটের, সরছেন নেতানিয়াহু",
+      "link": "https://www.jagonews24.com/international/news/1187608",
+      "summary": "ইসরায়েলে নতুন সরকার গঠনের ঘোষণা দিয়েছেন দেশটির সাবেক সেনাপ্রধান গাদি আইজেনকোট। এরমাধ্যমে ক্ষমতা হারাতে যাচ্ছেন বর্তমান প্রধানমন্ত্রী বেঞ্জামিন নেতানিয়াহু...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-06T20:58:15+00:00"
+    },
+    {
+      "title": "হরমুজে ট্যাংকারে হামলা বাড়ছে, পাঁচটিতে আগুন",
+      "link": "https://www.prothomalo.com/world/middle-east/k8uv7zc1hi",
+      "summary": "প্রায় প্রতি দুই দিনে একটি হামলা। সংযুক্ত আরব আমিরাত ও ওমান উপকূলে বেশি হামলা।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-06T20:46:25+00:00"
+    },
     {
       "title": "Thousands take to Mexico's streets to protest electoral rules",
       "link": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
@@ -20,12 +92,28 @@
       "published": "2026-12-06T20:35:04+00:00"
     },
     {
+      "title": "How Myanmar was finally held accountable for genocide",
+      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+      "summary": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-06T20:25:29+00:00"
+    },
+    {
       "title": "নেতানিয়াহু বাদ, সরকার গঠনের ঘোষণা গাদি আইজেনকটের",
       "link": "https://www.prothomalo.com/world/middle-east/r9oayizb21",
       "summary": "গতকাল রোববার ইসরায়েলের পার্লামেন্ট নেসেটে সরকার গঠনের নির্ধারিত সময়সীমা শেষ হওয়ার প্রায় তিন ঘণ্টা আগে এ ঘোষণা দেন আইজেনকট।",
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-12-06T20:25:12+00:00"
+    },
+    {
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+      "summary": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-06T20:24:16+00:00"
     },
     {
       "title": "ফিক্সিং সন্দেহে ৬ ক্রিকেটারের এনওসি বাতিল",
@@ -150,7 +238,7 @@
     {
       "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
       "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-      "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after election in October.",
+      "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-06T19:28:45+00:00"
@@ -444,14 +532,6 @@
       "published": "2026-12-06T17:23:12+00:00"
     },
     {
-      "title": "জিয়াউলের শাস্তি হোক দৃষ্টান্তমূলক, যাতে আর কেউ তাঁর মতো হয়ে উঠতে না পারেন: চিফ প্রসিকিউটর",
-      "link": "https://www.prothomalo.com/bangladesh/mei6271z5x",
-      "summary": "সাবেক সেনা কর্মকর্তা জিয়াউল আহসানের দৃষ্টান্তমূলক শাস্তি চেয়েছেন আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের চিফ প্রসিকিউটর মো. আমিনুল ইসলাম। তিনি বলেছেন, এ রকম মানুষ যেন আর কখনো কোনো বাহিনীতে তৈরি না হয়, সে জন্য জিয়াউল আহসানের দৃষ্টান্তমূলক শাস্তি হওয়া উচিত। এই বিচারের মধ্য দিয়ে রাষ্ট্রকেও একটি বার্তা দেওয়া প্রয়োজন যে রাষ্ট্রের পৃষ্ঠপোষকতায় আর যেন কোনো বাহিনী এ রকম বে",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-06T17:22:57+00:00"
-    },
-    {
       "title": "পাবনা মানসিক হাসপাতালে দুই রোগীর মারামারিতে এক রোগীর মৃত্যু",
       "link": "https://www.jagonews24.com/country/news/1187599",
       "summary": "পাবনা মানসিক হাসপাতালে দুই মানসিক রোগীর মারামারিতে রাজু মিয়া (৩৭) নামের এক রোগী নিহত হয়েছেন...",
@@ -590,7 +670,7 @@
     {
       "title": "সৌদিতে ওমরাহ শেষে ফেরার পথে প্রাণ গেল একই পরিবারের ৪ জনের",
       "link": "https://www.jagonews24.com/international/news/1187594",
-      "summary": "ওমরাহ পালন শেষে ফেরার পথে সৌদি আরবে সড়ক দুর্ঘটনায় একই পরিবারের তিন শিশুসহ চারজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও আটজন...",
+      "summary": "সৌদিতে ওমরাহ শেষে ফেরার পথে প্রাণ গেল একই পরিবারের ৪ জনের",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-06T16:16:44+00:00"
@@ -598,7 +678,7 @@
     {
       "title": "স্কুলে ভর্তি পরীক্ষার তারিখ নিয়ে মাউশির নতুন সিদ্ধান্ত",
       "link": "https://www.jagonews24.com/education/news/1187593",
-      "summary": "আসন্ন ২০২৭ শিক্ষাবর্ষে সরকারি মাধ্যমিক বিদ্যালয়ে ভর্তির লিখিত পরীক্ষার তারিখ নির্ধারণ নিয়ে নতুন সিদ্ধান্ত জানিয়েছে মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর...",
+      "summary": "স্কুলে ভর্তি পরীক্ষার তারিখ নিয়ে মাউশির নতুন সিদ্ধান্ত",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-06T16:14:45+00:00"
@@ -722,86 +802,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-06T15:36:58+00:00"
-    },
-    {
-      "title": "যৌতুকের ১০ লাখ টাকা না পেয়ে স্ত্রীর গায়ে পেট্রোল ঢেলে পুড়িয়ে হত্যা",
-      "link": "https://www.jagonews24.com/country/news/1187586",
-      "summary": "যৌতুকের ১০ লাখ টাকা না পেয়ে স্ত্রীর গায়ে পেট্রোল ঢেলে পুড়িয়ে হত্যা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:33:00+00:00"
-    },
-    {
-      "title": "বিয়ের পর পদবি নিয়ে প্রচলিত রীতি ভাঙলেন মিমি",
-      "link": "https://www.jagonews24.com/entertainment/news/1187585",
-      "summary": "বিয়ের পর পদবি নিয়ে প্রচলিত রীতি ভাঙলেন মিমি",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:29:22+00:00"
-    },
-    {
-      "title": "এফবিসিসিআইয়ের নির্বাচন পরিচালনায় বোর্ড গঠন",
-      "link": "https://www.jagonews24.com/economy/news/1187584",
-      "summary": "এফবিসিসিআইয়ের নির্বাচন পরিচালনায় বোর্ড গঠন",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:27:34+00:00"
-    },
-    {
-      "title": "কনটেইনার হ্যান্ডলিংয়ে নিউমুরিং টার্মিনালে রেকর্ড",
-      "link": "https://www.jagonews24.com/economy/news/1187583",
-      "summary": "কনটেইনার হ্যান্ডলিংয়ে নিউমুরিং টার্মিনালে রেকর্ড",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:23:02+00:00"
-    },
-    {
-      "title": "Nigeria: At least 80 killed in attacks in Plateau State",
-      "link": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Scores were killed in attacks on communities attributed to bandits in the Barkin Ladi area. Central Nigeria has for years seen clashes between farmers and herders over land and resources.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-06T15:23:00+00:00"
-    },
-    {
-      "title": "Australians honour Bondi victims one year since mass shooting",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
-      "summary": "Australians honour Bondi victims one year since mass shooting",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-06T15:22:04+00:00"
-    },
-    {
-      "title": "অস্ট্রেলিয়ার টেস্ট দলে ফিরলেন ওয়েদারাল্ড",
-      "link": "https://www.jagonews24.com/sports/cricket/1187582",
-      "summary": "অস্ট্রেলিয়ার টেস্ট দলে ফিরলেন ওয়েদারাল্ড",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:21:50+00:00"
-    },
-    {
-      "title": "অবশেষে শরীফুল আলমকে উপাচার্য মেনে নিলেন শিক্ষার্থীরা",
-      "link": "https://www.jagonews24.com/education/news/1187581",
-      "summary": "অবশেষে শরীফুল আলমকে উপাচার্য মেনে নিলেন শিক্ষার্থীরা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:21:36+00:00"
-    },
-    {
-      "title": "শ্রমখাতে অস্থিরতা আন্তর্জাতিক বাজারে দেশের ভাবমূর্তি ক্ষুণ্ন করে",
-      "link": "https://www.jagonews24.com/economy/news/1187580",
-      "summary": "শ্রমখাতে অস্থিরতা আন্তর্জাতিক বাজারে দেশের ভাবমূর্তি ক্ষুণ্ন করে",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:18:05+00:00"
-    },
-    {
-      "title": "তিন মাস পর সঞ্চয়পত্র বিক্রিতে ধাক্কা",
-      "link": "https://www.jagonews24.com/economy/news/1187579",
-      "summary": "তিন মাস পর সঞ্চয়পত্র বিক্রিতে ধাক্কা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-06T15:16:23+00:00"
     }
   ],
   "sourceErrors": [
