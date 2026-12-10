@@ -1,8 +1,120 @@
 {
-  "updatedAt": "2026-12-10T22:04:58.438752+00:00",
+  "updatedAt": "2026-12-10T23:43:56.188480+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+      "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-10T23:28:00+00:00"
+    },
+    {
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-10T23:23:00+00:00"
+    },
+    {
+      "title": "নেতানিয়াহুকে সরিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট",
+      "link": "https://www.jagonews24.com/international/news/1189096",
+      "summary": "ইসরায়েলের সাবেক সেনাপ্রধান গাদি আইজেনকোট নেসেটে আস্থা ভোটে জয়ী হয়েছেন। এর ফলে দেশটিতে নতুন একটি সংখ্যালঘু সরকার গঠনের পথ খুলল...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-10T23:09:25+00:00"
+    },
+    {
+      "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+      "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+      "summary": "Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-10T23:07:06+00:00"
+    },
+    {
+      "title": "Lisnard casts himself as ‘antidote to extremes’ in French presidential race",
+      "link": "https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race",
+      "summary": "French presidential hopeful David Lisnard outlined his economic and immigration policies on Thursday, pledging to strip recently naturalised dual nationals of their citizenship for repeated offences while distancing himself from far-right rival Marine Le Pen. Two new polls put him close to hard-left candidate Jean-Luc Mélenchon.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-10T23:06:52+00:00"
+    },
+    {
+      "title": "মাতুয়াইলের বর্জ্য এখন আর বোঝা নয়, পরিণত হবে সম্পদে",
+      "link": "https://www.jagonews24.com/national/news/1189095",
+      "summary": "মাতুয়াইল স্যানিটারি ল্যান্ডফিলে বর্জ্য থেকে ১২০ মেগাওয়াট বিদ্যুৎ উৎপাদনের পরিকল্পনা নিয়েছে ঢাকা দক্ষিণ সিটি করপোরেশন (ডিএসসিসি)। এ প্রকল্পে সম্ভাব্য...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-10T22:50:56+00:00"
+    },
+    {
+      "title": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
+      "link": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise",
+      "summary": "François Picard is pleased to welcome Howard French, Professor, Graduate School of Journalism, Columbia University, Author of \"The Second Emancipation: Nkrumah, Pan-Africanism and Global Blackness at High Tide\". When Ghana gained independence from Britain in 1957, the event was closely followed by the African-American press and offered encouragement to those",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-10T22:35:10+00:00"
+    },
+    {
+      "title": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
+      "link": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker",
+      "summary": "Jim Himes, the top Democrat on the US House Intelligence Committee, said Thursday that the affair between Nvidia chief Jensen Huang and a woman suspected of links to Chinese intelligence was \"a counterintelligence catastrophe.\" Speaking after Huang appeared before the panel behind closed doors, Himes complained that \"we still don't know precisely who Alice H",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-10T22:34:44+00:00"
+    },
+    {
+      "title": "অন্যায়ের বিরুদ্ধে নীরব থাকলে অধিকার লঙ্ঘন চলতেই থাকবে",
+      "link": "https://www.prothomalo.com/bangladesh/9oxu9oqsts",
+      "summary": "ধর্ম, পরিচয় ও বিশ্বাসকে কেন্দ্র করে সমাজে বিভাজন এবং নারী ও প্রান্তিক জনগোষ্ঠীর নিরাপত্তাহীনতা নিয়ে উদ্বেগ প্রকাশ করেন সুলতানা কামাল।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-10T22:22:42+00:00"
+    },
+    {
+      "title": "Why is the UK blocking visitor visas for Eritreans?",
+      "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+      "summary": "The most recent crackdown on immigration from the British government.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-10T22:19:37+00:00"
+    },
+    {
+      "title": "Looking back at the career of American Pie singer Don McLean",
+      "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-10T22:16:10+00:00"
+    },
+    {
+      "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+      "summary": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. \"Compliance alone is not enough,\" Huang said in a statement prepared for a closed-door congressional intelligence hearing, anno",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-10T22:15:25+00:00"
+    },
+    {
+      "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+      "link": "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+      "summary": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. \"Compliance alone is not enough,\" Huang said in a statement prepared for a closed-door congressional intelligence hearing, anno",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-10T22:13:24+00:00"
+    },
+    {
+      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "link": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+      "summary": "Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-10T22:04:32+00:00"
+    },
     {
       "title": "Sudan RSF chief says three and a half year war isn't his fault",
       "link": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
@@ -74,14 +186,6 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-10T21:08:34+00:00"
-    },
-    {
-      "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
-      "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-10T21:08:00+00:00"
     },
     {
       "title": "বিদেশে অবস্থানরত বাংলাদেশিদের মেধা কাজে লাগাতে ‘ব্রেইন সার্কুলেশন’–এর উদ্যোগ নিয়েছে সরকার: মাহদী আমিন",
@@ -206,7 +310,7 @@
     {
       "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
       "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-      "summary": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's rule.",
+      "summary": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's tenure.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-10T20:21:38+00:00"
@@ -342,7 +446,7 @@
     {
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-10T19:28:58+00:00"
@@ -364,22 +468,6 @@
       "published": "2026-12-10T19:23:11+00:00"
     },
     {
-      "title": "সাবেক ইউপি চেয়ারম্যান সোমনাথ সাহাসহ ১২ আসামির বিরুদ্ধে অভিযোগ গঠন",
-      "link": "https://www.prothomalo.com/bangladesh/crime/41k6bums0a",
-      "summary": "ময়মনসিংহে মানবতাবিরোধী অপরাধ সংঘটনের অভিযোগে সোমনাথ সাহাসহ ১২ আসামির বিরুদ্ধে অভিযোগ গঠন করেছেন ঢাকার আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল-২। ১৯ জানুয়ারি সাক্ষ্য গ্রহণ শুরু হবে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T19:16:10+00:00"
-    },
-    {
-      "title": "বাংলাদেশি তরুণীকে দলবদ্ধ ধর্ষণের অভিযোগে এক ভারতীয় পুলিশ ও দুই স্বেচ্ছাসেবক গ্রেপ্তার",
-      "link": "https://www.prothomalo.com/bangladesh/qyd1yt0gb7",
-      "summary": "১৯ বছর বয়সী বাংলাদেশি ওই তরুণী বুধবার পশ্চিমবঙ্গের রানাঘাটের ‘ফাস্ট ট্র্যাক কোর্ট’ বা দ্রুত পরিষেবা দেওয়ার আদালতে জবানবন্দি দিতে গিয়ে কান্নায় ভেঙে পড়েন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T19:14:56+00:00"
-    },
-    {
       "title": "How an expired surveillance law became a defining fight in US Congress",
       "link": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
       "summary": "US spy chief Jay Clayton is urging Congress to renew Section 702 by year’s end as lawmakers press for reform.",
@@ -396,36 +484,12 @@
       "published": "2026-12-10T19:13:00+00:00"
     },
     {
-      "title": "পুরো দোনেৎস্ক দখল ছাড়া যুদ্ধ থামাবেন না পুতিন, মস্কো যেতে বললেন জেলেনস্কিকে",
-      "link": "https://www.prothomalo.com/world/europe/cmwh54mqgr",
-      "summary": "পুতিন বলেন, রাশিয়ার কৌশলগত পারমাণবিক অস্ত্রভান্ডার অত্যন্ত আধুনিক। তাঁদের এমন অস্ত্রের মজুত ন্যাটোর সব সদস্যদেশের সম্মিলিত সক্ষমতার চেয়ে বহুগুণ বেশি।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T19:10:34+00:00"
-    },
-    {
       "title": "What’s the impact of renewed violence in Somalia?",
       "link": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
       "summary": "Fighting is centred around Baidoa, where many displaced people have fled.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-10T19:03:48+00:00"
-    },
-    {
-      "title": "আইজেনকট দারুণ কাজ করবেন, আশা ট্রাম্পের",
-      "link": "https://www.prothomalo.com/world/middle-east/24a565wsoi",
-      "summary": "এফবিআইয়ের সমাবর্তন অনুষ্ঠানে যাওয়ার আগে হোয়াইট হাউসে সাংবাদিকদের ট্রাম্প জানান, ইসরায়েলের সম্ভাব্য নতুন প্রধানমন্ত্রীর সঙ্গে তাঁর একাধিকবার কথা হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T19:01:27+00:00"
-    },
-    {
-      "title": "মাতুয়াইলের বর্জ্য থেকে ১২০ মেগাওয়াট বিদ্যুৎ উৎপাদনে ত্রিপক্ষীয় স্মারক সই",
-      "link": "https://www.prothomalo.com/bangladesh/capital/2bk2o81yq0",
-      "summary": "ঢাকা দক্ষিণ সিটির বিজ্ঞপ্তি অনুযায়ী, প্রকল্পের সম্ভাব্য ব্যয় ৪৪ কোটি ৬০ লাখ মার্কিন ডলার। পুরো ব্যয় বহন করবে প্রকল্প কোম্পানি।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T18:54:06+00:00"
     },
     {
       "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
@@ -452,22 +516,6 @@
       "published": "2026-12-10T18:42:36+00:00"
     },
     {
-      "title": "নারীর গলার চেইন ছিনিয়ে নিয়ে গিলে ফেললেন ছিনতাইকারী",
-      "link": "https://www.prothomalo.com/bangladesh/crime/ufr5nxcne8",
-      "summary": "আটককারীরা যেন তাঁর কাছ থেকে সোনার চেইনটি নিয়ে যেতে না পারেন, সে জন্যই তিনি সেটি গিলে ফেলেছেন—বলছে পুলিশ।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T18:38:50+00:00"
-    },
-    {
-      "title": "উপাচার্য পরিদর্শনে গিয়ে দেখেন কলেজে নেই কোনো শিক্ষক, বাতিল করলেন পরিচালনা পর্ষদ",
-      "link": "https://www.prothomalo.com/bangladesh/qgqyypp472",
-      "summary": "৭ ডিসেম্বর কলেজ দুটি পরিদর্শন করেন জাতীয় বিশ্ববিদ্যালয়ের উপাচার্য। এ সময় কলেজ দুটির সার্বিক শিক্ষা ও প্রশাসনিক কার্যক্রমে অনিয়ম ও অব্যবস্থাপনা দেখতে পান।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T18:37:14+00:00"
-    },
-    {
       "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
       "link": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
       "summary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
@@ -484,28 +532,12 @@
       "published": "2026-12-10T18:24:02+00:00"
     },
     {
-      "title": "ভর্তুকি বা নগদ প্রণোদনা এখন থেকে আয় হিসেবে গণ্য হবে",
-      "link": "https://www.prothomalo.com/business/economics/o4e3hw3pz7",
-      "summary": "জাতীয় রাজস্ব বোর্ড (এনবিআর) গতকাল বৃহস্পতিবার এ–সংক্রান্ত নির্দেশনা জারি করেছে। এনবিআর বলছে, সরকারের দেওয়া ভর্তুকি বা নগদ প্রণোদনা ব্যবসার সঙ্গে সম্পর্কিত না হলে সেই ভর্তুকি বা প্রণোদনাকে অন্যান্য উৎসের আয় হিসেবে বিবেচনা করা হবে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T18:22:04+00:00"
-    },
-    {
       "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
       "link": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
       "summary": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-10T18:20:23+00:00"
-    },
-    {
-      "title": "ওষুধ রপ্তানিতে ৫ বছরে ৫ বিলিয়ন ডলারের লক্ষ্য অর্জনে লাগবে ১৫ বছর",
-      "link": "https://www.prothomalo.com/business/industry/3uznjw15qw",
-      "summary": "‘এনহ্যান্সিং বাংলাদেশস ফার্মাসিউটিক্যাল সাপ্লাই চেইন’ শীর্ষক কর্মশালার আয়োজন করে গবেষণাপ্রতিষ্ঠান পিআরআই",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T18:18:54+00:00"
     },
     {
       "title": "What happens if the UN is left without a leader?",
@@ -524,28 +556,12 @@
       "published": "2026-12-10T18:11:34+00:00"
     },
     {
-      "title": "‘খেতের ধানের সঙ্গে তো কারও শত্রুতা নাই, ধান কেন পুড়াইল’",
-      "link": "https://www.prothomalo.com/bangladesh/district/cyw9at1taa",
-      "summary": "ফসল ঘরে তোলার আগমুহূর্তে এমন ঘটনায় সর্বস্বান্ত হয়ে পড়েছেন কৃষকেরা। মাঠে ধানের গাদা করে রাখা অন্য কৃষকদের মধ্যেও আতঙ্ক ছড়িয়ে পড়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T18:10:24+00:00"
-    },
-    {
       "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
       "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
       "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-10T18:01:01+00:00"
-    },
-    {
-      "title": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–০৫ | নুভিস্তা ফার্মা",
-      "link": "https://www.prothomalo.com/video/lj5i24zbfd",
-      "summary": "নুভিস্তা ফার্মার আয়োজনে ‘পিসিওএস (PCOS) সচেতনতা মাস’ উপলক্ষে বিশেষ আলোচনা। সহযোগিতায় এলিসা ও লিয়ানা। এ পর্বের আলোচনায় বিষয়—পিসিওএস (PCOS) কী, কেন হয়, এর লক্ষণ ও চিকিৎসা সম্পর্কে কী জানা জরুরি এবং পিসিওএস (PCOS) নিয়ে সচেতনতার প্রয়োজনীয়তা। আলোচক: ডা. শামসুন্নাহার লাকি অধ্যাপক ও বিভাগীয় প্রধান প্রসূতি ও গাইনী বিভাগ পপুলার মেডিকেল কলেজ ও হাসপাতাল, ঢাকা",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-10T18:00:00+00:00"
     },
     {
       "title": "তামিমের সেঞ্চুরিতে বাংলাদেশের দুইশ ছাড়ানো সংগ্রহ",
@@ -612,36 +628,12 @@
       "published": "2026-12-10T16:55:42+00:00"
     },
     {
-      "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
-      "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
-      "summary": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-10T16:52:20+00:00"
-    },
-    {
       "title": "সাইফের বিদায়ে ভাঙল জুটি, দ্রুত ফিরলেন লিটনও",
       "link": "https://www.jagonews24.com/sports/cricket/1189084",
       "summary": "দক্ষিণ আফ্রিকার বিপক্ষে প্রথম টি-টোয়েন্টিতে উড়ন্ত শুরু পেয়েও দ্রুত দুই উইকেট হারিয়েছে বাংলাদেশ। ঝোড়ো ব্যাটিংয়ে ইনিংস শুরু করা সাইফ হাসানের বিদায়ে...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-10T16:42:25+00:00"
-    },
-    {
-      "title": "Trump says US will extend trade truce with China",
-      "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-      "summary": "Key China-US trade agreement was set to expire January 10.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-10T16:39:21+00:00"
-    },
-    {
-      "title": "Iran closes some schools to save energy as Rubio defends US pressure",
-      "link": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
-      "summary": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-10T16:34:04+00:00"
     },
     {
       "title": "মাধবপুরে অনলাইনে জুয়া খেলাকে কেন্দ্র দু’পক্ষের সংঘর্ষে আহত ১৫",
@@ -662,7 +654,7 @@
     {
       "title": "বাঞ্ছারামপুরে ভারতীয় পণ্য বর্জন ও আধিপত্যবাদের প্রতিবাদে সমাবেশ",
       "link": "https://www.jagonews24.com/miscellaneous/news/1189081",
-      "summary": "ভারতীয় পণ্য বর্জন এবং বাংলাদেশের অভ্যন্তরীণ বিষয়ে ভারতের হস্তক্ষেপ ও আধিপত্যবাদের প্রতিবাদে ব্রাহ্মণবাড়িয়ার বাঞ্ছারামপুরে সমাবেশ...",
+      "summary": "বাঞ্ছারামপুরে ভারতীয় পণ্য বর্জন ও আধিপত্যবাদের প্রতিবাদে সমাবেশ",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-10T16:18:37+00:00"
@@ -694,7 +686,7 @@
     {
       "title": "জমজমাট লড়াইয়ে কোয়ার্টার ফাইনালে নাম লিখলো আট দল",
       "link": "https://www.jagonews24.com/sports/football/1189080",
-      "summary": "টাইব্রেকার নামের ভাগ্য পরীক্ষা, রুদ্ধশ্বাস উত্তেজনার পর রোমাঞ্চকর নিষ্পত্তি এবং একতরফা লড়াই - এর সবই হয়েছে এবিজি মিডিয়া কাপ ফুটবলের দ্বিতীয় রাউন্ডে। আজ বৃহস্পতিবার এবিজি স্পোর্টস সিটির চারটি ফুটসাল মাঠে হওয়া দ্বিতীয় রাউন্ডের ৮টি ম্যাচ খুঁজে নিয়েছে ....",
+      "summary": "জমজমাট লড়াইয়ে কোয়ার্টার ফাইনালে নাম লিখলো আট দল",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-10T16:08:40+00:00"
@@ -764,14 +756,6 @@
       "published": "2026-12-10T15:58:21+00:00"
     },
     {
-      "title": "Israel: 'Strange coalition of different ideologies and political outlooks across political spectrum'",
-      "link": "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum",
-      "summary": "Can the desire to oust Benjamin Netanyahu provide a sufficient basis for governing Israel? As Gadi Eisenkot prepares to lead a minority government, FRANCE 24's Charles Pellegrin welcomes Simon Mabon, Professor of International Politics and Middle East Studies at Lancaster University, to examine the political compromises that have brought together parties wit",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-10T15:55:03+00:00"
-    },
-    {
       "title": "শাহরুখের ‘কিং’ সিনেমায় গান গাইলেন দিলজিৎ, দিলেন সুখবর",
       "link": "https://www.jagonews24.com/entertainment/bollywood/1189077",
       "summary": "শাহরুখের ‘কিং’ সিনেমায় গান গাইলেন দিলজিৎ, দিলেন সুখবর",
@@ -802,6 +786,22 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-10T15:47:55+00:00"
+    },
+    {
+      "title": "আন্তর্জাতিক কলের অর্থ দেশে না আনায় দুই কর্মকর্তার ১২ বছর কারাদণ্ড",
+      "link": "https://www.jagonews24.com/law-courts/news/1189073",
+      "summary": "আন্তর্জাতিক কলের অর্থ দেশে না আনায় দুই কর্মকর্তার ১২ বছর কারাদণ্ড",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-10T15:47:40+00:00"
+    },
+    {
+      "title": "UK bans visas for Eritrean nationals over refused migrant returns",
+      "link": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "It marks the first time Britain has imposed a visitor visa ban on nationals of an entire country over a lack of cooperation on deportations.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-10T15:46:00+00:00"
     }
   ],
   "sourceErrors": [
