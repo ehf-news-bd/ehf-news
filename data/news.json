@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-11T21:56:34.646513+00:00",
+  "updatedAt": "2026-12-11T22:56:07.969854+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Milwaukee mosque shooting leaves at least 1 dead",
+      "link": "https://www.dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "An apparent shooting at an Islamic center in Milwaukee has reportedly left at least one person dead and another injured. The suspected shooter is dead, according to police.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-11T22:45:00+00:00"
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-11T22:21:56+00:00"
+    },
+    {
+      "title": "স্বেচ্ছাসেবক লীগ নেতাকে বাড়িতে আশ্রয় দিয়ে দল থেকে বহিষ্কার বিএনপি নেতা",
+      "link": "https://www.jagonews24.com/country/news/1189344",
+      "summary": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগের এক নেতাকে আশ্রয় দেওয়ার অভিযোগে চুয়াডাঙ্গার জীবননগর উপজেলার রায়পুর ইউনিয়ন বিএনপির সভাপতি রফিকুল ইসলাম রফিকে দল থেকে বহিষ্কার করা হয়েছে। শুক্রবার (১১ ডিসেম্বর) রাতে কেন্দ্রীয় বিএনপি...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-11T22:16:19+00:00"
+    },
+    {
+      "title": "ইউক্রেনে রুশ হামলায় নিহত ২৯, বাসেও আঘাত",
+      "link": "https://www.prothomalo.com/world/europe/eca7tdaaw7",
+      "summary": "ইউক্রেনের জাপোরিঝিয়ায় দুটি যাত্রীবাহী বাসে রুশ হামলা এবং রাজধানী কিয়েভে গাড়িবোমা বিস্ফোরণে তিন জ্যেষ্ঠ সামরিক কর্মকর্তাসহ মোট ২৯ জন নিহত হয়েছেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-11T22:12:43+00:00"
+    },
+    {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-11T22:08:16+00:00"
+    },
+    {
+      "title": "যুক্তরাষ্ট্রের মিলওয়াকিতে মসজিদে গুলি, নিহত ২",
+      "link": "https://www.prothomalo.com/world/usa/czqrnpulo1",
+      "summary": "বার্তা সংস্থা এপি নাম প্রকাশে অনিচ্ছুক আইনশৃঙ্খলা রক্ষাকারী বাহিনীর এক কর্মকর্তার বরাত দিয়ে জানিয়েছে, ঘটনাস্থলে দুজন নিহত হয়েছেন। নিহত ব্যক্তিদের মধ্যে সন্দেহভাজন হামলাকারীও রয়েছেন।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-11T21:59:26+00:00"
+    },
+    {
+      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+      "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+      "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-11T21:57:05+00:00"
+    },
     {
       "title": "নজরুল বিশ্ববিদ্যালয়ে বর্ণিল আয়োজনে প্রি-ক্রিসমাস উদযাপন",
       "link": "https://www.jagonews24.com/campus/news/1189343",
@@ -30,7 +86,7 @@
     {
       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
       "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car explosion that killed Ukrainian military officers in Kyiv. DW has more.",
+      "summary": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.",
       "source": "DW",
       "category": "World",
       "published": "2026-12-11T21:22:00+00:00"
@@ -68,14 +124,6 @@
       "published": "2026-12-11T21:11:36+00:00"
     },
     {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-11T21:09:39+00:00"
-    },
-    {
       "title": "US winter traditions are on thin ice",
       "link": "https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Winter is warming faster than any other season across much of the US. From snow days to winter traditions, what's disappearing as climate change makes temperatures rise?",
@@ -84,20 +132,20 @@
       "published": "2026-12-11T21:08:00+00:00"
     },
     {
-      "title": "Milwaukee shooting: 'Multiple victims' at Islamic center",
-      "link": "https://www.dw.com/en/milwaukee-shooting-multiple-victims-at-islamic-center/a-80205992?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "An apparent shooting at an Islamic center in Milwaukee, Wisconsin, has reportedly left two people dead, including the suspected shooter.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-11T21:00:00+00:00"
-    },
-    {
       "title": "Why India’s Modi visit to Canada is dividing the diaspora",
       "link": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
       "summary": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-11T20:58:33+00:00"
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-11T20:56:01+00:00"
     },
     {
       "title": "শার্শা সীমান্তে ৮৮টি মোবাইল ফোনসহ একজন আটক, মোটরসাইকেল জব্দ",
@@ -132,7 +180,7 @@
       "published": "2026-12-11T20:36:31+00:00"
     },
     {
-      "title": "Police responding to shooting at Milwaukee Islamic centre in US",
+      "title": "US police responding to shooting at Milwaukee Islamic centre",
       "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
       "summary": "The Associated Press reports two dead in attack at Islamic Dawah Center in Wisconsin.",
       "source": "Al Jazeera",
@@ -332,28 +380,12 @@
       "published": "2026-12-11T18:43:33+00:00"
     },
     {
-      "title": "২৪তম বিসিএস প্রশাসন অ্যাসোসিয়েশনের সভাপতি শাহীনুর, সাধারণ সম্পাদক সাইফুল",
-      "link": "https://www.prothomalo.com/bangladesh/capital/byr6l6fxo6",
-      "summary": "সভাপতি নির্বাচিত হওয়া শাহীনুর আলম বর্তমানে রাজধানী উন্নয়ন কর্তৃপক্ষের (রাজউক) সদস্য হিসেবে দায়িত্ব পালন করছেন। অন্যদিকে সাধারণ সম্পাদক সাইফুল হাসান গৃহায়ণ ও গণপূর্ত মন্ত্রণালয়ের যুগ্ম সচিব পদে কর্মরত আছেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:41:52+00:00"
-    },
-    {
       "title": "পুলিশ-ক্রাইম রিপোর্টাররা একই লক্ষ্য নিয়ে কাজ করেন: ডিআইজি মোস্তাফিজুর",
       "link": "https://www.jagonews24.com/national/news/1189339",
       "summary": "পুলিশের ঢাকা রেঞ্জের ডিআইজি মোস্তাফিজুর রহমান বলেছেন, সাংবাদিক, বিশেষ করে ক্রাইম রিপোর্টার ও পুলিশ একই লক্ষ্য ও উদ্দেশ্য নিয়ে কাজ করেন। তাদের কর্মপরিধি ও কার্যপদ্ধতি ভিন্ন হলেও লক্ষ্য এক। ভবিষ্যতেও একই লক্ষ্য নিয়ে পুলিশ ও সাংবাদিকরা একসঙ্গে...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-11T18:40:55+00:00"
-    },
-    {
-      "title": "ভারতের সঙ্গে অভিন্ন ৫৪ নদীর পানিবণ্টনে সমন্বিত চুক্তির দাবি এবি পার্টির",
-      "link": "https://www.prothomalo.com/politics/mchwov6qsu",
-      "summary": "আসাদুজ্জামান ফুয়াদ বলেন, ভারতের সঙ্গে একটি মাত্র পানি চুক্তি করতেই বাংলাদেশের দীর্ঘ সময় লেগেছে। ৫৪টি নদীর জন্য পৃথক চুক্তি করতে গেলে শত শত বছর লেগে যাবে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:38:26+00:00"
     },
     {
       "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
@@ -388,14 +420,6 @@
       "published": "2026-12-11T18:23:22+00:00"
     },
     {
-      "title": "ক্ষমতা হারানোর পর নতুন তদন্তের মুখে নেতানিয়াহু, পরিণতি কী হতে পারে",
-      "link": "https://www.prothomalo.com/world/middle-east/v6sczrydc3",
-      "summary": "নতুন প্রধানমন্ত্রী গাদি আইজেনকট একটি রাষ্ট্রীয় তদন্ত কমিশন গঠনের উদ্যোগ নিয়েছেন। এই কমিশন করবে তদন্ত।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:20:54+00:00"
-    },
-    {
       "title": "মানুষের মৌলিক চাহিদাকে মৌলিক অধিকার করার স্বপ্ন রয়েছে সরকারের",
       "link": "https://www.jagonews24.com/law-courts/news/1189338",
       "summary": "অন্ন, বস্ত্র, বাসস্থান, শিক্ষা ও চিকিৎসা—মানুষের বেঁচে থাকার এই মৌলিক চাহিদাগুলোকে শুধু রাষ্ট্র পরিচালনার মূলনীতিতে সীমাবদ্ধ না রেখে সংবিধানের মৌলিক অধিকারের অধ্যায়ে অন্তর্ভুক্ত করার স্বপ্ন রয়েছে বলে জানিয়েছেন আইন, বিচার ও সংসদবিষয়ক মন্ত্রী...",
@@ -412,52 +436,12 @@
       "published": "2026-12-11T18:15:00+00:00"
     },
     {
-      "title": "হালুয়াঘাট সীমান্তে আবারও বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত",
-      "link": "https://www.prothomalo.com/bangladesh/district/1wnpug58fk",
-      "summary": "হালুয়াঘাট থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মো. জালাল উদ্দীন বলেন, নয়ন গরু আনতে সীমান্ত এলাকায় গিয়েছিলেন। তবে গরুগুলো তাঁর নিজের নাকি চোরাচালানের, তা নিশ্চিত হওয়া যায়নি।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:14:59+00:00"
-    },
-    {
-      "title": "নোয়াখালীতে যুবলীগ নেতার জামিননামায় সই, বিএনপি নেতাকে দলীয় পদ থেকে অব্যাহতি",
-      "link": "https://www.prothomalo.com/bangladesh/district/mjrzn91kh1",
-      "summary": "কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আতিক উল্লাহর জামিননামায় সই করায় দলীয় পদ থেকে জেলা বিএনপির জ্যেষ্ঠ যুগ্ম আহ্বায়ক এ বি এম জাকারিয়াকে অব্যাহতি দেওয়া হয়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:06:29+00:00"
-    },
-    {
-      "title": "তানজিদ— শিখতে চাইলে আগে ভুল স্বীকার করুন",
-      "link": "https://www.prothomalo.com/sports/cricket/29hscxpsjt",
-      "summary": "তিনি যা বললেন, তা সহজভাবে এ রকম—সেঞ্চুরির খোঁজ করতে গিয়ে বাংলাদেশকে প্রথম টি–টুয়েন্টিটা হারিয়ে দিয়েছেন তানজিদ হাসান।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:04:00+00:00"
-    },
-    {
-      "title": "পানির নিশ্চয়তার বিধান রেখে নতুন গঙ্গা চুক্তির তাগিদ",
-      "link": "https://www.prothomalo.com/bangladesh/9jdskexgmd",
-      "summary": "গঙ্গা অববাহিকার সব দেশকে আলোচনায় এনে পানির ন্যায্য বণ্টন নিশ্চিত করার তাগিদ বিশেষজ্ঞদের।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:03:24+00:00"
-    },
-    {
       "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
       "link": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
       "summary": "Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.",
       "source": "France 24",
       "category": "World",
       "published": "2026-12-11T18:02:58+00:00"
-    },
-    {
-      "title": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–০৯ | নুভিস্তা ফার্মা",
-      "link": "https://www.prothomalo.com/video/a0aijtvo78",
-      "summary": "নুভিস্তা ফার্মার আয়োজনে ‘পিসিওএস (PCOS) সচেতনতা মাস’ উপলক্ষে বিশেষ আলোচনা। সহযোগিতায় এলিসা ও লিয়ানা। এ পর্বের আলোচনায় বিষয়—পিসিওএস (PCOS) কী, কেন হয়, এর লক্ষণ ও চিকিৎসা সম্পর্কে কী জানা জরুরি এবং পিসিওএস (PCOS) নিয়ে সচেতনতার প্রয়োজনীয়তা। আলোচক অধ্যাপক আফজালুন্নেসা চৌধুরী সিনিয়র কনসালট্যান্ট ল্যাবএইড স্পেশালাইজড হাসপাতাল মেজর জেনারেল লিজা চৌধুরী চিফ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T18:00:00+00:00"
     },
     {
       "title": "পলাতকদের এ দেশে আর রাজনীতি করার সুযোগ নেই: মীর শাহে আলম",
@@ -468,28 +452,12 @@
       "published": "2026-12-11T17:56:05+00:00"
     },
     {
-      "title": "গাজীপুর থেকে নিখোঁজ তিন কিশোরী রংপুরে উদ্ধার",
-      "link": "https://www.prothomalo.com/bangladesh/district/q3l12ecwug",
-      "summary": "শুক্রবার সন্ধ্যা সাতটার দিকে রংপুরের সঠিবাড়ি এলাকার একটি টিনশেড ঘর থেকে তাদের উদ্ধার করা হয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T17:51:13+00:00"
-    },
-    {
       "title": "Putin appears to forget Russian national anthem on live television",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
       "summary": "Russian President Putin froze on live television as he appeared to forget the lyrics of Russia’s national anthem.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-11T17:51:00+00:00"
-    },
-    {
-      "title": "Pope Leo meets stars ahead of Vatican Christmas concert",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/pope-leo-meets-stars-ahead-of-vatican-christmas-concert?traffic_source=rss",
-      "summary": "Pope Leo XIV met George and Amal Clooney, Susan Sarandon, Herbie Hancock, and other stars ahead of a Vatican concert.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-11T17:45:29+00:00"
     },
     {
       "title": "জুলাই আন্দোলনে হত্যাচেষ্টা মামলায় আইনজীবী ওবাইদুল কারাগারে",
@@ -646,7 +614,7 @@
     {
       "title": "মনু নদীতে ভাসছিল ভারতীয় নাগরিকের মরদেহ",
       "link": "https://www.jagonews24.com/country/news/1189329",
-      "summary": "মৌলভীবাজারের কুলাউড়ায় মনু নদী থেকে এক ভারতীয় নাগরিকের মরদেহ উদ্ধার করেছে পুলিশ...",
+      "summary": "মনু নদীতে ভাসছিল ভারতীয় নাগরিকের মরদেহ",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-11T16:49:41+00:00"
@@ -690,14 +658,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-11T16:39:26+00:00"
-    },
-    {
-      "title": "চাঁদপুর সদরের ১৪ ইউপির নির্বাচনে বিএনপির প্রার্থী চূড়ান্ত",
-      "link": "https://www.prothomalo.com/bangladesh/district/uk15a2fw80",
-      "summary": "চাঁদপুর সদর উপজেলায় ১৪টি ইউনিয়নে বিএনপি-সমর্থিত প্রার্থী বাছাই লটারি পদ্ধতিতে সম্পন্ন হয়েছে, বেশির ভাগ নতুন মুখ।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-11T16:37:40+00:00"
     },
     {
       "title": "চট্টগ্রামে দুই টেম্পোর সংঘর্ষে প্রাণ গেলো তরুণের",
@@ -802,6 +762,46 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-12-11T15:49:36+00:00"
+    },
+    {
+      "title": "কুমিল্লায় চিকিৎসাধীন অবস্থায় কারাবন্দির মৃত্যু",
+      "link": "https://www.jagonews24.com/country/news/1189318",
+      "summary": "কুমিল্লায় চিকিৎসাধীন অবস্থায় কারাবন্দির মৃত্যু",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-11T15:44:04+00:00"
+    },
+    {
+      "title": "শ্রমিকদের অধিকার প্রতিষ্ঠায় ইসলামী শ্রমনীতি জরুরি: শফিকুর রহমান",
+      "link": "https://www.jagonews24.com/politics/news/1189317",
+      "summary": "শ্রমিকদের অধিকার প্রতিষ্ঠায় ইসলামী শ্রমনীতি জরুরি: শফিকুর রহমান",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-11T15:40:32+00:00"
+    },
+    {
+      "title": "শিক্ষকদের অবসরভাতা ও শিক্ষার্থীদের উপবৃত্তি দেওয়ার সময় জানালেন মন্ত্রী",
+      "link": "https://www.jagonews24.com/education/news/1189316",
+      "summary": "শিক্ষকদের অবসরভাতা ও শিক্ষার্থীদের উপবৃত্তি দেওয়ার সময় জানালেন মন্ত্রী",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-11T15:38:31+00:00"
+    },
+    {
+      "title": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
+      "link": "https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall",
+      "summary": "Hundreds of liberal Israelis danced and cracked open bottles of champagne on Thursday in Tel Aviv as they rejoiced at the fall of their longtime nemesis, Benjamin Netanyahu, after he was ousted as prime minister. Netanyahu, who has been in and out of power for three decades, had governed since December 2022 with the far right. He left office on Thursday, wee",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-11T15:37:57+00:00"
+    },
+    {
+      "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
+      "link": "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever",
+      "summary": "Benjamin Netanyahu, one of the world's most polarising leaders, has managed to bulldoze his way to the top of Israeli politics repeatedly over three decades. Losing power again, he is unlikely to go far from the scene, although his path to another return could be more difficult this time. Netanyahu, 77, has already vowed to wage \"a daily battle\" against Eise",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-11T15:37:07+00:00"
     }
   ],
   "sourceErrors": [
