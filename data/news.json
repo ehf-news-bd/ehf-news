@@ -1,8 +1,88 @@
 {
-  "updatedAt": "2026-12-15T23:06:02.781554+00:00",
+  "updatedAt": "2026-12-16T00:31:29.739201+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Could regional rivalries widen Sudan’s war?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+      "summary": "Military tensions along Sudan’s border with Ethiopia are testing Cairo’s red line.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-16T00:11:02+00:00"
+    },
+    {
+      "title": "১৮ মামলার আসামিকে ছিনিয়ে নেওয়ার অভিযোগ যুবদল নেতাকর্মীদের বিরুদ্ধে",
+      "link": "https://www.jagonews24.com/country/news/1190767",
+      "summary": "কুমিল্লার ব্রাহ্মণপাড়ায় ১৮ মামলার আসামি সুমন মিয়া ওরফে ‘হুন্ডি সুমন’কে গ্রেফতারের পর ছিনিয়ে নেওয়ার অভিযোগ উঠেছে স্থানীয় যুবদল নেতাকর্মীদের বিরুদ্ধে...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-16T00:08:21+00:00"
+    },
+    {
+      "title": "Apartment evictions spark violent clashes in Berlin",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+      "summary": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-16T00:02:33+00:00"
+    },
+    {
+      "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+      "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
+      "link": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-15T23:41:00+00:00"
+    },
+    {
+      "title": "Protesters target British company with links to Israeli arms firm",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+      "summary": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-15T23:38:09+00:00"
+    },
+    {
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+      "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-15T23:29:56+00:00"
+    },
+    {
+      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+      "link": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+      "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-15T23:24:19+00:00"
+    },
+    {
+      "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+      "summary": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-15T23:22:31+00:00"
+    },
+    {
+      "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+      "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+      "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-15T23:02:39+00:00"
+    },
     {
       "title": "আসানসোলে কয়লাখনিতে বিস্ফোরণে আরও চার মরদেহ উদ্ধার",
       "link": "https://www.prothomalo.com/world/india/hnw788mdxt",
@@ -204,28 +284,12 @@
       "published": "2026-12-15T19:52:00+00:00"
     },
     {
-      "title": "বেনজীরের স্ত্রী ও দুই মেয়ের ‘৮৬ কোটি টাকার অবৈধ সম্পদ’, অভিযোগপত্র দিচ্ছে দুদক",
-      "link": "https://www.prothomalo.com/bangladesh/k9mbygtxfg",
-      "summary": "দুদক জানায়, বেনজীরের স্ত্রী জীশান মীর্জা এবং দুই মেয়ে ফারহিন রিশতা বিনতে বেনজীর ও তাহসিন রাইসা বিনতে বেনজীরের নামে মোট ৮৬ কোটি ২ লাখ ৬১ হাজার ৯০ টাকার জ্ঞাত আয়বহির্ভূত সম্পদ পাওয়া গেছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-15T19:48:23+00:00"
-    },
-    {
       "title": "US House Democrats lay out plan to renew Epstein investigation next year",
       "link": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
       "summary": "The 'roadmap' outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-15T19:47:40+00:00"
-    },
-    {
-      "title": "বাংলাদেশ-মালদ্বীপের যৌথ গবেষণা ও সহযোগিতা বাড়ানোর আহ্বান রাষ্ট্রপতির",
-      "link": "https://www.prothomalo.com/bangladesh/i3gpx4kx2i",
-      "summary": "রাষ্ট্রপতি বলেন, দুর্যোগ ব্যবস্থাপনা ও জলবায়ু অভিযোজনে বাংলাদেশের অভিজ্ঞতা এবং সামুদ্রিক পরিবেশ সংরক্ষণে মালদ্বীপের দক্ষতা কাজে লাগানো যেতে পারে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-15T19:47:02+00:00"
     },
     {
       "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
@@ -252,44 +316,12 @@
       "published": "2026-12-15T19:24:06+00:00"
     },
     {
-      "title": "ফিরে এল লাল-সবুজ পতাকা পাওয়ার দিন",
-      "link": "https://www.prothomalo.com/bangladesh/3adwyvtil5",
-      "summary": "বাঙালি তার চিরকালের চিরগৌরবের অর্জন মহান মুক্তিযুদ্ধের ৫৫তম বিজয় দিবসের উৎসব উদ্‌যাপন করবে আজ বুধবার।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-15T19:21:26+00:00"
-    },
-    {
-      "title": "একতা কাপুরের বালাজি টেলিফিল্মসের কার্যালয়ের বাইরে গুলি",
-      "link": "https://www.prothomalo.com/entertainment/bollywood/w3ksemvvuo",
-      "summary": "সালমান খানের বাড়ির বাইরে গুলি, নির্মাতা রোহিত শেঠির বাড়িতে গুলিবর্ষণ, টাইগার শ্রফের গাড়িতে হামলা। একের পর এক ঘটনায় বলিউড তারকাদের নিরাপত্তা নিয়ে এমনিতেই উদ্বেগ বাড়ছে। এর মধ্যেই এবার গুলি চালানো হলো প্রযোজক ও টেলিভিশন ব্যক্তিত্ব একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের কার্যালয়ের বাইরে। মঙ্গলবার (১৫ ডিসেম্বর) সন্ধ্যায় মুম্বাইয়ের আন্ধেরি পশ্চিম এলাকায় ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-15T19:16:12+00:00"
-    },
-    {
-      "title": "পশ্চিমবঙ্গে বাংলাদেশি তরুণীকে দলবদ্ধ ধর্ষণের অভিযোগ, বিচারের দাবিতে ঢাকা বিশ্ববিদ্যালয়ে মশালমিছিল",
-      "link": "https://www.prothomalo.com/bangladesh/4414k1foov",
-      "summary": "মঙ্গলবার রাত নয়টার দিকে ঢাকা বিশ্ববিদ্যালয়ের জগন্নাথ হল থেকে মিছিলটি বের হয়। এরপর সন্ত্রাসবিরোধী রাজু ভাস্কর্যের পাদদেশে গিয়ে শেষ হয়। পরে সেখানে সংক্ষিপ্ত সমাবেশ করেন শিক্ষার্থীরা।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-15T19:15:50+00:00"
-    },
-    {
       "title": "How Germany wants to attract more people to voluntary service",
       "link": "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.",
       "source": "DW",
       "category": "World",
       "published": "2026-12-15T19:15:00+00:00"
-    },
-    {
-      "title": "কৃষক-কৃষিশ্রমিকদের সুরক্ষা ও ক্যানসারসহ গুরুতর রোগ প্রতিরোধে ব্যবস্থা গ্রহণে ব্যর্থতা প্রশ্নে রুল",
-      "link": "https://www.prothomalo.com/bangladesh/x5d942iph3",
-      "summary": "কীটনাশকের ক্ষতিকর সংম্পর্শ থেকে কৃষক ও কৃষিশ্রমিকদের সুরক্ষায় কার্যকর ব্যবস্থা গ্রহণে ব্যর্থতা বা নিষ্ক্রিয়তা কেন আইনগত কর্তৃত্ববহির্ভূত ঘোষণা করা হবে না, তা জানতে চেয়ে রুল দিয়েছেন হাইকোর্ট।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-15T19:13:24+00:00"
     },
     {
       "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
@@ -306,14 +338,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-15T19:05:58+00:00"
-    },
-    {
-      "title": "কেন দোয়া কবুল হয় না, কীভাবে চাইবেন আল্লাহর কাছে: প্রার্থনার ১০ আদব",
-      "link": "https://www.prothomalo.com/religion/islam/jyp62ak3c4",
-      "summary": "কোরআন–হাদিসে দোয়ার সেসব আদবের প্রতি বিশেষ গুরুত্ব দেওয়া হয়েছে। এসব আদব মেনে দোয়া করলে তা কবুল হওয়ার সম্ভাবনা অনেক বেড়ে যায়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-15T19:00:00+00:00"
     },
     {
       "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
@@ -380,6 +404,14 @@
       "published": "2026-12-15T18:05:29+00:00"
     },
     {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-15T18:02:43+00:00"
+    },
+    {
       "title": "Police partially clear Berlin anarchist squat, Rigaer Strasse 94",
       "link": "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.",
@@ -436,14 +468,6 @@
       "published": "2026-12-15T17:25:50+00:00"
     },
     {
-      "title": "French MP decries inaction over babies dying from cold in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
-      "summary": "French MP Marianne Maximi has demanded the immediate entry of aid into Gaza, as two infants die from hypothermia.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-15T17:17:38+00:00"
-    },
-    {
       "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
       "link": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "The White House has posted a 'Doral Declaration' as the G20 summit winds down in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as \"Super Intelligence.\" DW has more.",
@@ -460,36 +484,12 @@
       "published": "2026-12-15T17:15:27+00:00"
     },
     {
-      "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-      "summary": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-15T17:10:22+00:00"
-    },
-    {
-      "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-      "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-      "summary": "The fighter jets will be 'delivered quickly', says US President Trump.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-15T17:08:03+00:00"
-    },
-    {
       "title": "AfD premier plans office to organise 'remigration' from eastern German state",
       "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
       "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-15T17:02:38+00:00"
-    },
-    {
-      "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-      "link": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
-      "summary": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-15T16:54:51+00:00"
     },
     {
       "title": "Belgium confirms raids on houses linked to DR Congo president",
@@ -508,33 +508,17 @@
       "published": "2026-12-15T16:49:01+00:00"
     },
     {
-      "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-      "link": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-      "summary": "Canada, Mexico and Brazil also launch new cooperation framework, as regional powers seek to diversify from US.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-15T16:43:49+00:00"
-    },
-    {
       "title": "বিজয় দিবসে বিটিভির বিশেষ আয়োজনে থাকছে যেসব অনুষ্ঠান",
       "link": "https://www.jagonews24.com/entertainment/news/1190753",
-      "summary": "মহান বিজয় দিবস উপলক্ষে বিশেষ অনুষ্ঠানমালার সূচিতে পরিবর্তন এনেছে বাংলাদেশ টেলিভিশন (বিটিভি)। সংশোধিত সূচি অনুযায়ী, ১৬ ডিসেম্বর সকাল",
+      "summary": "বিজয় দিবসে বিটিভির বিশেষ আয়োজনে থাকছে যেসব অনুষ্ঠান",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-15T16:32:43+00:00"
     },
     {
-      "title": "Stellantis cuts North American production amid vehicle backlog",
-      "link": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
-      "summary": "Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-15T16:32:22+00:00"
-    },
-    {
       "title": "পাবনায় কার্যক্রম নিষিদ্ধ আ’লীগের মিছিল, পুলিশের ফাঁকা গুলিতে ছত্রভঙ্গ",
       "link": "https://www.jagonews24.com/country/news/1190752",
-      "summary": "পাবনা সদরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের মিছিল ছত্রভঙ্গ করেছে পুলিশ। এ সময় বেশ কয়েকটি ফাঁকা গুলি ছোড়া হয়....",
+      "summary": "পাবনায় কার্যক্রম নিষিদ্ধ আ’লীগের মিছিল, পুলিশের ফাঁকা গুলিতে ছত্রভঙ্গ",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-15T16:28:49+00:00"
@@ -554,14 +538,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-15T16:25:51+00:00"
-    },
-    {
-      "title": "Russia and Ukraine conduct largest prisoner swap of war",
-      "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-      "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-15T16:18:17+00:00"
     },
     {
       "title": "বাংলাদেশে মুক্তি পাবে শাহরুখ খানের 'কিং', মিলেছে অনুমোদন",
@@ -668,20 +644,20 @@
       "published": "2026-12-15T15:45:19+00:00"
     },
     {
-      "title": "ভিকারুননিসায় ভর্তির লটারিতে নির্বাচিতদের জন্য জরুরি নির্দেশনা",
-      "link": "https://www.jagonews24.com/education/news/1190737",
-      "summary": "ভিকারুননিসায় ভর্তির লটারিতে নির্বাচিতদের জন্য জরুরি নির্দেশনা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-15T15:38:44+00:00"
-    },
-    {
       "title": "The man who won’t run: Vincent Bolloré’s tightening grip on French media and the presidential race",
       "link": "https://www.france24.com/en/france/20261215-the-man-who-won-t-run-vincent-bollor%C3%A9-s-tightening-grip-on-french-media-and-the-presidential-race",
       "summary": "",
       "source": "France 24",
       "category": "World",
       "published": "2026-12-15T15:35:31+00:00"
+    },
+    {
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-15T14:46:47+00:00"
     },
     {
       "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
@@ -802,6 +778,30 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-15T11:21:45+00:00"
+    },
+    {
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-15T11:19:06+00:00"
+    },
+    {
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-15T11:15:07+00:00"
+    },
+    {
+      "title": "South Korea introduces free native AI chatbots",
+      "link": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Three of the country's top AI firms have announced South Korea-based chatbots to counter the influence of US models. Roughly half of South Korea's 51 million residents have used generative artificial intelligence.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-15T11:09:00+00:00"
     }
   ],
   "sourceErrors": [
