@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-16T22:01:30.750463+00:00",
+  "updatedAt": "2026-12-16T22:56:14.988106+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
+      "link": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
+      "summary": "Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on Wednesday in his ancestral village of Piaracu. The Kayapo chief, who died on Monday aged 94, was mourned by members of his community and Brazilian government officials.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-16T22:45:20+00:00"
+    },
+    {
+      "title": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+      "link": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-16T22:42:00+00:00"
+    },
+    {
+      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-16T22:38:57+00:00"
+    },
+    {
+      "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+      "link": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+      "summary": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which search features children could access.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-16T22:37:13+00:00"
+    },
+    {
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-16T22:32:00+00:00"
+    },
+    {
+      "title": "Latvian security guard jailed for spying for Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-16T22:15:30+00:00"
+    },
+    {
+      "title": "EU, India sign 'mother of all trade deals'",
+      "link": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+      "summary": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The trade deal opens new opportunities for electrical equipment, autos, textiles, and the agrifood industry. Also in the show - the UK unveils ",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-16T21:56:57+00:00"
+    },
     {
       "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -18,6 +74,14 @@
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-16T21:48:39+00:00"
+    },
+    {
+      "title": "Uganda arrests former army chief on subversion charges",
+      "link": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+      "summary": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group, formerly known as the M23, have advanced to within a few kilometers of the town of Uvira. And a gloomy outcome for South Africa's Mamelodi Sundowns after the squad loses 2-0 to France's PSG in the final for the FIF",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-16T21:33:18+00:00"
     },
     {
       "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
@@ -300,28 +364,12 @@
       "published": "2026-12-16T18:46:44+00:00"
     },
     {
-      "title": "বিজয় কনসার্ট শেষে ফার্মগেট মেট্রোস্টেশনে যাত্রীর চাপ, বিশৃঙ্খলার শঙ্কায় খুলে দেওয়া হলো গেট",
-      "link": "https://www.prothomalo.com/bangladesh/capital/9yjj0ihm9s",
-      "summary": "মেট্রোরেল কর্তৃপক্ষ বলছে, কনসার্ট শেষে হঠাৎ বিপুলসংখ্যক লোকের চাপ পড়ে। তখন আটকাতে গেলে সম্পদের ক্ষতি হতে পারে, সে জন্য গেট খুলে দেওয়া হয়।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-16T18:45:52+00:00"
-    },
-    {
       "title": "ব্রহ্মপুত্র নদের পাড়ে মরদেহ দেখে পুলিশে খবর, মিলছে না পরিচয়",
       "link": "https://www.jagonews24.com/country/news/1191030",
       "summary": "ময়মনসিংহের ত্রিশালে ব্রহ্মপুত্র নদ থেকে অজ্ঞাতপরিচয় এক ব্যক্তির অর্ধগলিত মরদেহ উদ্ধার করেছে পুলিশ। পুলিশের ধারণা, সাত থেকে আট...",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-16T18:41:46+00:00"
-    },
-    {
-      "title": "‘টেনশন করিয়ো না, সুস্থ আছি, ভালো আছি’, কেএনএফের হাতে জিম্মি বিজিবি সদস্যের ভিডিও বার্তা",
-      "link": "https://www.prothomalo.com/bangladesh/district/tyik150d2n",
-      "summary": "সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হাতে জিম্মি বর্ডার গার্ড বাংলাদেশের (বিজিবি) ল্যান্স নায়েক মো. মোফাজ্জাল হোসেনের একটি ভিডিও সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-16T18:35:43+00:00"
     },
     {
       "title": "লরির চাপায় তিন অটোরিকশা যাত্রী নিহত, আহত ৪",
@@ -380,14 +428,6 @@
       "published": "2026-12-16T18:10:29+00:00"
     },
     {
-      "title": "নাহিদ রানার আইপিএল শুধু ১৫ কোটির গল্প নয়, আরও বেশি কিছু",
-      "link": "https://www.prothomalo.com/sports/cricket/zw3z13z9ir",
-      "summary": "নাহিদ রানাকে পাওয়ার পরই সামাজিক যোগাযোগমাধ্যমে রাজস্থান রয়্যালসের একের পর এক পোস্ট। রাজস্থানের ঐতিহ্যবাহী পাগড়ি মাথায় ছবি, বোলিং অ্যাকশনের একটা পূর্ণাবয়ব ছবিকে দ্বিখণ্ডিত করে মাঝখানে ক্যাপশন—দুঃখিত, ৬ ফুট ৫ ইঞ্চির মানুষটাকে একটা ছবিতে ধরা যাচ্ছে না। নাহিদ রানা মানেই গতি। আন্তর্জাতিক ক্রিকেটে কাটানো মাত্র বছর আড়াইয়েই নামটা হয়ে গেছে গতির সমার্থক। সেটি তো তাই আ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-16T18:08:36+00:00"
-    },
-    {
       "title": "PSG see off Sundowns to retain Intercontinental Cup",
       "link": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup",
       "summary": "Paris Saint-Germain beat South Africans Mamelodi Sundowns 2-0 on Wednesday to claim their second successive FIFA Intercontinental Cup.",
@@ -402,14 +442,6 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-12-16T18:03:29+00:00"
-    },
-    {
-      "title": "গুরুত্বপূর্ণ সিদ্ধান্তে এআইয়ের ওপর নির্ভর না করার পরামর্শ ওপেনএআইয়ের, কারণ কী",
-      "link": "https://www.prothomalo.com/technology/aeywb0cese",
-      "summary": "ব্যক্তি ও প্রতিষ্ঠানগুলোকে গুরুত্বপূর্ণ সিদ্ধান্ত নেওয়ার ক্ষেত্রে এআইয়ের ওপর পুরোপুরি নির্ভরশীল না হওয়ার পরামর্শ দিয়েছেন ওপেনএআইয়ের প্রধান অ্যালাইনমেন্ট কর্মকর্তা কাই চেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-16T18:00:58+00:00"
     },
     {
       "title": "কুমিল্লায় ২৪৯ পুলিশ বীর মুক্তিযোদ্ধা ও পরিবারকে সংবর্ধনা",
@@ -642,38 +674,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-16T16:44:52+00:00"
-    },
-    {
-      "title": "\"The Democracy Shield is absolutely vital as it recognises that our democracy is under threat\"",
-      "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-absolutely-vital-as-it-recognises-that-our-democracy-is-under-threat",
-      "summary": "",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-16T16:42:45+00:00"
-    },
-    {
-      "title": "\"Democracy is under attack both from outside and from inside the EU, we need to defend it\"",
-      "link": "https://www.france24.com/en/europe/20261216-democracy-is-under-attack-both-from-outside-and-from-inside-the-eu-we-need-to-defend-it",
-      "summary": "",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-16T16:41:39+00:00"
-    },
-    {
-      "title": "\"China, the U.S and Russia are attacking the freedom of our minds\"",
-      "link": "https://www.france24.com/en/europe/20261216-china-the-u-s-and-russia-are-attacking-the-freedom-of-our-minds",
-      "summary": "",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-16T16:40:51+00:00"
-    },
-    {
-      "title": "\"The Democracy Shield is very important to fight disinformation\"",
-      "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-very-important-to-fight-disinformation",
-      "summary": "",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-16T16:38:22+00:00"
     },
     {
       "title": "বিমানবন্দরে প্রবাসীদের সঙ্গে সম্মানজনক আচরণের নির্দেশ রাষ্ট্রপতির",
