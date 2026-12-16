@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-16T22:56:14.988106+00:00",
+  "updatedAt": "2026-12-16T23:22:49.501034+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+      "link": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+      "summary": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the incidents and had thwarted suspected plans for lethal attacks by an individual working for Iranian inte",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-16T23:03:40+00:00"
+    },
     {
       "title": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
       "link": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
@@ -82,6 +90,14 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-12-16T21:33:18+00:00"
+    },
+    {
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-16T21:30:21+00:00"
     },
     {
       "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
@@ -292,7 +308,7 @@
       "published": "2026-12-16T19:26:49+00:00"
     },
     {
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "source": "BBC News",
@@ -322,22 +338,6 @@
       "source": "Prothom Alo",
       "category": "Bangladesh",
       "published": "2026-12-16T19:18:07+00:00"
-    },
-    {
-      "title": "বিজয় দিবসে ভারতীয় সেনাদের স্মরণ মোদির",
-      "link": "https://www.prothomalo.com/bangladesh/565qnmomub",
-      "summary": "বিজয় দিবস উপলক্ষে বাংলাদেশের সরকার ও জনগণকে শুভেচ্ছা জানিয়েছেন ভারতের পররাষ্ট্রমন্ত্রী এস জয়শঙ্কর।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-16T19:10:45+00:00"
-    },
-    {
-      "title": "‘পুলসিরাত’ কী, কারা বিদ্যুৎ গতিতে পার হবেন: দ্রুত পার হওয়ার ৫ আমল",
-      "link": "https://www.prothomalo.com/religion/islam/no8ppdbkb1",
-      "summary": "দোজখের উত্তপ্ত আগুনের ঠিক ওপর দিয়ে বেহেশতের দিকে যাওয়ার এই একমাত্র পথটি অতিক্রম করা ছাড়া কোনো মানুষই বেহেশতে প্রবেশ করতে পারবে না।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-16T19:00:00+00:00"
     },
     {
       "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
@@ -660,14 +660,6 @@
       "published": "2026-12-16T16:46:32+00:00"
     },
     {
-      "title": "\"There are a lot of attacks and disinformation against gender equality\"",
-      "link": "https://www.france24.com/en/europe/20261216-there-are-a-lot-of-attacks-and-disinformation-against-gender-equality",
-      "summary": "",
-      "source": "France 24",
-      "category": "World",
-      "published": "2026-12-16T16:45:47+00:00"
-    },
-    {
       "title": "বাবার মোটরসাইকেলে ফিরছিল মা-মেয়ে, পিকআপের ধাক্কায় দুজনের মৃত্যু",
       "link": "https://www.jagonews24.com/country/news/1191018",
       "summary": "বাবার মোটরসাইকেলে ফিরছিল মা-মেয়ে, পিকআপের ধাক্কায় দুজনের মৃত্যু",
@@ -802,6 +794,14 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-16T15:46:43+00:00"
+    },
+    {
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-16T15:46:04+00:00"
     }
   ],
   "sourceErrors": [
