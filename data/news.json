@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-17T20:26:57.635443+00:00",
+  "updatedAt": "2026-12-17T21:03:46.764727+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+      "link": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+      "summary": "UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan \"to reset\" Britain, including plans to replace the House of Lords – whose members are appointed for life by outgoing prime ministers – with an elected body. If the plan becomes law, it will end the 700-year history of a controversial institution.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T20:51:33+00:00"
+    },
+    {
+      "title": "বই নিয়ে তারুণ্যের উৎসব",
+      "link": "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
+      "summary": "রাজধানীর বিভিন্ন বেসরকারি বিশ্ববিদ্যালয় ও কলেজের শিক্ষার্থীদের নিয়ে আনন্দঘন পরিবেশে অনুষ্ঠিত হয়েছে বইমেলার উদ্বোধনী পর্ব।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-17T20:38:25+00:00"
+    },
+    {
+      "title": "US sees more departures than arrivals amid immigration crackdown",
+      "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-17T20:35:00+00:00"
+    },
+    {
+      "title": "বিসিবি পরিচালককে পদত্যাগের নির্দেশ",
+      "link": "https://www.jagonews24.com/sports/cricket/1191323",
+      "summary": "ক্রীড়াঙ্গনে আওয়ামী লীগ সরকারের আমলে নিয়োগ পাওয়া ব্যক্তিদের পাশাপাশি দলটির সঙ্গে ঘনিষ্ঠতা থাকা ব্যক্তিদেরও চিহ্নিত করার উদ্যোগ নিয়েছে সরকার...",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T20:27:20+00:00"
+    },
+    {
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T20:27:04+00:00"
+    },
+    {
+      "title": "India and the EU sign landmark free trade agreement",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+      "summary": "Deal will eventually affect billions of dollars in goods.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T20:26:51+00:00"
+    },
+    {
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T20:26:51+00:00"
+    },
     {
       "title": "শেষ ওভারে দুর্দান্ত বোলিং, দুবাইকে রুদ্ধশ্বাস জয় এনে দিলেন মোস্তাফিজ",
       "link": "https://www.jagonews24.com/sports/football/1191322",
@@ -10,6 +66,14 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T20:22:39+00:00"
+    },
+    {
+      "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+      "summary": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T20:22:32+00:00"
     },
     {
       "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
@@ -28,6 +92,22 @@
       "published": "2026-12-17T20:20:31+00:00"
     },
     {
+      "title": "The publishing industry's next chapter: How AI is transforming the sector",
+      "link": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
+      "summary": "The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted in the publishing industry, largely for operational and administrative tasks, but there are still huge concerns about its impact on the creative process.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T20:19:30+00:00"
+    },
+    {
+      "title": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার",
+      "link": "https://www.prothomalo.com/bangladesh/crime/l1oryihnt1",
+      "summary": "বুধবার মনিপুর এলাকা থেকে সাবেক সংসদ সদস্য কামাল আহমেদ মজুমদারের সহযোগী ও শ্যামনগর উপজেলা আওয়ামী লীগের আহ্বায়ক কমিটির এক সদস্যকে গ্রেপ্তার করার কথা জানিয়েছে ডিএমপি।",
+      "source": "Prothom Alo",
+      "category": "Bangladesh",
+      "published": "2026-12-17T20:17:13+00:00"
+    },
+    {
       "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
       "summary": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
@@ -36,7 +116,7 @@
       "published": "2026-12-17T20:11:10+00:00"
     },
     {
-      "title": "‘ছেলেটাকে একবার জড়ায় ধরতে পারলাম না, দেশে ফিরে শুধু ছেলের লাশটা দেখলাম’",
+      "title": "জন্মের পর কোলেও নিতে পারেননি বাবা, দেশে ফিরলেন ছেলের লাশ দাফনের জন্য",
       "link": "https://www.prothomalo.com/bangladesh/y77rlxz554",
       "summary": "হাম ও হাম–পরবর্তী জটিলতায় পাঁচ মাস বয়সী সন্তানের মৃত্যুতে বেদনার কথা জানিয়েছেন ওমানপ্রবাসী বাবা, যিনি ছেলেকে ছুঁয়ে দেখার আগেই তাকে হারিয়ে ফেলেছেন।",
       "source": "Prothom Alo",
@@ -68,6 +148,14 @@
       "published": "2026-12-17T19:54:10+00:00"
     },
     {
+      "title": "Comics to the rescue: The antidote for a post-literate world?",
+      "link": "https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world",
+      "summary": "Last show of 2026. One of the recurrent themes of this year... how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with fellow human beings, even the way we tell stories.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T19:45:28+00:00"
+    },
+    {
       "title": "Iran attacks most tankers in single day since start of war",
       "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
       "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
@@ -94,7 +182,7 @@
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-17T19:29:17+00:00"
@@ -162,6 +250,14 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T18:49:26+00:00"
+    },
+    {
+      "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+      "link": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
+      "summary": "",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T18:49:19+00:00"
     },
     {
       "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
@@ -404,6 +500,14 @@
       "published": "2026-12-17T17:05:04+00:00"
     },
     {
+      "title": "Banksy: New artwork unveiled in Wales",
+      "link": "https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales",
+      "summary": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a smiley face tangled in power lines.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T17:03:32+00:00"
+    },
+    {
       "title": "ব্রিটিশ পার্লামেন্টে আয়োজিত ব্রিফিং: রোহিঙ্গাদের সহায়তায় অর্থায়ন কমায় উদ্বেগ",
       "link": "https://www.prothomalo.com/bangladesh/3fr7aqzmdw",
       "summary": "বাংলাদেশে আশ্রয় নেওয়া রোহিঙ্গাদের মানবিক সহায়তায় অর্থায়ন কমছে। ২০২৭ সালের এপ্রিলের পরও শরণার্থীশিবিরগুলোয় সহায়তা অব্যাহত রাখার আহ্বান জানিয়েছেন ব্রিটিশ পার্লামেন্টের সদস্যরা।",
@@ -452,28 +556,12 @@
       "published": "2026-12-17T16:50:34+00:00"
     },
     {
-      "title": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে ও অন্যান্য খবর",
-      "link": "https://www.prothomalo.com/video/bangladesh/8fejdz7r1l",
-      "summary": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে বলে জানিয়েছেন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির। এ ছাড়া দিনের গুরুত্বপূর্ণ খবর শুনুন অডিও সংবাদে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:45:00+00:00"
-    },
-    {
       "title": "‘আসাম এখন দ্বিতীয় ফিলিস্তিন’, বিধায়কের মন্তব্যে ভারতে তোলপাড়",
       "link": "https://www.jagonews24.com/international/news/1191311",
       "summary": "আসামকে ‘দ্বিতীয় ফিলিস্তিন’ বলে মন্তব্য করেছেন কংগ্রেস বিধায়ক জুবায়ের আনাম মজুমদার। এ নিয়ে বিজেপি ও কংগ্রেসের মধ্যে শুরু হয়েছে পাল্টাপাল্টি বক্তব্য।",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T16:44:19+00:00"
-    },
-    {
-      "title": "শরীয়তপুরে পরিত্যক্ত ঘরে বিস্ফোরণে আহত তরুণ মারা গেছেন, জানাল পুলিশ",
-      "link": "https://www.prothomalo.com/bangladesh/district/6g576gi5bd",
-      "summary": "শরীয়তপুরের নড়িয়া উপজেলার একটি পরিত্যক্ত ঘরে বিস্ফোরণে আহত এক যুবকের মৃত্যু হয়েছে। গতকাল বুধবার রাতে ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় তিনি মারা যান।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:43:19+00:00"
     },
     {
       "title": "Landslide in Peru’s Andean region kills at least 13",
@@ -492,14 +580,6 @@
       "published": "2026-12-17T16:42:17+00:00"
     },
     {
-      "title": "তথ্য অধিকার আইন বিষয়ে এনজিওর তৎপরতা নিয়ে প্রধান তথ্য কমিশনারের ‘হতাশা’",
-      "link": "https://www.prothomalo.com/bangladesh/5noq0adxl0",
-      "summary": "তথ্য অধিকার আইন প্রণয়নে গুরুত্বপূর্ণ ভূমিকা রাখলেও আইনটির প্রচার ও বাস্তবায়নে বেসরকারি সংস্থাগুলোর (এনজিও) তৎপরতা যথেষ্ট নয় বলে মন্তব্য করেছেন প্রধান তথ্য কমিশনার অধ্যাপক নাহরিন ইসলাম খান। তথ্য অধিকার আইন সম্পর্কে মানুষকে সচেতন করতে এনজিওগুলোর অবদান মাত্র ২ শতাংশ—এ তথ্য তুলে ধরে হতাশা প্রকাশ করেছেন তিনি। নিজেদের প্রতিষ্ঠানে আইনের চর্চা বাড়ানোর পাশাপাশি সাধার",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:38:49+00:00"
-    },
-    {
       "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
@@ -508,12 +588,20 @@
       "published": "2026-12-17T16:38:34+00:00"
     },
     {
-      "title": "কাজী নজরুল ইসলামের জীবনী নিয়ে তৈরি হচ্ছে চলচ্চিত্র",
-      "link": "https://www.prothomalo.com/video/entertainment/dqg4x0ozt0",
-      "summary": "বিরতির পর আবারও জুটি বাঁধছেন শরিফুল রাজ–বিদ্যা সিনহা মিম। ‘নার্নিয়া’র দ্বিতীয় ট্রেলার ঘিরে বিতর্ক। দেশ–বিদেশের বিনোদনের খবর দেখুন শোবিজ নিউজে…",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:35:00+00:00"
+      "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
+      "link": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
+      "summary": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood in Paris, given local businesses an unexpected boost and become an incredible soft power tool for Fran",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T16:38:27+00:00"
+    },
+    {
+      "title": "France scraps legal obligation for married couples to have sex",
+      "link": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
+      "summary": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other. The move follows pressure from human rights organisations after some French courts have granted divorces on the basis of a spouse refusing to have sex.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T16:37:33+00:00"
     },
     {
       "title": "গেমিংয়ের জন্য স্মার্টফোনে নতুন প্রযুক্তি আনল রিয়েলমি",
@@ -524,28 +612,12 @@
       "published": "2026-12-17T16:28:58+00:00"
     },
     {
-      "title": "আফগান যুদ্ধের বৈধতা নিয়ে সতর্ক করা হয়েছিল টনি ব্লেয়ারকে, কী ছিল তাঁর প্রতিক্রিয়া",
-      "link": "https://www.prothomalo.com/world/europe/p6wd6c831g",
-      "summary": "যুক্তরাষ্ট্রে ২০০১ সালের ১১ সেপ্টেম্বর সন্ত্রাসী হামলার পর আফগানিস্তানের তালেবান সরকারের বিরুদ্ধে যুক্তরাষ্ট্রের নেতৃত্বে সামরিক অভিযান শুরু হয়েছিল। এতে অন্যান্য দেশের মধ্যে যুক্তরাজ্যও অংশ নিয়েছিল। এ যুদ্ধে অংশ নেওয়া নিয়ে তৎকালীন ব্রিটিশ প্রধানমন্ত্রী টনি ব্লেয়ারকে দেশটির সরকারি আইনজীবীরা সতর্ক করেছিলেন। বলেছিলেন, এ সামরিক অভিযানে অংশ নেওয়া সম্ভবত আইনসম্মত ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:28:27+00:00"
-    },
-    {
       "title": "Democrats vow to override Trump’s veto of Epstein files bill",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
       "summary": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-17T16:27:32+00:00"
-    },
-    {
-      "title": "জিম্মি বিজিবি সদস্যের ভিডিও বার্তা দেখে স্বামীকে ফেরত চাওয়ার আকুতি স্ত্রীর",
-      "link": "https://www.prothomalo.com/video/bangladesh/bfepn7fnpc",
-      "summary": "কেএনএফের হাতে জিম্মি বিজিবি সদস্য মোফাজ্জল হোসেনের ভিডিও বার্তায় পরিবারে স্বস্তি ফিরলেও দ্রুত তাঁকে সুস্থ অবস্থায় ফেরানোর জন্য সরকারের কাছে আকুতি জানিয়েছেন স্ত্রী ও স্বজনেরা। বিস্তারিত ভিডিও প্রতিবেদনে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:20:00+00:00"
     },
     {
       "title": "Former Kosovo prime minister slaps lawmaker in parliament",
@@ -566,10 +638,18 @@
     {
       "title": "কেএনএফ প্রধান নাথান বমসহ ৩৯ জনের বিরুদ্ধে মামলা",
       "link": "https://www.jagonews24.com/country/news/1191308",
-      "summary": "রাঙ্গামাটির বিলাইছড়ি উপজেলার হাতিছড়া সীমান্তে সেনাবাহিনী ও বিজিবি সদস্যদের ওপর হামলা, হত্যা ও অপহরণের ঘটনায় পৃথক দুটি মামলা হয়েছে...",
+      "summary": "কেএনএফ প্রধান নাথান বমসহ ৩৯ জনের বিরুদ্ধে মামলা",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T16:01:13+00:00"
+    },
+    {
+      "title": "France ends legal obligation for married couples to have sex",
+      "link": "https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex",
+      "summary": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legislative change follows a ruling by the European Court of Human Rights, which found France in violation of fundamental rights by recognising ",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:56:53+00:00"
     },
     {
       "title": "ঈদে ফিরছে রাজ-মিম জুটি, চার বছর পর ‘জীবন অপেরা’",
@@ -588,6 +668,14 @@
       "published": "2026-12-17T15:55:52+00:00"
     },
     {
+      "title": "Trump claims will veto Epstein bill 'again and again'",
+      "link": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+      "summary": "US President Donald Trump claimed he would veto a bill forcing the release of more Jeffrey Epstein files \"again and again\" if Congress overrides his veto Thursday, despite not having the constitutional power to do so. Lawmakers have said they will vote on overriding Trump's announcement minutes before a midnight deadline that he was using his presidential po",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:54:53+00:00"
+    },
+    {
       "title": "চট্টগ্রাম বন্দরকে ‘জিরো অবজারভেশন’ স্বীকৃতি দিলো আইপিএস",
       "link": "https://www.jagonews24.com/economy/news/1191306",
       "summary": "চট্টগ্রাম বন্দরকে ‘জিরো অবজারভেশন’ স্বীকৃতি দিলো আইপিএস",
@@ -604,12 +692,76 @@
       "published": "2026-12-17T15:54:00+00:00"
     },
     {
+      "title": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+      "link": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
+      "summary": "A former Ugandan army commander was arrested on Tuesday on charges of subversion and other crimes against the state, the military said, in the latest crackdown on opposition figures. Prominent opposition leader Gregory Mugisha Muntu challenged long-serving President Yoweri Museveni in the 2021 and 2026 elections. He served as army commander from 1989 to 1998",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:53:31+00:00"
+    },
+    {
+      "title": "Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says",
+      "link": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+      "summary": "The US Justice Department will \"very soon\" indict Alice Huang, the Chinese businesswoman at the heart of the Nvidia scandal, Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday. Beijing has denied claims that Alice Huang, who had an affair with Nvidia CEO Jensen Huang, is a Chinese spy.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:53:04+00:00"
+    },
+    {
+      "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+      "link": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+      "summary": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding an already difficult situation. Fighters from the FRN group – formerly known as the M23 – have advanced to within a few kilometres of the town of Uvira. FRANCE 24's team on the gr",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:51:49+00:00"
+    },
+    {
       "title": "অপহরণের ১৪ দিন পর শিশু মাহিদের খোঁজ মিলল রান্নাঘরের গর্তে",
       "link": "https://www.jagonews24.com/country/news/1191305",
       "summary": "অপহরণের ১৪ দিন পর শিশু মাহিদের খোঁজ মিলল রান্নাঘরের গর্তে",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T15:50:47+00:00"
+    },
+    {
+      "title": "Dakar 2026: Workers claim unpaid wages after African Olympic event",
+      "link": "https://www.france24.com/en/video/20261217-dakar-2026-workers-claim-unpaid-wages-after-african-olympic-event",
+      "summary": "Dakar 2026 may be over, but for hundreds of people who helped organise Africa's first-ever Olympic event, the story is far from over. Around 700 workers say they are still waiting to receive their November salaries and end-of-contract benefits. In a petition that gathered more than 1,600 signatures in just 24 hours, they are urging the organising committee t",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:50:00+00:00"
+    },
+    {
+      "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+      "link": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+      "summary": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national security. Lutnick, the former head of investment bank Cantor Fitzgerald and a close associate of US President Donald Trump, has come under fire in the wake of the affair. Watch ou",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:48:53+00:00"
+    },
+    {
+      "title": "'Kinky Boots' adapter Julien Baptist: 'We can be together even though we're different'",
+      "link": "https://www.france24.com/en/tv-shows/perspective/20261217-kinky-boots-adapter-julien-baptist-we-can-be-together-even-though-we-re-different",
+      "summary": "The man who adapted the worldwide musical hit \"Kinky Boots\" into French has told FRANCE 24 that the story shows we can be together even though we’re different. The musical tells the story of a man who inherits a shoe factory, and after meeting a drag queen turns it into a factory making shoes for drag queens. The show has won six Tony Awards since it first a",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:48:49+00:00"
+    },
+    {
+      "title": "Top French court sets stage for Le Pen appeal ruling before election",
+      "link": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
+      "summary": "France's highest court on Wednesday dismissed the constitutional challenges brought in far-right leader Marine Le Pen's embezzlement case, ​paving the way ‌for it to rule on her appeal before the country's two-round presidential ⁠election in 2027. Polls show Le Pen leading the race to the Elysee. She was first convicted in March 2025, when a Paris court rule",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:47:29+00:00"
+    },
+    {
+      "title": "Vincent Bolloré corruption trial: French billionaire's defence denies \"all allegations\"",
+      "link": "https://www.france24.com/en/video/20261217-vincent-bollor%C3%A9-corruption-trial-french-billionaire-s-defence-denies-all-allegations",
+      "summary": "French billionaire Vincent Bolloré Thursday denied \"all the allegations\" against him in his first remarks on trial accused of bribing Togo's leader in exchange for port contracts. The 74-year-old conservative tycoon faces up to 10 years in prison in the case. FRANCE 24’s Luke Shrago reports from the court in Paris.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:44:02+00:00"
     },
     {
       "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
@@ -650,158 +802,6 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T15:36:39+00:00"
-    },
-    {
-      "title": "যশোরে কাল থেকে শুরু তিন দিনের ‘যাত্রা উৎসব’",
-      "link": "https://www.jagonews24.com/country/news/1191300",
-      "summary": "যশোরে কাল থেকে শুরু তিন দিনের ‘যাত্রা উৎসব’",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:31:12+00:00"
-    },
-    {
-      "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-      "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-      "summary": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-17T15:30:49+00:00"
-    },
-    {
-      "title": "রেলের জন্য কেনা হবে ২০০ কোচ, চার প্রকল্পে ১০০০০ কোটি টাকা দিচ্ছে এডিবি",
-      "link": "https://www.jagonews24.com/economy/news/1191299",
-      "summary": "রেলের জন্য কেনা হবে ২০০ কোচ, চার প্রকল্পে ১০০০০ কোটি টাকা দিচ্ছে এডিবি",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:30:09+00:00"
-    },
-    {
-      "title": "পুনঃভর্তি ফি বন্ধের দাবিতে কুমিল্লা শিক্ষাবোর্ডের সামনে অনশন",
-      "link": "https://www.jagonews24.com/campus/news/1191298",
-      "summary": "পুনঃভর্তি ফি বন্ধের দাবিতে কুমিল্লা শিক্ষাবোর্ডের সামনে অনশন",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:24:19+00:00"
-    },
-    {
-      "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-      "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-17T15:24:00+00:00"
-    },
-    {
-      "title": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
-      "link": "https://www.jagonews24.com/national/news/1191297",
-      "summary": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:21:22+00:00"
-    },
-    {
-      "title": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
-      "link": "https://www.jagonews24.com/country/news/1191296",
-      "summary": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:18:16+00:00"
-    },
-    {
-      "title": "Peruvians target German energy giant in new climate lawsuit",
-      "link": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "A group of Andean villagers have filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-17T15:14:00+00:00"
-    },
-    {
-      "title": "আসামে উচ্ছেদ অভিযানে ঘরবাড়ি হারিয়ে মানবেতর জীবন কাটাচ্ছে হাজারও মুসলিম",
-      "link": "https://www.jagonews24.com/international/news/1191295",
-      "summary": "আসামে উচ্ছেদ অভিযানে ঘরবাড়ি হারিয়ে মানবেতর জীবন কাটাচ্ছে হাজারও মুসলিম",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:10:27+00:00"
-    },
-    {
-      "title": "কার্যক্রম নিষিদ্ধ আ.লীগের হামলায় ৩ পুলিশ সদস্য আহত",
-      "link": "https://www.jagonews24.com/country/news/1191294",
-      "summary": "কার্যক্রম নিষিদ্ধ আ.লীগের হামলায় ৩ পুলিশ সদস্য আহত",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:08:45+00:00"
-    },
-    {
-      "title": "বড়পর্দায় আসছেন সুহানা, বন্ধুকে নিয়ে যা বললেন অনন্যা",
-      "link": "https://www.jagonews24.com/entertainment/bollywood/1191293",
-      "summary": "বড়পর্দায় আসছেন সুহানা, বন্ধুকে নিয়ে যা বললেন অনন্যা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:06:38+00:00"
-    },
-    {
-      "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-      "summary": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-17T14:57:21+00:00"
-    },
-    {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-17T14:55:05+00:00"
-    },
-    {
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-17T14:54:00+00:00"
-    },
-    {
-      "title": "US Air Force officer first to be discharged for opposing Iran war",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-      "summary": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-17T14:47:50+00:00"
-    },
-    {
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-17T14:42:20+00:00"
-    },
-    {
-      "title": "Kataib Hezbollah fighters leave central Iraq after order",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-      "summary": "Kataib Hezbollah fighters leave central Iraq after order",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-17T14:31:47+00:00"
-    },
-    {
-      "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
-      "link": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-17T14:28:00+00:00"
-    },
-    {
-      "title": "India's energy security faces major test amid Middle East conflict",
-      "link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
-      "source": "DW",
-      "category": "World",
-      "published": "2026-12-17T14:27:00+00:00"
     }
   ],
   "sourceErrors": [
@@ -809,8 +809,7 @@
     "bdnews24.com: not well-formed (invalid token): line 8, column 46",
     "Bangla News 24: HTTP Error 403: Forbidden",
     "Jugantor: HTTP Error 403: Forbidden",
-    "Kaler Kantho: HTTP Error 403: Forbidden",
-    "France 24: not well-formed (invalid token): line 10, column 92"
+    "Kaler Kantho: HTTP Error 403: Forbidden"
   ],
   "notice": "Headlines and short summaries are from publisher feeds. Open the publisher link for the full article."
 }
