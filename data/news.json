@@ -1,8 +1,40 @@
 {
-  "updatedAt": "2026-12-17T21:03:46.764727+00:00",
+  "updatedAt": "2026-12-17T21:58:19.177090+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-17T21:51:52+00:00"
+    },
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-17T21:20:29+00:00"
+    },
+    {
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T21:18:33+00:00"
+    },
+    {
+      "title": "কুলাউড়ায় নিখোঁজের চারদিন পর ডোবায় মিলল কিশোরের মরদেহ",
+      "link": "https://www.jagonews24.com/country/news/1191324",
+      "summary": "মৌলভীবাজারের কুলাউড়ায় নিখোঁজের চারদিন পর হাকালুকি হাওরপারের একটি ডোবা থেকে দেলোয়ার হোসেন (১৩) নামে এক কিশোরের মরদেহ উদ্ধার করেছে পুলিশ।",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T21:08:15+00:00"
+    },
     {
       "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
       "link": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
@@ -10,6 +42,30 @@
       "source": "France 24",
       "category": "World",
       "published": "2026-12-17T20:51:33+00:00"
+    },
+    {
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-17T20:51:07+00:00"
+    },
+    {
+      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T20:44:18+00:00"
+    },
+    {
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T20:39:15+00:00"
     },
     {
       "title": "বই নিয়ে তারুণ্যের উৎসব",
@@ -44,17 +100,17 @@
       "published": "2026-12-17T20:27:04+00:00"
     },
     {
-      "title": "India and the EU sign landmark free trade agreement",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-      "summary": "Deal will eventually affect billions of dollars in goods.",
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-17T20:26:51+00:00"
     },
     {
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-      "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+      "title": "India and the EU sign landmark free trade agreement",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+      "summary": "Deal will eventually affect billions of dollars in goods.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-17T20:26:51+00:00"
@@ -180,14 +236,6 @@
       "published": "2026-12-17T19:32:00+00:00"
     },
     {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-17T19:29:17+00:00"
-    },
-    {
       "title": "সাবেক সচিব আবু আলম মোহাম্মদ শহীদ খানকে ধরে নিয়ে পুলিশে দিলেন যুবদলের কর্মীরা",
       "link": "https://www.prothomalo.com/bangladesh/crime/6ud9bvmkmf",
       "summary": "একটি ভিডিওতে দেখা গেছে, যুবদলের একদল কর্মী আবু আলম শহীদ খানকে দেশ টিভির কার্যালয়ের সিঁড়ি দিয়ে রাস্তায় নামিয়ে আনছেন।",
@@ -230,7 +278,7 @@
     {
       "title": "US Congress overrides Trump's veto of Epstein files bill",
       "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
-      "summary": "The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
+      "summary": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
       "source": "DW",
       "category": "World",
       "published": "2026-12-17T19:15:00+00:00"
@@ -372,22 +420,6 @@
       "published": "2026-12-17T17:55:56+00:00"
     },
     {
-      "title": "বিমানবন্দরের তৃতীয় টার্মিনালে বাংলাদেশ বিমানের প্রথম দুটি ফ্লাইটের অবতরণ",
-      "link": "https://www.prothomalo.com/video/bangladesh/fvu00pobmk",
-      "summary": "হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনালে প্রথমবারের মতো অবতরণ করেছে বিমান বাংলাদেশ এয়ারলাইনসের দুটি আন্তর্জাতিক ফ্লাইট। নতুন টার্মিনালের পরিবেশ ও সেবায় সন্তুষ্টি জানিয়েছেন যাত্রীরা।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:49:02+00:00"
-    },
-    {
-      "title": "বিশ্ববিদ্যালয়ে লিঙ্গপরিচয়ের কারণে বৈষম্য ও হয়রানির প্রতিকার চাইল শিক্ষক নেটওয়ার্ক",
-      "link": "https://www.prothomalo.com/bangladesh/2gfhagi52j",
-      "summary": "লিঙ্গপরিচয়ের ভিত্তিতে বিশ্ববিদ্যালয় শিক্ষার্থীদের বৈষম্য ও সংঘবদ্ধ জনতার সহিংসতার শিকার হওয়াসহ বিভিন্ন অভিযোগের বিবরণ তুলে ধরে উদ্বেগ জানিয়েছে শিক্ষক নেটওয়ার্ক। এসব ঘটনায় যথেচ্ছ শাস্তিমূলক ব্যবস্থা থেকে সুরক্ষা দিতে বিশ্ববিদ্যালয়গুলোর বিদ্যমান প্রাতিষ্ঠানিক ব্যবস্থার কার্যকারিতা বাড়াতে কর্মপরিকল্পনাও তুলে ধরেছে বিশ্ববিদ্যালয় পর্যায়ের শিক্ষকদের একাংশের এই স",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:48:28+00:00"
-    },
-    {
       "title": "Nigeria hit by nationwide blackouts after power grid collapse",
       "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
       "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
@@ -412,36 +444,12 @@
       "published": "2026-12-17T17:37:09+00:00"
     },
     {
-      "title": "আংকারায় বিজয় দিবস এবং আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস ২০২৬ পালিত",
-      "link": "https://nagorik.prothomalo.com/durporobash/5hvnlq8g1k",
-      "summary": "যথাযোগ্য মর্যাদা, ভাবগাম্ভীর্য ও উৎসবমুখর পরিবেশে বাংলাদেশ দূতাবাস, আংকারায় ‘মহান বিজয় দিবস’ এবং ‘আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস ২০২৬’ পালন করা হয়েছে। এ উপলক্ষে দূতাবাসের উদ্যোগে দুই পর্বে বিশেষ কর্মসূচির আয়োজন করা হয়। ১৬ ডিসেম্বর ২০২৬ তারিখ সকালে দূতাবাস প্রাঙ্গণে পতাকা মঞ্চে জাতীয় পতাকা উত্তোলন কর্মসূচি পালিত হয়। রাষ্ট্রদূত এম. আমানুল হক পতা",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:31:54+00:00"
-    },
-    {
       "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলি",
       "link": "https://www.jagonews24.com/country/news/1191314",
       "summary": "মেহেরপুরের রংমহল সীমান্তে বাংলাদেশি ভূখণ্ডে ভারতীয় ড্রোনের উপস্থিতি দেখা যায়। বিজিবির এক রাউন্ড গুলির পর সেটি ভারতে ফিরে যায়।",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T17:31:46+00:00"
-    },
-    {
-      "title": "ইউরোপে প্রায় ১০ লাখ বাংলাদেশি, কোন দেশে কতজন",
-      "link": "https://www.prothomalo.com/business/economics/8iwanhykpp",
-      "summary": "ইউরোপের বিভিন্ন দেশে বসবাস করেন প্রায় ১০ লাখ বাংলাদেশি। তাঁদের মধ্যে সবচেয়ে বেশি বাংলাদেশির বসবাস যুক্তরাজ্যে। এর পরেই রয়েছে ইতালি। ইউরোপে বসবাসরত বাংলাদেশিদের প্রায় ৮৮ শতাংশই রয়েছেন এই দুই দেশে। আন্তর্জাতিক অভিবাসন সংস্থার (আইওএম) এক প্রতিবেদনে এসব তথ্য উঠে এসেছে। ‘ন্যাশনালস ফ্রম বাংলাদেশ ইন ইউরোপ: ২০২৫ স্ন্যাপশট’ শীর্ষক প্রতিবেদনটি প্রকাশিত হয়েছে গত ১০ সেপ",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:30:00+00:00"
-    },
-    {
-      "title": "আট বছর পর ফিরছে সেই উন্মাদনা, ‘অ্যাভেঞ্জার্স’ নিয়ে ভক্তদের মাতামাতি",
-      "link": "https://www.prothomalo.com/video/entertainment/k3lo5qsi00",
-      "summary": "",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:25:52+00:00"
     },
     {
       "title": "বেনামি কোম্পানির মালিকানা গোপন ঠেকাতে উন্মুক্ত রেজিস্টার চায় টিআইবি",
@@ -460,44 +468,12 @@
       "published": "2026-12-17T17:18:00+00:00"
     },
     {
-      "title": "দর্শকের হাসির আড়ালে থাকা জনি লিভারের সংগ্রামী জীবন",
-      "link": "https://www.prothomalo.com/video/entertainment/n55id21kb3",
-      "summary": "রাস্তার কলম বিক্রেতা থেকে বলিউডের হাসির সম্রাট জনি লিভারের ৫০ বছরের যাত্রা। প্রতিভা ও অধ্যবসায়ের মিশেলে কীভাবে কোটি মানুষের মুখে হাসি ফোটানোর কারিগর হয়ে ওঠেন জনি? বিস্তারিত ভিডিওতে..",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:15:00+00:00"
-    },
-    {
       "title": "Germany: Former transport minister sentenced for deceiving parliament",
       "link": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-xml-mrss",
       "summary": "Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.",
       "source": "DW",
       "category": "World",
       "published": "2026-12-17T17:14:00+00:00"
-    },
-    {
-      "title": "আশুলিয়ায় জাতীয় যুবশক্তির নেতা রিফাত রশিদের বাড়িতে অগ্নিসংযোগ",
-      "link": "https://www.prothomalo.com/bangladesh/district/n7xm6fyymi",
-      "summary": "গতকাল বুধবার দিবাগত রাত পৌনে ১২টার দিকে আশুলিয়ার গৌরীপুর এলাকায় ওই নেতার বাড়িতে এ ঘটনা ঘটে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:13:40+00:00"
-    },
-    {
-      "title": "এখন আর কাউকে গুম ও বিচারবহির্ভূত হত্যার ভয়ে থাকতে হয় না: রিজভী",
-      "link": "https://www.prothomalo.com/politics/iosf818ghw",
-      "summary": "দেশে এখন আর কাউকে গুম ও বিচারবহির্ভূত হত্যার ভয় নিয়ে চলাফেরা করতে হয় না বলে দাবি করেছেন বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী। তিনি বলেন, মানুষ এখন স্বাধীনভাবে চলাফেরা ও মতপ্রকাশ করতে পারছে। ফ্যাসিবাদের শাসনামলে গুম, খুন ও নির্যাতনের মাধ্যমে মানুষের এই অধিকার কেড়ে নেওয়া হয়েছিল। রাজধানীর নয়াপল্টনে বৃহস্পতিবার বিএনপির কেন্দ্রীয় কার্যালয়ের সামনে আয়োজিত বি",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:11:40+00:00"
-    },
-    {
-      "title": "শেখ হাসিনা দেশে এলে মৃত্যুদণ্ডের রায় কার্যকর করা ছাড়া উপায় দেখি না: চিফ প্রসিকিউটর",
-      "link": "https://www.prothomalo.com/video/bangladesh/xlw2bwqyd2",
-      "summary": "শেখ হাসিনা দেশে এলে মৃত্যুদণ্ডের রায় কার্যকর করা ছাড়া উপায় দেখেন না বলে মন্তব্য করেছেন আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের চিফ প্রসিকিউটর আমিনুল ইসলাম। বিস্তারিত ভিডিওতে...",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:05:04+00:00"
     },
     {
       "title": "Banksy: New artwork unveiled in Wales",
@@ -508,30 +484,6 @@
       "published": "2026-12-17T17:03:32+00:00"
     },
     {
-      "title": "ব্রিটিশ পার্লামেন্টে আয়োজিত ব্রিফিং: রোহিঙ্গাদের সহায়তায় অর্থায়ন কমায় উদ্বেগ",
-      "link": "https://www.prothomalo.com/bangladesh/3fr7aqzmdw",
-      "summary": "বাংলাদেশে আশ্রয় নেওয়া রোহিঙ্গাদের মানবিক সহায়তায় অর্থায়ন কমছে। ২০২৭ সালের এপ্রিলের পরও শরণার্থীশিবিরগুলোয় সহায়তা অব্যাহত রাখার আহ্বান জানিয়েছেন ব্রিটিশ পার্লামেন্টের সদস্যরা।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:59:24+00:00"
-    },
-    {
-      "title": "থানা ঘেরাওয়ের চেষ্টা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের, সাউন্ড গ্রেনেড ছুড়ে ছত্রভঙ্গ করল আইনশৃঙ্খলা বাহিনী",
-      "link": "https://www.prothomalo.com/bangladesh/district/xmu3s3d90d",
-      "summary": "আজ বৃহস্পতিবার সন্ধ্যার পর শুরু হওয়া ঘণ্টাব্যাপী এই সংঘর্ষে পুলিশের পাঁচ সদস্যসহ অন্তত ৩৫ জন আহত হয়েছেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:58:17+00:00"
-    },
-    {
-      "title": "বিদেশে বাংলাদেশি মিশনে কর্মরতদের জরুরি দেশে ফেরার সুবিধা নিয়ে নতুন নির্দেশনা",
-      "link": "https://www.prothomalo.com/business/economics/jtj0p9vo9b",
-      "summary": "বিদেশে বাংলাদেশের দূতাবাস ও মিশনে কর্মরত সরকারি কর্মকর্তা-কর্মচারীদের পরিবারের নিকটাত্মীয়ের মৃত্যু হলে ‘ইমার্জেন্সি রিটার্ন প্যাসেজ’ বা জরুরি ভিত্তিতে দেশে আসা ও কর্মস্থলে ফিরে যাওয়ার সুবিধা ঘোষণা করা হয়েছে। এ সুবিধা বিসিএস (পররাষ্ট্র) ক্যাডারের কর্মকর্তারা চাকরিজীবনে দুবার এবং অন্য ক্যাডারের কর্মকর্তা-কর্মচারীরা একবার পাবেন। এ বিষয়ে ১৩ ডিসেম্বর নতুন প্রজ্ঞা",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T16:58:00+00:00"
-    },
-    {
       "title": "নরকিয়ার গতিতে শেষ বিকেলে ইংল্যান্ডের ধস, একাই ৬ উইকেট",
       "link": "https://www.jagonews24.com/sports/cricket/1191312",
       "summary": "দিনের শুরুতে বিনা উইকেটে ১৭৩ রান তুলে দাপট দেখাচ্ছিল ইংল্যান্ড। ওভারপ্রতি চার রানের বেশি গতিতে এগিয়ে যাচ্ছিল দলটি। কিন্তু দিনের শেষ ভাগে পুরোপুরি ভেঙে পড়ে ইংলিশ ব্যাটিং লাইনআপ...",
@@ -540,7 +492,7 @@
       "published": "2026-12-17T16:53:42+00:00"
     },
     {
-      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
       "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
       "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
       "source": "Al Jazeera",
@@ -630,7 +582,7 @@
     {
       "title": "বিষ প্রয়োগে ইউক্রেনীয় সেনাদের হত্যা করতে কিশোরীদের ব্যবহার করছে রাশিয়া",
       "link": "https://www.jagonews24.com/international/news/1191309",
-      "summary": "ইউক্রেনের পুলিশ দাবি করেছে, সামাজিক যোগাযোগমাধ্যম ও ডেটিং অ্যাপের মাধ্যমে অপ্রাপ্তবয়স্ক মেয়েদের সঙ্গে ঘনিষ্ঠ সম্পর্ক তৈরি করার পরে তাদের দিয়ে ইউক্রেনীয় সেনাদের পানীয়তে বিষ মিশিয়ে হত্যার পরিকল্পনা বাস্তবায়ন করা হচ্ছে...",
+      "summary": "বিষ প্রয়োগে ইউক্রেনীয় সেনাদের হত্যা করতে কিশোরীদের ব্যবহার করছে রাশিয়া",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T16:02:21+00:00"
@@ -764,14 +716,6 @@
       "published": "2026-12-17T15:44:02+00:00"
     },
     {
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-      "summary": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-17T15:43:36+00:00"
-    },
-    {
       "title": "আইএসআইএসসির অধীনে প্রশিক্ষণ পেলেন ৭৭ হাজারের বেশি মানুষ, ৫৪.৫% নারী",
       "link": "https://www.jagonews24.com/education/news/1191304",
       "summary": "আইএসআইএসসির অধীনে প্রশিক্ষণ পেলেন ৭৭ হাজারের বেশি মানুষ, ৫৪.৫% নারী",
@@ -802,6 +746,62 @@
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T15:36:39+00:00"
+    },
+    {
+      "title": "Harry Potter returns, Emily in Paris bows out: The TV shows to watch this holiday season",
+      "link": "https://www.france24.com/en/tv-shows/arts24/20261217-harry-potter-returns-emily-in-paris-bows-out-the-tv-shows-to-watch-this-holiday-season",
+      "summary": "TV critic Dheepthika Laurent speaks to Eve Jackson about the must-watch series to add to your holiday viewing list, including the major new adaptation of \"Harry Potter\" on HBO Max and the final season of \"Emily in Paris\".",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T15:36:21+00:00"
+    },
+    {
+      "title": "যশোরে কাল থেকে শুরু তিন দিনের ‘যাত্রা উৎসব’",
+      "link": "https://www.jagonews24.com/country/news/1191300",
+      "summary": "যশোরে কাল থেকে শুরু তিন দিনের ‘যাত্রা উৎসব’",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T15:31:12+00:00"
+    },
+    {
+      "title": "রেলের জন্য কেনা হবে ২০০ কোচ, চার প্রকল্পে ১০০০০ কোটি টাকা দিচ্ছে এডিবি",
+      "link": "https://www.jagonews24.com/economy/news/1191299",
+      "summary": "রেলের জন্য কেনা হবে ২০০ কোচ, চার প্রকল্পে ১০০০০ কোটি টাকা দিচ্ছে এডিবি",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T15:30:09+00:00"
+    },
+    {
+      "title": "পুনঃভর্তি ফি বন্ধের দাবিতে কুমিল্লা শিক্ষাবোর্ডের সামনে অনশন",
+      "link": "https://www.jagonews24.com/campus/news/1191298",
+      "summary": "পুনঃভর্তি ফি বন্ধের দাবিতে কুমিল্লা শিক্ষাবোর্ডের সামনে অনশন",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T15:24:19+00:00"
+    },
+    {
+      "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
+      "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-17T15:24:00+00:00"
+    },
+    {
+      "title": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
+      "link": "https://www.jagonews24.com/national/news/1191297",
+      "summary": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T15:21:22+00:00"
+    },
+    {
+      "title": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
+      "link": "https://www.jagonews24.com/country/news/1191296",
+      "summary": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T15:18:16+00:00"
     }
   ],
   "sourceErrors": [
