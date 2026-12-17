@@ -1,18 +1,82 @@
 {
-  "updatedAt": "2026-12-17T21:58:19.177090+00:00",
+  "updatedAt": "2026-12-17T22:26:28.666594+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Spanish police raid Vox headquarters in EU fraud investigation",
+      "link": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+      "summary": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T22:24:15+00:00"
+    },
     {
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "source": "BBC News",
       "category": "World",
-      "published": "2026-12-17T21:51:52+00:00"
+      "published": "2026-12-17T22:21:37+00:00"
     },
     {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T22:16:29+00:00"
+    },
+    {
+      "title": "Lutnick grilled in US Senate over Nvidia scandal",
+      "link": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+      "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over i",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T22:15:35+00:00"
+    },
+    {
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-17T22:13:02+00:00"
+    },
+    {
+      "title": "ফরিদপুরে আতঙ্ক, হেলিকপ্টার উড়তে দেখেই ৯৯৯-এ তরুণীর ফোন",
+      "link": "https://www.jagonews24.com/country/news/1191325",
+      "summary": "ফরিদপুরের সদরপুরে বিস্ফোরণে কিশোর নিহতের পাঁচদিন পর গ্রামে হেলিকপ্টার উড়তে দেখে আতঙ্কিত এক তরুণী ৯৯৯-এ ফোন করেছেন।",
+      "source": "Jago News 24",
+      "category": "Bangladesh",
+      "published": "2026-12-17T22:00:00+00:00"
+    },
+    {
+      "title": "US Congress override veto of Epstein bill",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+      "summary": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files. In a surprise move, Trump vetoed the legislation just before midnight last night, arguing that the ",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T21:59:01+00:00"
+    },
+    {
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-17T21:46:18+00:00"
+    },
+    {
+      "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+      "link": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
+      "summary": "In tonight's edition, thousands of Tunisians protest against their country's economic stagnation as they also mark the 16th anniversary of the start of the Arab Spring. Also, lawmakers have called for an audit of Chinese-owned wholesale and retail operations in Nigeria. And centuries-old Guinean manuscripts are at the centre of a growing debate over who owns",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-17T21:24:19+00:00"
+    },
+    {
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
       "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "source": "BBC News",
@@ -100,17 +164,17 @@
       "published": "2026-12-17T20:27:04+00:00"
     },
     {
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-      "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+      "title": "India and the EU sign landmark free trade agreement",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+      "summary": "Deal will eventually affect billions of dollars in goods.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-17T20:26:51+00:00"
     },
     {
-      "title": "India and the EU sign landmark free trade agreement",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-      "summary": "Deal will eventually affect billions of dollars in goods.",
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-17T20:26:51+00:00"
@@ -396,44 +460,12 @@
       "published": "2026-12-17T18:07:19+00:00"
     },
     {
-      "title": "চাকরির পাশাপাশি এআই নিয়ে মাস্টার্স ঢাকা বিশ্ববিদ্যালয়ে, খরচ ৩ লাখ ১৪ হাজারে",
-      "link": "https://www.prothomalo.com/education/admission/okdral2hce",
-      "summary": "কৃত্রিম বুদ্ধিমত্তা বা এআইয়ের ব্যবহার এখন দ্রুত বাড়ছে। ব্যাংক, টেলিযোগাযোগ, সফটওয়্যার, স্বাস্থ্যসেবা ও সরকারি সেবাসহ প্রায় সব খাতেই এর প্রয়োগ বাড়ছে। বদলে যাচ্ছে কাজের ধরনও। যাঁরা চাকরি করছেন, তাঁদের অনেকের সামনেই প্রশ্ন—কাজের পাশাপাশি কীভাবে এআই ও ডেটা বিষয়ে উচ্চশিক্ষা নেওয়া সম্ভব? এই সুযোগ তৈরি করেছে ঢাকা বিশ্ববিদ্যালয়ের কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ার",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T18:06:56+00:00"
-    },
-    {
-      "title": "‘উপহার প্রস্তুত করেছি’: যুক্তরাজ্যের বিভিন্ন মসজিদে ই-মেইলে হামলার হুমকি",
-      "link": "https://www.prothomalo.com/world/europe/lzbhndcf1g",
-      "summary": "মেইলে হুমকি দিয়ে লেখা হয়েছে, ‘আপনাদের জন্য নববর্ষের আগের রাতের উপহার প্রস্তুত করেছি।’",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T18:03:00+00:00"
-    },
-    {
-      "title": "‘পৃথিবীতে সবচেয়ে ভারী বস্তু হচ্ছে পিতার কাঁধে সন্তানের লাশ’",
-      "link": "https://www.prothomalo.com/bangladesh/district/38pywrq2sm",
-      "summary": "ফরিদপুরের সদরপুরে ধাতব বস্তুর আঘাতে নিহত শিশু ইয়ামিন ব্যাপারীর বাড়িতে গেছেন ফরিদপুর জেলা প্রশাসক মাজহারুল ইসলাম।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:55:56+00:00"
-    },
-    {
       "title": "Nigeria hit by nationwide blackouts after power grid collapse",
       "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
       "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-17T17:46:04+00:00"
-    },
-    {
-      "title": "মেহেরপুর সীমান্তে ভারত থেকে আসা ড্রোন লক্ষ্য করে বিজিবির গুলি",
-      "link": "https://www.prothomalo.com/bangladesh/district/uy6k32zjq4",
-      "summary": "গুলি ছোড়ার পরপরই ড্রোনটি ভারতের দিকে ফিরে যায় বলে জানিয়েছেন বিজিবির কর্মকর্তারা।মেহেরপুরের রংমহল সীমান্তের ১৩৬/৪ পিলারের কাছে আজ সন্ধ্যার পর এই ঘটনা ঘটে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-17T17:37:48+00:00"
     },
     {
       "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
@@ -558,26 +590,10 @@
     {
       "title": "গেমিংয়ের জন্য স্মার্টফোনে নতুন প্রযুক্তি আনল রিয়েলমি",
       "link": "https://www.jagonews24.com/technology/news/1191310",
-      "summary": "রিয়েলমি ১৭ আলট্রায় ১৮৫ এফপিএস গেমিং সুবিধা দিতে নতুন এইচএফপিএস প্রযুক্তি উন্মোচন করেছে রিয়েলমি। বিশ্বের ২০টি জনপ্রিয় গেমে মিলবে এ সুবিধা।",
+      "summary": "গেমিংয়ের জন্য স্মার্টফোনে নতুন প্রযুক্তি আনল রিয়েলমি",
       "source": "Jago News 24",
       "category": "Bangladesh",
       "published": "2026-12-17T16:28:58+00:00"
-    },
-    {
-      "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-      "summary": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-17T16:27:32+00:00"
-    },
-    {
-      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-      "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-17T16:16:57+00:00"
     },
     {
       "title": "বিষ প্রয়োগে ইউক্রেনীয় সেনাদের হত্যা করতে কিশোরীদের ব্যবহার করছে রাশিয়া",
@@ -786,22 +802,6 @@
       "source": "DW",
       "category": "World",
       "published": "2026-12-17T15:24:00+00:00"
-    },
-    {
-      "title": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
-      "link": "https://www.jagonews24.com/national/news/1191297",
-      "summary": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:21:22+00:00"
-    },
-    {
-      "title": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
-      "link": "https://www.jagonews24.com/country/news/1191296",
-      "summary": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
-      "source": "Jago News 24",
-      "category": "Bangladesh",
-      "published": "2026-12-17T15:18:16+00:00"
     }
   ],
   "sourceErrors": [
