@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-18T21:28:22.650727+00:00",
+  "updatedAt": "2026-12-18T21:59:20.592799+00:00",
   "count": 100,
   "sourcesChecked": 11,
   "items": [
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-18T21:45:15+00:00"
+    },
+    {
+      "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+      "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-18T21:38:49+00:00"
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+      "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+      "summary": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-18T21:37:37+00:00"
+    },
+    {
+      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+      "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-18T21:34:12+00:00"
+    },
+    {
+      "title": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
+      "link": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
+      "summary": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system.",
+      "source": "DW",
+      "category": "World",
+      "published": "2026-12-18T21:30:00+00:00"
+    },
+    {
+      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+      "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-18T21:29:35+00:00"
+    },
+    {
+      "title": "The World This Year. 2026 Wrapped. 2027 Foretold.",
+      "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold",
+      "summary": "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027.",
+      "source": "France 24",
+      "category": "World",
+      "published": "2026-12-18T21:27:08+00:00"
+    },
     {
       "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
@@ -236,14 +292,6 @@
       "published": "2026-12-18T18:23:18+00:00"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-18T18:22:59+00:00"
-    },
-    {
       "title": "ভালুকায় মিছিলের প্রস্তুতিকালে আ’লীগের ৯ নেতাকর্মী আটক",
       "link": "https://www.jagonews24.com/country/news/1191568",
       "summary": "ময়মনসিংহের ভালুকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও দলটির অঙ্গসংগঠনের ৯ নেতাকর্মীকে আটক করেছে পুলিশ। শুক্রবার (১৮ ডিসেম্বর) সন্ধ্যায় উপজেলার...",
@@ -300,36 +348,12 @@
       "published": "2026-12-18T17:58:07+00:00"
     },
     {
-      "title": "খুলনায় যুবকের দুই পায়ের গোড়ালি ও দুই হাতের কবজি বিচ্ছিন্ন করল দুর্বৃত্তরা",
-      "link": "https://www.prothomalo.com/bangladesh/district/2aanugcv9a",
-      "summary": "এর আগে গত বৃহস্পতিবার রাতে খুলনার পাইকগাছায় বাড়িতে ঢুকে দুই নারীকে ধারালো অস্ত্র দিয়ে কুপিয়ে হত্যা করেছে দুর্বৃত্তরা। চলতি বছর খুলনা মহানগর ও জেলায় বিভিন্ন ঘটনায় ৮৮ জন প্রাণ হারিয়েছেন।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-18T17:46:33+00:00"
-    },
-    {
-      "title": "নড়াইলে প্রতিপক্ষের বাড়ির পাশে যাওয়াকে কেন্দ্র করে সংঘর্ষ, নিহত ২",
-      "link": "https://www.prothomalo.com/bangladesh/district/vgu6jp8s39",
-      "summary": "লোহাগড়া উপজেলার কোটাকোল ইউনিয়নের কোটাকোল-ভাটপাড়া পাশাপাশি দুটি গ্রাম। এলাকায় আধিপত্য বিস্তারকে কেন্দ্র করে দুটি পক্ষের মধ্যে বিরোধ চলে আসছে।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-18T17:40:28+00:00"
-    },
-    {
       "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
       "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
       "source": "Al Jazeera",
       "category": "World",
       "published": "2026-12-18T17:38:45+00:00"
-    },
-    {
-      "title": "উইন্টার ফিয়েস্তায় ফ্যাশন ভাইব: বিইউএফটির শিক্ষার্থীদের আকর্ষণীয় পপ-আপ ফ্যাশন শো",
-      "link": "https://www.haal.fashion/arrangement/event/ufzf808u7s",
-      "summary": "এই ব্যতিক্রমী ফ্যাশন শোয়ে হাঁটেন বিজিএমইএ ইউনিভার্সিটি অব ফ্যাশন অ্যান্ড টেকনোলজির (বিইউএফটি) আটজন শিক্ষার্থী।",
-      "source": "Prothom Alo",
-      "category": "Bangladesh",
-      "published": "2026-12-18T17:36:08+00:00"
     },
     {
       "title": "এবিজি মিডিয়া কাপে ধারাভাষ্য দিলেন নজরুল বিশ্ববিদ্যালয়ের ইকবাল",
@@ -732,14 +756,6 @@
       "published": "2026-12-18T14:47:41+00:00"
     },
     {
-      "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-      "summary": "Al Jazeera tracks growth of Israeli weapons factories overseas.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-18T14:46:22+00:00"
-    },
-    {
       "title": "US man who faced nine execution dates told by judge he can walk free from court",
       "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
       "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
@@ -764,14 +780,6 @@
       "published": "2026-12-18T14:39:56+00:00"
     },
     {
-      "title": "Garbage piles up in Beirut amid Hezbollah protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-      "summary": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-18T14:22:23+00:00"
-    },
-    {
       "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
       "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
       "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
@@ -788,14 +796,6 @@
       "published": "2026-12-18T14:19:57+00:00"
     },
     {
-      "title": "IPL vs PSL: The battle for cricket’s biggest stars",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
-      "summary": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
-      "source": "Al Jazeera",
-      "category": "World",
-      "published": "2026-12-18T14:18:33+00:00"
-    },
-    {
       "title": "\"Music heals, explosions kill\": Raving in a warzone",
       "link": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
       "summary": "In Ukraine, despite the war, techno parties still go on. On the dance floor, civilians and soldiers dance to stay alive, in a country where every night could be their last. FRANCE 24's Mélina Huet and Assiya Hamza met with these young people for whom techno is a way to stay strong",
@@ -807,7 +807,7 @@
   "sourceErrors": [
     "The Daily Star: no items parsed",
     "bdnews24.com: not well-formed (invalid token): line 8, column 46",
-    "Bangla News 24: HTTP Error 404: Not Found",
+    "Bangla News 24: HTTP Error 403: Forbidden",
     "Jugantor: HTTP Error 403: Forbidden",
     "Kaler Kantho: HTTP Error 403: Forbidden"
   ],
